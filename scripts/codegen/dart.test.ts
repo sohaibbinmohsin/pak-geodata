@@ -11,7 +11,7 @@ test('generateDartData emits valid const Dart collections with 100% parity', asy
 
   const result = await generateDartData(dataDir, tempOutDir, {});
   assert.equal(result.provincesCount, 7);
-  assert.equal(result.citiesCount, 79);
+  assert.equal(result.citiesCount, 136);
   assert.equal(result.areasCount, 3953);
 
   // Provinces verification

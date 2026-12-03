@@ -10,7 +10,7 @@ Explore the [Live Interactive Demo](https://geodata.themohsinproject.org/) to te
 
 `pak-geodata` is an open-source, production-grade Python client library providing offline access to verified geographic data for Pakistan.
 
-It covers all administrative provinces, all 79 major and secondary cities (100% national urban coverage), and 3,953 verified areas across all 79 cities.
+It covers all 7 administrative provinces & territories, 136 verified cities & tehsils across Pakistan, and 3,953 verified areas across 79 major & secondary cities.
 
 Designed with **zero runtime dependencies** (pure Python standard library), strict geofencing, and sub-millisecond lookups.
 
@@ -34,8 +34,8 @@ Designed with **zero runtime dependencies** (pure Python standard library), stri
 | Administrative Level | Count | Coverage | Key Details |
 | :--- | :--- | :--- | :--- |
 | **Provinces & Territories** | **7** | 100% of Pakistan | Punjab, Sindh, KPK, Balochistan, Islamabad (ICT), Azad Jammu & Kashmir (AJK), Gilgit-Baltistan |
-| **Verified Cities** | **79** | 100% Coverage (All 79 Cities with Areas) | District centroids, bounding boxes, administrative divisions, 5-digit postal code ranges |
-| **Foundational & Metro Urban Areas** | **3,953** | 100% of Cities (All 79 Cities Across All 7 Territories) | Foundational & verified areas spanning all metropolitan centers, regional economic hubs, and secondary cities |
+| **Verified Cities** | **136** | National City & Tehsil Coverage | District centroids, bounding boxes, administrative divisions, 5-digit postal code ranges |
+| **Foundational & Metro Urban Areas** | **3,953** | 79 Major & Secondary Cities Across All 7 Territories | Foundational & verified areas spanning metropolitan centers, regional economic hubs, and secondary cities |
 
 ---
 
@@ -244,7 +244,7 @@ Under **Section 4.3 of the Open Database License (ODbL)**, displaying Pakistani 
 |---|---|---|
 | `get_all_provinces()` | `List[PakistanProvince]` | Returns all 7 provinces/territories |
 | `get_province_by_id(id)` | `Optional[PakistanProvince]` | Case-insensitive province lookup |
-| `get_all_cities()` | `List[PakistanCity]` | Returns all 79 verified cities |
+| `get_all_cities()` | `List[PakistanCity]` | Returns all 136 verified cities |
 | `get_cities_by_province(province_id)` | `List[PakistanCity]` | Filters cities by province |
 | `get_city_by_id(id)` | `Optional[PakistanCity]` | Finds city by canonical slug |
 | `get_all_areas()` | `List[PakistanArea]` | Returns all verified areas (3,953 total) |

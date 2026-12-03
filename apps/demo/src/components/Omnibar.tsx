@@ -492,7 +492,7 @@ export default function Omnibar({
                   type="text"
                   value={citySearchQuery}
                   onChange={(e) => setCitySearchQuery(e.target.value)}
-                  placeholder="Filter 79 cities..."
+                  placeholder="Filter 136 cities..."
                   className="w-full bg-black/40 border border-white/10 rounded-lg pl-8 pr-2.5 py-1.5 text-xs text-white placeholder-neutral-500 focus:outline-none focus:border-emerald-500/50"
                   autoFocus
                 />
@@ -522,7 +522,7 @@ export default function Omnibar({
 
               <div className="my-1.5 border-t border-white/10" />
 
-              {/* Scrollable list of 79 cities */}
+              {/* Scrollable list of 136 cities */}
               <div className="max-h-60 overflow-y-auto space-y-0.5 pr-1 divide-y divide-white/5 no-scrollbar">
                 {filteredCitiesList.map((c) => {
                   const areaCount = cityAreaCounts[c.id] || 0;

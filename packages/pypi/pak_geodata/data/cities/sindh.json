@@ -174,5 +174,247 @@
       "minLng": 68.58,
       "maxLng": 68.69
     }
+  },
+  {
+    "id": "dadu",
+    "name": "Dadu",
+    "urduName": "دادو",
+    "provinceId": "sindh",
+    "division": "Hyderabad Division",
+    "district": "Dadu",
+    "coordinates": {
+      "lat": 26.7319,
+      "lng": 67.775
+    },
+    "postalCodeRange": [
+      "76200",
+      "76299"
+    ],
+    "bounds": {
+      "minLat": 26.68,
+      "maxLat": 26.79,
+      "minLng": 67.72,
+      "maxLng": 67.83
+    }
+  },
+  {
+    "id": "khairpur",
+    "name": "Khairpur",
+    "urduName": "خیرپور",
+    "provinceId": "sindh",
+    "division": "Sukkur Division",
+    "district": "Khairpur",
+    "coordinates": {
+      "lat": 27.5295,
+      "lng": 68.7592
+    },
+    "postalCodeRange": [
+      "66020",
+      "66099"
+    ],
+    "bounds": {
+      "minLat": 27.48,
+      "maxLat": 27.58,
+      "minLng": 68.7,
+      "maxLng": 68.82
+    }
+  },
+  {
+    "id": "jamshoro",
+    "name": "Jamshoro",
+    "urduName": "جامشورو",
+    "provinceId": "sindh",
+    "division": "Hyderabad Division",
+    "district": "Jamshoro",
+    "coordinates": {
+      "lat": 25.4361,
+      "lng": 68.2802
+    },
+    "postalCodeRange": [
+      "76060",
+      "76099"
+    ],
+    "bounds": {
+      "minLat": 25.38,
+      "maxLat": 25.49,
+      "minLng": 68.23,
+      "maxLng": 68.34
+    }
+  },
+  {
+    "id": "kotri",
+    "name": "Kotri",
+    "urduName": "کوٹری",
+    "provinceId": "sindh",
+    "division": "Hyderabad Division",
+    "district": "Jamshoro",
+    "coordinates": {
+      "lat": 25.3657,
+      "lng": 68.3113
+    },
+    "postalCodeRange": [
+      "76000",
+      "76059"
+    ],
+    "bounds": {
+      "minLat": 25.32,
+      "maxLat": 25.42,
+      "minLng": 68.26,
+      "maxLng": 68.36
+    }
+  },
+  {
+    "id": "badin",
+    "name": "Badin",
+    "urduName": "بدین",
+    "provinceId": "sindh",
+    "division": "Hyderabad Division",
+    "district": "Badin",
+    "coordinates": {
+      "lat": 24.6558,
+      "lng": 68.8383
+    },
+    "postalCodeRange": [
+      "72200",
+      "72299"
+    ],
+    "bounds": {
+      "minLat": 24.6,
+      "maxLat": 24.71,
+      "minLng": 68.78,
+      "maxLng": 68.89
+    }
+  },
+  {
+    "id": "thatta",
+    "name": "Thatta",
+    "urduName": "ٹھٹہ",
+    "provinceId": "sindh",
+    "division": "Banbhore Division",
+    "district": "Thatta",
+    "coordinates": {
+      "lat": 24.7461,
+      "lng": 67.9243
+    },
+    "postalCodeRange": [
+      "73130",
+      "73199"
+    ],
+    "bounds": {
+      "minLat": 24.69,
+      "maxLat": 24.8,
+      "minLng": 67.87,
+      "maxLng": 67.98
+    }
+  },
+  {
+    "id": "sanghar",
+    "name": "Sanghar",
+    "urduName": "سانگھڑ",
+    "provinceId": "sindh",
+    "division": "Shaheed Benazirabad Division",
+    "district": "Sanghar",
+    "coordinates": {
+      "lat": 26.0466,
+      "lng": 68.9481
+    },
+    "postalCodeRange": [
+      "68100",
+      "68199"
+    ],
+    "bounds": {
+      "minLat": 25.99,
+      "maxLat": 26.1,
+      "minLng": 68.89,
+      "maxLng": 69.0
+    }
+  },
+  {
+    "id": "tando-adam",
+    "name": "Tando Adam",
+    "urduName": "ٹنڈو آدم",
+    "provinceId": "sindh",
+    "division": "Shaheed Benazirabad Division",
+    "district": "Sanghar",
+    "coordinates": {
+      "lat": 25.7682,
+      "lng": 68.6619
+    },
+    "postalCodeRange": [
+      "68050",
+      "68099"
+    ],
+    "bounds": {
+      "minLat": 25.72,
+      "maxLat": 25.82,
+      "minLng": 68.61,
+      "maxLng": 68.72
+    }
+  },
+  {
+    "id": "tando-allahyar",
+    "name": "Tando Allahyar",
+    "urduName": "ٹنڈو الہ یار",
+    "provinceId": "sindh",
+    "division": "Hyderabad Division",
+    "district": "Tando Allahyar",
+    "coordinates": {
+      "lat": 25.4605,
+      "lng": 68.7195
+    },
+    "postalCodeRange": [
+      "70010",
+      "70099"
+    ],
+    "bounds": {
+      "minLat": 25.41,
+      "maxLat": 25.51,
+      "minLng": 68.67,
+      "maxLng": 68.77
+    }
+  },
+  {
+    "id": "ghotki",
+    "name": "Ghotki",
+    "urduName": "گھوٹکی",
+    "provinceId": "sindh",
+    "division": "Sukkur Division",
+    "district": "Ghotki",
+    "coordinates": {
+      "lat": 28.006,
+      "lng": 69.3161
+    },
+    "postalCodeRange": [
+      "65110",
+      "65199"
+    ],
+    "bounds": {
+      "minLat": 27.95,
+      "maxLat": 28.06,
+      "minLng": 69.26,
+      "maxLng": 69.37
+    }
+  },
+  {
+    "id": "umerkot",
+    "name": "Umerkot",
+    "urduName": "عمرکوٹ",
+    "provinceId": "sindh",
+    "division": "Mirpur Khas Division",
+    "district": "Umerkot",
+    "coordinates": {
+      "lat": 25.3616,
+      "lng": 69.7362
+    },
+    "postalCodeRange": [
+      "69100",
+      "69199"
+    ],
+    "bounds": {
+      "minLat": 25.31,
+      "maxLat": 25.41,
+      "minLng": 69.68,
+      "maxLng": 69.79
+    }
   }
 ]

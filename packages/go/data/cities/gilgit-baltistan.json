@@ -152,5 +152,93 @@
       "minLng": 76.29,
       "maxLng": 76.38
     }
+  },
+  {
+    "id": "astore",
+    "name": "Astore",
+    "urduName": "استور",
+    "provinceId": "gilgit-baltistan",
+    "division": "Diamer Division",
+    "district": "Astore",
+    "coordinates": {
+      "lat": 35.3667,
+      "lng": 74.85
+    },
+    "postalCodeRange": [
+      "14300",
+      "14399"
+    ],
+    "bounds": {
+      "minLat": 35.32,
+      "maxLat": 35.42,
+      "minLng": 74.8,
+      "maxLng": 74.91
+    }
+  },
+  {
+    "id": "shigar",
+    "name": "Shigar",
+    "urduName": "شگر",
+    "provinceId": "gilgit-baltistan",
+    "division": "Baltistan Division",
+    "district": "Shigar",
+    "coordinates": {
+      "lat": 35.4253,
+      "lng": 75.7358
+    },
+    "postalCodeRange": [
+      "16300",
+      "16349"
+    ],
+    "bounds": {
+      "minLat": 35.38,
+      "maxLat": 35.48,
+      "minLng": 75.68,
+      "maxLng": 75.79
+    }
+  },
+  {
+    "id": "nagar",
+    "name": "Nagar",
+    "urduName": "نگر",
+    "provinceId": "gilgit-baltistan",
+    "division": "Gilgit Division",
+    "district": "Nagar",
+    "coordinates": {
+      "lat": 36.2775,
+      "lng": 74.7317
+    },
+    "postalCodeRange": [
+      "15650",
+      "15699"
+    ],
+    "bounds": {
+      "minLat": 36.23,
+      "maxLat": 36.33,
+      "minLng": 74.68,
+      "maxLng": 74.79
+    }
+  },
+  {
+    "id": "ghizer",
+    "name": "Ghizer",
+    "urduName": "غذر",
+    "provinceId": "gilgit-baltistan",
+    "division": "Gilgit Division",
+    "district": "Ghizer",
+    "coordinates": {
+      "lat": 36.178,
+      "lng": 73.76
+    },
+    "postalCodeRange": [
+      "15200",
+      "15350"
+    ],
+    "bounds": {
+      "minLat": 36.12,
+      "maxLat": 36.24,
+      "minLng": 73.7,
+      "maxLng": 73.83
+    }
   }
 ]

@@ -152,5 +152,49 @@
       "minLng": 73.64,
       "maxLng": 73.74
     }
+  },
+  {
+    "id": "dadyal",
+    "name": "Dadyal",
+    "urduName": "ڈڈیال",
+    "provinceId": "ajk",
+    "division": "Mirpur Division",
+    "district": "Mirpur",
+    "coordinates": {
+      "lat": 33.3474,
+      "lng": 73.6976
+    },
+    "postalCodeRange": [
+      "10530",
+      "10549"
+    ],
+    "bounds": {
+      "minLat": 33.3,
+      "maxLat": 33.4,
+      "minLng": 73.65,
+      "maxLng": 73.75
+    }
+  },
+  {
+    "id": "athmuqam",
+    "name": "Athmuqam",
+    "urduName": "آٹھمقام",
+    "provinceId": "ajk",
+    "division": "Muzaffarabad Division",
+    "district": "Neelum",
+    "coordinates": {
+      "lat": 34.5877,
+      "lng": 73.9079
+    },
+    "postalCodeRange": [
+      "13230",
+      "13250"
+    ],
+    "bounds": {
+      "minLat": 34.54,
+      "maxLat": 34.64,
+      "minLng": 73.86,
+      "maxLng": 73.96
+    }
   }
 ]

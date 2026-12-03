@@ -44,9 +44,9 @@ void main() {
   });
 
   group('Cities', () {
-    test('loads all 79 cities with valid coordinates and bounds', () {
+    test('loads all 136 cities with valid coordinates and bounds', () {
       final cities = getAllCities();
-      expect(cities.length, equals(79));
+      expect(cities.length, equals(136));
 
       for (final c in cities) {
         expect(c.id, isNotEmpty);
@@ -75,10 +75,10 @@ void main() {
 
     test('getCitiesByProvince returns correct cities', () {
       final punjabCities = getCitiesByProvince('punjab');
-      expect(punjabCities.length, equals(37));
+      expect(punjabCities.length, equals(58));
 
       final sindhCities = getCitiesByProvince('sindh');
-      expect(sindhCities.length, equals(8));
+      expect(sindhCities.length, equals(19));
 
       final emptyCities = getCitiesByProvince('mars');
       expect(emptyCities, isEmpty);

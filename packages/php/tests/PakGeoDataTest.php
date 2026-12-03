@@ -187,7 +187,7 @@ final class PakGeoDataTest extends TestCase
         $this->assertContainsOnlyInstancesOf(Province::class, $provinces);
 
         $cities = PakGeoData::getAllCities();
-        $this->assertCount(79, $cities);
+        $this->assertCount(136, $cities);
         $this->assertContainsOnlyInstancesOf(City::class, $cities);
 
         $areas = PakGeoData::getAllAreas();

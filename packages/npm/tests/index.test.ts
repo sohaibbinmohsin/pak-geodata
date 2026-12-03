@@ -50,12 +50,39 @@ test('getProvinceById finds existing province and handles nonexistent', () => {
   assert.equal(unknown, undefined);
 });
 
-test('getAllCities returns all 79 verified cities', () => {
+test('getAllCities returns all 136 verified cities', () => {
   const cities = getAllCities();
-  assert.equal(cities.length, 79);
+  assert.equal(cities.length, 136);
   const lahore = cities.find((c) => c.id === 'lahore');
   assert.ok(lahore);
   assert.equal(lahore?.district, 'Lahore');
+
+  // Verify newly expanded cities across provinces and territories
+  const expandedSampleIds = [
+    'murree',
+    'narowal',
+    'kharian',
+    'toba-tek-singh',
+    'mian-channu',
+    'jamshoro',
+    'kotri',
+    'tando-allahyar',
+    'bannu',
+    'topi',
+    'chitral',
+    'pishin',
+    'dera-allah-yar',
+    'dadyal',
+    'athmuqam',
+    'astore',
+    'shigar',
+    'nagar',
+    'ghizer'
+  ];
+  const cityIdSet = new Set(cities.map((c) => c.id));
+  for (const id of expandedSampleIds) {
+    assert.ok(cityIdSet.has(id), `Expected expanded city '${id}' to be present`);
+  }
 });
 
 test('getCitiesByProvince filters correctly', () => {

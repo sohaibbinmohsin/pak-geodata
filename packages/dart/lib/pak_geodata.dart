@@ -85,7 +85,7 @@ PakistanProvince? getProvinceById(String id) =>
 // City Lookups
 // -----------------------------------------------------------------------------
 
-/// Returns all 79 verified cities across Pakistan.
+/// Returns all 136 verified cities across Pakistan.
 List<PakistanCity> getAllCities() => pakistanCities;
 
 /// Finds a city by its slug identifier (e.g. 'lahore', 'karachi', 'islamabad').

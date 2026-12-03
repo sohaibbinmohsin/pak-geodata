@@ -169,3 +169,21 @@ test('pre-indexed lookup maps are populated and accessible', () => {
   assert.ok(areaCompoundLookupMap.has('lahore:gulberg iii'));
   assert.ok(areaCompoundLookupMap.has('lahore:gulberg'));
 });
+
+test('hierarchy helpers include all 136 expanded cities with bilingual names', () => {
+  const allCities = getCitiesAsLocationItems();
+  assert.equal(allCities.length, 136);
+
+  assert.equal(getCityName('murree', 'en'), 'Murree');
+  assert.equal(getCityName('murree', 'ur'), 'مری');
+  assert.equal(getCityName('topi', 'en'), 'Topi');
+  assert.equal(getCityName('topi', 'ur'), 'ٹوپی');
+  assert.equal(getCityName('jamshoro', 'en'), 'Jamshoro');
+  assert.equal(getCityName('jamshoro', 'ur'), 'جامشورو');
+  assert.equal(getCityName('athmuqam', 'en'), 'Athmuqam');
+  assert.equal(getCityName('astore', 'ur'), 'استور');
+
+  const kpkCities = getCitiesAsLocationItems('kpk');
+  assert.equal(kpkCities.length, 20);
+  assert.ok(kpkCities.some((c) => c.id === 'topi' && c.parentId === 'kpk'));
+});

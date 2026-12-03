@@ -134,7 +134,7 @@ func GetProvinceByID(id string) (Province, bool) {
 	return p, ok
 }
 
-// GetAllCities returns all 79 verified cities across Pakistan.
+// GetAllCities returns all 136 verified cities across Pakistan.
 func GetAllCities() []City {
 	initData()
 	res := make([]City, len(cities))

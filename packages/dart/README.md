@@ -15,7 +15,7 @@ Explore the [Interactive Live Demo](https://geodata.themohsinproject.org/) to te
 ## Features
 
 - ⚡ **Zero Runtime Dependencies**: Pure Dart SDK only (`dart:core`, `dart:math`). No Flutter dependency required; runs on iOS, Android, Web, Desktop, and Server.
-- 📦 **Offline & Instant Cold-Start**: 7 provinces, 79 cities, and 3,953 areas compiled directly as typed `const` models with zero runtime JSON parsing latency.
+- 📦 **Offline & Instant Cold-Start**: 7 provinces, 136 cities, and 3,953 areas compiled directly as typed `const` models with zero runtime JSON parsing latency.
 - 🎯 **Strict Geofencing**: All coordinates strictly verified within Pakistan's geographical bounding box (`23.5 <= lat <= 37.1`, `60.8 <= lng <= 77.8`).
 - 🏷️ **Canonical Slugs**: Standardized `<city-slug>-<area-slug>` identifiers (e.g. `lahore-dha-phase-5`, `karachi-clifton-block-2`).
 - 🔍 **Multi-Script & Alias Search**: English queries, colloquial aliases (e.g. `"dha 5"`, `"isb"`, `"pindi"`), native Urdu script (`"گلبرگ"`, `"کلفٹن"`), and fuzzy typo tolerance.
@@ -29,8 +29,8 @@ Explore the [Interactive Live Demo](https://geodata.themohsinproject.org/) to te
 | Level | Count | Coverage | Key Details |
 | :--- | :--- | :--- | :--- |
 | **Provinces & Territories** | **7** | 100% of Pakistan | Punjab, Sindh, KPK, Balochistan, Islamabad (ICT), AJK, Gilgit-Baltistan |
-| **Verified Cities** | **79** | 100% Coverage | Centroids, bounding boxes, administrative divisions, postal code ranges |
-| **Verified Areas** | **3,953** | All 79 Cities | Neighborhoods, sectors, housing schemes, commercial centers |
+| **Verified Cities** | **136** | National Coverage | Centroids, bounding boxes, administrative divisions, postal code ranges |
+| **Verified Areas** | **3,953** | 79 Major Cities | Neighborhoods, sectors, housing schemes, commercial centers |
 
 ---
 
@@ -118,7 +118,7 @@ Autocomplete<PakistanArea>(
 | :--- | :--- | :--- |
 | `getAllProvinces()` | `List<PakistanProvince>` | Returns all 7 provinces/territories |
 | `getProvinceById(id)` | `PakistanProvince?` | Case-insensitive province lookup |
-| `getAllCities()` | `List<PakistanCity>` | Returns all 79 verified cities |
+| `getAllCities()` | `List<PakistanCity>` | Returns all 136 verified cities |
 | `getCitiesByProvince(provinceId)` | `List<PakistanCity>` | Returns all cities in a province |
 | `getCityById(id)` | `PakistanCity?` | Finds city by canonical slug |
 | `getAllAreas()` | `List<PakistanArea>` | Returns all 3,953 verified areas |
