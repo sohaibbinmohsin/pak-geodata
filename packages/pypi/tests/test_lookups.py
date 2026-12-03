@@ -461,6 +461,61 @@ class TestPakGeodata(unittest.TestCase):
         self.assertEqual(area.sources[0].provider, "nga")
         self.assertEqual(area.sources[0].verifiedAt, "2026-11-03")
 
+    def test_educational_institutions_dataset_and_search(self):
+        from pak_geodata import (
+            get_all_institutions,
+            get_branches_by_institution,
+            get_institution_by_id,
+            get_institutions_by_category,
+            get_institutions_by_city,
+            get_institutions_by_province,
+            search_institutions,
+        )
+
+        all_insts = get_all_institutions()
+        self.assertEqual(len(all_insts), 288)
+        self.assertEqual(len(get_institutions_by_category("school")), 61)
+        self.assertEqual(len(get_institutions_by_category("college")), 68)
+        self.assertEqual(len(get_institutions_by_category("university")), 159)
+
+        # Issue #25 required institutions & branch aliases
+        smiu = get_institution_by_id("smiu")
+        self.assertIsNotNone(smiu)
+        self.assertEqual(smiu.city_id, "karachi")
+        self.assertEqual(smiu.cityId, "karachi")
+        self.assertIn("SMIU", smiu.aliases)
+        self.assertIn("Sindh Madressatul Islam", smiu.aliases)
+
+        juw = get_institution_by_id("jinnah-university-for-women")
+        self.assertIsNotNone(juw)
+        self.assertIn("JUW", juw.aliases)
+
+        ziauddin = get_institution_by_id("ziauddin-university")
+        self.assertIsNotNone(ziauddin)
+        self.assertEqual(ziauddin.city_id, "karachi")
+
+        tcs_branches = get_branches_by_institution("the-city-school")
+        paf = next((b for b in tcs_branches if b.id == "the-city-school-paf-campus"), None)
+        self.assertIsNotNone(paf)
+        self.assertIn("PAF Chapter", paf.aliases)
+
+        # Search ranking & filters
+        self.assertEqual(search_institutions("SMIU")[0].id, "smiu")
+        self.assertEqual(search_institutions("JUW")[0].id, "jinnah-university-for-women")
+        self.assertEqual(search_institutions("PAF Chapter")[0].id, "the-city-school")
+        self.assertEqual(search_institutions("GIKI")[0].id, "giki")
+        self.assertEqual(
+            search_institutions("Beaconhouse", category="college")[0].id,
+            "beaconhouse-college-programme",
+        )
+
+        # City & province lookups
+        self.assertTrue(any(i.id == "giki" for i in get_institutions_by_city("topi")))
+        self.assertTrue(any(i.id == "muet" for i in get_institutions_by_city("jamshoro")))
+        self.assertTrue(any(i.id == "kiu" for i in get_institutions_by_province("gilgit-baltistan")))
+        self.assertEqual(search_institutions(""), [])
+
 
 if __name__ == "__main__":
     unittest.main()
+

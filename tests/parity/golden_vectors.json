@@ -5,7 +5,8 @@
   "datasetCounts": {
     "provinces": 7,
     "cities": 136,
-    "areas": 3953
+    "areas": 3953,
+    "institutions": 288
   },
   "postalCodeLookups": [
     {
@@ -125,6 +126,56 @@
     {
       "alias": "shaheed benazirabad",
       "expectedCityId": "nawabshah"
+    }
+  ],
+  "institutionSearches": [
+    {
+      "query": "SMIU",
+      "expectedInstitutionId": "smiu"
+    },
+    {
+      "query": "Sindh Madressatul Islam",
+      "expectedInstitutionId": "smiu"
+    },
+    {
+      "query": "JUW",
+      "expectedInstitutionId": "jinnah-university-for-women"
+    },
+    {
+      "query": "Ziauddin",
+      "expectedInstitutionId": "ziauddin-university"
+    },
+    {
+      "query": "PAF Chapter",
+      "expectedInstitutionId": "the-city-school"
+    },
+    {
+      "query": "LUMS",
+      "expectedInstitutionId": "lums"
+    },
+    {
+      "query": "NUST",
+      "expectedInstitutionId": "nust"
+    },
+    {
+      "query": "GIKI",
+      "expectedInstitutionId": "giki"
+    },
+    {
+      "query": "LGS",
+      "expectedInstitutionId": "lahore-grammar-school"
+    },
+    {
+      "query": "BCP",
+      "expectedInstitutionId": "beaconhouse-college-programme"
+    },
+    {
+      "query": "TMUC",
+      "expectedInstitutionId": "tmuc"
+    },
+    {
+      "query": "PGC",
+      "expectedInstitutionId": "punjab-group-of-colleges"
     }
   ]
 }

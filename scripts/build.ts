@@ -91,12 +91,19 @@ async function main() {
   const npmDir = resolve(rootDir, 'packages/npm');
   execSync('node build.js', { cwd: npmDir, stdio: 'inherit' });
 
-  // Verify hierarchy subpath build artifacts
+  // Verify hierarchy & institutions subpath build artifacts
   const hierarchyEsm = resolve(npmDir, 'dist/hierarchy.js');
   const hierarchyCjs = resolve(npmDir, 'dist/hierarchy.cjs');
   const hierarchyDts = resolve(npmDir, 'dist/hierarchy.d.ts');
   if (!existsSync(hierarchyEsm) || !existsSync(hierarchyCjs) || !existsSync(hierarchyDts)) {
     throw new Error('Hierarchy build artifacts are missing from packages/npm/dist');
+  }
+
+  const institutionsEsm = resolve(npmDir, 'dist/institutions.js');
+  const institutionsCjs = resolve(npmDir, 'dist/institutions.cjs');
+  const institutionsDts = resolve(npmDir, 'dist/institutions.d.ts');
+  if (!existsSync(institutionsEsm) || !existsSync(institutionsCjs) || !existsSync(institutionsDts)) {
+    throw new Error('Institutions build artifacts are missing from packages/npm/dist');
   }
 
   console.log('\n=== Step 5: Asserting Multi-Package Dataset Count Parity Gate ===');
@@ -109,7 +116,7 @@ async function main() {
     throw new Error('Dataset count parity gate failed across multi-language targets');
   }
   console.log(
-    `✔ Exact dataset count parity verified across 6 targets (${verifyResult.stats.provinces} provinces, ${verifyResult.stats.cities} cities, ${verifyResult.stats.areas} areas)`
+    `✔ Exact dataset count parity verified across 6 targets (${verifyResult.stats.provinces} provinces, ${verifyResult.stats.cities} cities, ${verifyResult.stats.areas} areas, ${verifyResult.stats.institutions} institutions)`
   );
 
   const citySlugs = Object.keys(cityAreaCounts).sort();
@@ -118,6 +125,7 @@ async function main() {
   console.log(`Provinces:            ${verifyResult.stats.provinces}`);
   console.log(`Cities:               ${verifyResult.stats.cities}`);
   console.log(`Total Verified Areas: ${verifyResult.stats.areas}`);
+  console.log(`Institutions:         ${verifyResult.stats.institutions}`);
   console.log('Areas breakdown by city:');
   for (const slug of citySlugs) {
     const cityName = slug.charAt(0).toUpperCase() + slug.slice(1);
@@ -126,6 +134,7 @@ async function main() {
   console.log('\nDistribution artifacts generated:');
   console.log('  ✔ packages/npm/dist/ (ESM + CommonJS bundles + DTS declarations)');
   console.log('  ✔ packages/npm/dist/hierarchy (Subpath hierarchy exports: ESM, CJS, DTS)');
+  console.log('  ✔ packages/npm/dist/institutions (Subpath institutions exports: ESM, CJS, DTS)');
   console.log('  ✔ packages/npm/dist/areas/ (Modular subpath areas)');
   console.log('  ✔ packages/pypi/pak_geodata/data/ (Synchronized JSON datasets)');
   console.log('  ✔ packages/go/data/ (Synchronized JSON datasets)');

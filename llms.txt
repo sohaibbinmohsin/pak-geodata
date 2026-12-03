@@ -83,8 +83,15 @@ area = find_area_by_postal_code(54000)
 - `PakistanProvince`: `{ id, name, urduName, capitalCityId, type }`
 - `PakistanCity`: `{ id, name, urduName, provinceId, division, district, coordinates, bounds, postalCodeRange, totalAreasCount }`
 - `PakistanArea`: `{ id, name, urduName, cityId, provinceId, coordinates: { lat, lng }, postalCode, aliases, type, verified, sources }`
+- `PakistanInstitution`: `{ id, name, category: 'school' | 'college' | 'university', sector?: 'public' | 'private', cityId?, provinceId?, aliases, branches: InstitutionBranch[] }`
+
+## Educational Institutions Subpath (`pak-geodata/institutions`)
+Tree-shakeable subpath (zero bundle cost when not imported) covering 288 verified Pakistani schools, colleges, and HEC-recognized universities with 562 branches/campuses linked to verified `cityId` / `provinceId`:
+- TypeScript: `import { getAllInstitutions, getInstitutionById, getInstitutionsByCategory, getInstitutionsByCity, getInstitutionsByProvince, getBranchesByInstitution, searchInstitutions } from 'pak-geodata/institutions';`
+- Python: `from pak_geodata import get_all_institutions, get_institution_by_id, get_institutions_by_category, get_institutions_by_city, get_institutions_by_province, get_branches_by_institution, search_institutions`
 
 ## Bounding Box Geofencing
 National bounds: `23.5 <= lat <= 37.1`, `60.8 <= lng <= 77.8`.
 All areas are strictly enclosed within parent city district bounding boxes. Canonical slug format: `<city-slug>-<area-slug>`.
 Zero runtime dependencies for both client packages.
+

@@ -14,12 +14,17 @@ import {
   searchAreas,
   haversineDistanceKm
 } from '../../packages/npm/src/index.js';
+import {
+  getAllInstitutions,
+  searchInstitutions
+} from '../../packages/npm/src/institutions.js';
 
 interface GoldenVectors {
   datasetCounts: {
     provinces: number;
     cities: number;
     areas: number;
+    institutions: number;
   };
   postalCodeLookups: Array<{
     postalCode: string;
@@ -47,6 +52,10 @@ interface GoldenVectors {
     alias: string;
     expectedCityId: string;
   }>;
+  institutionSearches: Array<{
+    query: string;
+    expectedInstitutionId: string;
+  }>;
 }
 
 const rootDir = process.cwd();
@@ -71,28 +80,37 @@ function runPython<T = unknown>(code: string): T {
 
 describe('Cross-Language Golden Vectors Parity Suite (TypeScript & Python)', () => {
   describe('Dataset Count Parity Gate', () => {
-    test('TypeScript package holds exact entity counts (7 provinces, 136 cities, 3953 areas)', () => {
+    test('TypeScript package holds exact entity counts (7 provinces, 136 cities, 3953 areas, 288 institutions)', () => {
       const provinces = getAllProvinces();
       const cities = getAllCities();
       const areas = getAllAreas();
+      const institutions = getAllInstitutions();
 
       assert.equal(provinces.length, vectors.datasetCounts.provinces);
       assert.equal(cities.length, vectors.datasetCounts.cities);
       assert.equal(areas.length, vectors.datasetCounts.areas);
+      assert.equal(institutions.length, vectors.datasetCounts.institutions);
     });
 
-    test('Python package holds exact entity counts (7 provinces, 136 cities, 3953 areas)', () => {
-      const counts = runPython<{ provinces: number; cities: number; areas: number }>(`
+    test('Python package holds exact entity counts (7 provinces, 136 cities, 3953 areas, 288 institutions)', () => {
+      const counts = runPython<{
+        provinces: number;
+        cities: number;
+        areas: number;
+        institutions: number;
+      }>(`
 import json, pak_geodata as pg
 print(json.dumps({
     'provinces': len(pg.get_all_provinces()),
     'cities': len(pg.get_all_cities()),
-    'areas': len(pg.get_all_areas())
+    'areas': len(pg.get_all_areas()),
+    'institutions': len(pg.get_all_institutions())
 }))
 `);
       assert.equal(counts.provinces, vectors.datasetCounts.provinces);
       assert.equal(counts.cities, vectors.datasetCounts.cities);
       assert.equal(counts.areas, vectors.datasetCounts.areas);
+      assert.equal(counts.institutions, vectors.datasetCounts.institutions);
     });
 
     test('All 6 dataset repositories maintain exact count parity', () => {
@@ -359,4 +377,30 @@ print(json.dumps([{'id': a.id, 'cityId': a.city_id} for a in results]))
       });
     }
   });
+
+  describe('Educational Institutions Search Parity', () => {
+    for (const vector of vectors.institutionSearches) {
+      test(`Institution query "${vector.query}" resolves top match "${vector.expectedInstitutionId}" identically in TypeScript and Python`, () => {
+        const tsResults = searchInstitutions(vector.query, { limit: 5 });
+        assert.ok(
+          tsResults.length > 0,
+          `TypeScript searchInstitutions("${vector.query}") should return results`
+        );
+        assert.equal(tsResults[0].id, vector.expectedInstitutionId);
+
+        const pyResults = runPython<Array<{ id: string; name: string }>>(`
+import json, pak_geodata as pg
+results = pg.search_institutions('''${vector.query}''', limit=5)
+print(json.dumps([{'id': i.id, 'name': i.name} for i in results]))
+`);
+        assert.ok(
+          pyResults.length > 0,
+          `Python search_institutions("${vector.query}") should return results`
+        );
+        assert.equal(pyResults[0].id, vector.expectedInstitutionId);
+        assert.equal(tsResults[0].id, pyResults[0].id);
+      });
+    }
+  });
 });
+

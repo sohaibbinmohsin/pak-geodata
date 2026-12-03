@@ -46,10 +46,30 @@ export interface CityJson {
   totalAreasCount?: number;
 }
 
+export interface InstitutionBranchJson {
+  id: string;
+  name: string;
+  cityId: string;
+  provinceId: string;
+  aliases?: string[];
+}
+
+export interface InstitutionJson {
+  id: string;
+  name: string;
+  category: 'school' | 'college' | 'university';
+  sector?: 'public' | 'private';
+  cityId?: string;
+  provinceId?: string;
+  aliases?: string[];
+  branches?: InstitutionBranchJson[];
+}
+
 export interface CodegenResult {
   provincesCount: number;
   citiesCount: number;
   areasCount: number;
+  institutionsCount: number;
 }
 
 export function toCamelCase(str: string): string {
@@ -166,9 +186,42 @@ export async function generateTypeScriptData(
   writeFileSync(resolve(npmSrcDir, 'data/cities.ts'), citiesTs, 'utf-8');
   const citiesCount = allCities.length;
 
+  // 5. Educational Institutions (schools, colleges, universities)
+  const institutionsDir = resolve(dataDir, 'institutions');
+  const allInstitutions: InstitutionJson[] = [];
+  if (existsSync(institutionsDir)) {
+    const instFiles = readdirSync(institutionsDir)
+      .filter((f) => f.endsWith('.json'))
+      .sort();
+    for (const f of instFiles) {
+      const instsInFile = JSON.parse(
+        readFileSync(resolve(institutionsDir, f), 'utf-8')
+      ) as InstitutionJson[];
+      for (const inst of instsInFile) {
+        allInstitutions.push({
+          ...inst,
+          aliases: inst.aliases ?? [],
+          branches: (inst.branches ?? []).map((b) => ({
+            ...b,
+            aliases: b.aliases ?? []
+          }))
+        });
+      }
+    }
+  }
+
+  const institutionsTs = `import type { PakistanInstitution } from "../types.js";\n\nexport const institutions: readonly PakistanInstitution[] = ${JSON.stringify(
+    allInstitutions,
+    null,
+    2
+  )};\n`;
+  writeFileSync(resolve(npmSrcDir, 'data/institutions.ts'), institutionsTs, 'utf-8');
+  const institutionsCount = allInstitutions.length;
+
   return {
     provincesCount,
     citiesCount,
-    areasCount
+    areasCount,
+    institutionsCount
   };
 }

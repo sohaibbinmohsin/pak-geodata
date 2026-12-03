@@ -5,9 +5,11 @@ import {
   ProvinceSchema,
   CitySchema,
   AreaSchema,
+  InstitutionSchema,
   Province,
   City,
-  Area
+  Area,
+  Institution
 } from '../pipeline/validators/schema.js';
 import {
   isPointInBoundingBox,
@@ -26,6 +28,7 @@ export interface EntityCounts {
   provinces: number;
   cities: number;
   areas: number;
+  institutions: number;
 }
 
 export interface MultiPackageParityResult {
@@ -42,6 +45,7 @@ export interface VerificationResult {
     provinces: number;
     cities: number;
     areas: number;
+    institutions: number;
   };
   packageStats?: Record<string, EntityCounts>;
 }
@@ -430,6 +434,107 @@ export async function verifyAllData(
     }
   }
 
+  // 5b. Verify institutions/*.json (if present)
+  const institutionsDir = path.join(dataDir, 'institutions');
+  const institutions: Institution[] = [];
+  const institutionIds = new Set<string>();
+  const branchIds = new Set<string>();
+
+  if (fs.existsSync(institutionsDir)) {
+    const expectedCategoryByFile: Record<string, string> = {
+      'schools.json': 'school',
+      'colleges.json': 'college',
+      'universities.json': 'university'
+    };
+
+    const instFiles = fs
+      .readdirSync(institutionsDir)
+      .filter((f) => f.endsWith('.json'))
+      .sort();
+
+    for (const file of instFiles) {
+      const filePath = path.join(institutionsDir, file);
+      try {
+        const rawInstitutions = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+        if (!Array.isArray(rawInstitutions)) {
+          errors.push(`Institution file ${file} must contain an array`);
+          continue;
+        }
+
+        const expectedCategory = expectedCategoryByFile[file];
+
+        for (const inst of rawInstitutions) {
+          const parseResult = InstitutionSchema.safeParse(inst);
+          if (!parseResult.success) {
+            const issues = parseResult.error.issues
+              .map((i) => `${i.path.join('.')}: ${i.message}`)
+              .join(', ');
+            errors.push(`Institution "${inst?.id || 'unknown'}" in ${file} schema error: ${issues}`);
+            continue;
+          }
+
+          const instData = parseResult.data;
+
+          if (expectedCategory && instData.category !== expectedCategory) {
+            errors.push(
+              `Institution "${instData.id}" in ${file} has category "${instData.category}", expected "${expectedCategory}"`
+            );
+          }
+
+          if (institutionIds.has(instData.id)) {
+            errors.push(`Duplicate institution ID: ${instData.id} (found in ${file})`);
+          }
+          institutionIds.add(instData.id);
+
+          if (instData.cityId) {
+            const city = cityMap.get(instData.cityId);
+            if (!city) {
+              errors.push(
+                `Institution "${instData.id}" references unknown cityId: "${instData.cityId}"`
+              );
+            } else if (instData.provinceId && instData.provinceId !== city.provinceId) {
+              errors.push(
+                `Institution "${instData.id}" provinceId "${instData.provinceId}" does not match city "${city.id}" provinceId "${city.provinceId}"`
+              );
+            }
+          } else if (instData.provinceId && provinceIds.size > 0 && !provinceIds.has(instData.provinceId)) {
+            errors.push(
+              `Institution "${instData.id}" references unknown provinceId: "${instData.provinceId}"`
+            );
+          }
+
+          for (const branch of instData.branches) {
+            if (branchIds.has(branch.id)) {
+              errors.push(`Duplicate institution branch ID: ${branch.id}`);
+            }
+            branchIds.add(branch.id);
+
+            if (!branch.id.startsWith(`${instData.id}-`)) {
+              errors.push(
+                `Institution branch ID "${branch.id}" does not start with institution prefix "${instData.id}-"`
+              );
+            }
+
+            const bCity = cityMap.get(branch.cityId);
+            if (!bCity) {
+              errors.push(
+                `Institution branch "${branch.id}" references unknown cityId: "${branch.cityId}"`
+              );
+            } else if (branch.provinceId !== bCity.provinceId) {
+              errors.push(
+                `Institution branch "${branch.id}" provinceId "${branch.provinceId}" does not match city "${bCity.id}" provinceId "${bCity.provinceId}"`
+              );
+            }
+          }
+
+          institutions.push(instData);
+        }
+      } catch (err: unknown) {
+        errors.push(`Failed to read/parse institution file ${filePath}: ${String(err)}`);
+      }
+    }
+  }
+
   // 6. Multi-package parity verification gate across master, NPM, PyPI, Go, Dart, and PHP
   let packageStats: Record<string, EntityCounts> | undefined;
   const shouldCheckPackages = options.checkPackages ?? !options.dataDir;
@@ -448,12 +553,13 @@ export async function verifyAllData(
   if (!options.silent) {
     if (success) {
       console.log('✔ Verification PASSED cleanly.');
-      console.log(`  Provinces: ${provinces.length}`);
-      console.log(`  Cities:    ${cities.length}`);
-      console.log(`  Areas:     ${areas.length}`);
+      console.log(`  Provinces:    ${provinces.length}`);
+      console.log(`  Cities:       ${cities.length}`);
+      console.log(`  Areas:        ${areas.length}`);
+      console.log(`  Institutions: ${institutions.length}`);
       if (shouldCheckPackages) {
         console.log(
-          `✔ Multi-package parity gate PASSED across master, NPM, PyPI, Go, Dart, and PHP (${provinces.length} provinces, ${cities.length} cities, ${areas.length} areas).`
+          `✔ Multi-package parity gate PASSED across master, NPM, PyPI, Go, Dart, and PHP (${provinces.length} provinces, ${cities.length} cities, ${areas.length} areas, ${institutions.length} institutions).`
         );
       }
     } else {
@@ -471,7 +577,8 @@ export async function verifyAllData(
     stats: {
       provinces: provinces.length,
       cities: cities.length,
-      areas: areas.length
+      areas: areas.length,
+      institutions: institutions.length
     },
     packageStats
   };
@@ -503,7 +610,19 @@ export function countMasterJsonEntities(dataDir: string): EntityCounts {
     }
   }
 
-  return { provinces, cities, areas };
+  let institutions = 0;
+  const institutionsDir = path.join(dataDir, 'institutions');
+  if (fs.existsSync(institutionsDir)) {
+    for (const f of fs.readdirSync(institutionsDir)) {
+      if (f.endsWith('.json')) {
+        institutions += (
+          JSON.parse(fs.readFileSync(path.join(institutionsDir, f), 'utf8')) as unknown[]
+        ).length;
+      }
+    }
+  }
+
+  return { provinces, cities, areas, institutions };
 }
 
 export function countNpmEntities(npmDataDir: string): EntityCounts {
@@ -533,7 +652,9 @@ export function countNpmEntities(npmDataDir: string): EntityCounts {
     }
   }
 
-  return { provinces, cities, areas };
+  const institutions = parseTsArray(path.join(npmDataDir, 'institutions.ts')).length;
+
+  return { provinces, cities, areas, institutions };
 }
 
 export function countDartEntities(dartDataDir: string): EntityCounts {
@@ -556,24 +677,32 @@ export function countDartEntities(dartDataDir: string): EntityCounts {
     path.join(dartDataDir, 'areas.dart'),
     'PakistanArea'
   );
+  const institutions = countConstructors(
+    path.join(dartDataDir, 'institutions.dart'),
+    'PakistanInstitution'
+  );
 
-  return { provinces, cities, areas };
+  return { provinces, cities, areas, institutions };
 }
 
 export function countPhpEntities(phpDataDir: string): EntityCounts {
-  function countIdOccurrences(filePath: string): number {
+  function countPatternOccurrences(filePath: string, pattern: RegExp): number {
     if (!fs.existsSync(filePath)) return 0;
     const content = fs.readFileSync(filePath, 'utf8');
-    // Top-level entity records have 'id' => '...' string keys (excluding nested sources provenance integer IDs)
-    const matches = content.match(/'id'\s*=>\s*'/g);
+    const matches = content.match(pattern);
     return matches ? matches.length : 0;
   }
 
-  const provinces = countIdOccurrences(path.join(phpDataDir, 'Provinces.php'));
-  const cities = countIdOccurrences(path.join(phpDataDir, 'Cities.php'));
-  const areas = countIdOccurrences(path.join(phpDataDir, 'Areas.php'));
+  const provinces = countPatternOccurrences(path.join(phpDataDir, 'Provinces.php'), /'id'\s*=>\s*'/g);
+  const cities = countPatternOccurrences(path.join(phpDataDir, 'Cities.php'), /'id'\s*=>\s*'/g);
+  const areas = countPatternOccurrences(path.join(phpDataDir, 'Areas.php'), /'id'\s*=>\s*'/g);
+  // Top-level institution records have 'category' => '...' whereas nested branches do not
+  const institutions = countPatternOccurrences(
+    path.join(phpDataDir, 'Institutions.php'),
+    /'category'\s*=>\s*'/g
+  );
 
-  return { provinces, cities, areas };
+  return { provinces, cities, areas, institutions };
 }
 
 export function verifyMultiPackageParity(
@@ -585,7 +714,8 @@ export function verifyMultiPackageParity(
   const EXPECTED: EntityCounts = {
     provinces: 7,
     cities: 136,
-    areas: 3953
+    areas: 3953,
+    institutions: 288
   };
 
   const targets = [
@@ -644,6 +774,11 @@ export function verifyMultiPackageParity(
       if (counts.areas !== EXPECTED.areas) {
         errors.push(
           `Target "${target.name}" area count mismatch: expected ${EXPECTED.areas}, got ${counts.areas}`
+        );
+      }
+      if (counts.institutions !== EXPECTED.institutions) {
+        errors.push(
+          `Target "${target.name}" institution count mismatch: expected ${EXPECTED.institutions}, got ${counts.institutions}`
         );
       }
     } catch (err: unknown) {

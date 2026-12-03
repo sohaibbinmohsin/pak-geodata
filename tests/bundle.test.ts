@@ -131,4 +131,48 @@ describe('Packaging, Subpath Exports & Distribution Bundles', () => {
       assert.ok(existsSync(f), `Expected file to exist: ${f}`);
     }
   });
+
+  test('institutions subpath export is configured and builds isolated ESM, CJS, and DTS bundles', async () => {
+    const pkgPath = resolve(process.cwd(), 'packages/npm/package.json');
+    const pkg = JSON.parse(readFileSync(pkgPath, 'utf-8'));
+
+    assert.deepEqual(pkg.exports['./institutions'], {
+      types: './dist/institutions.d.ts',
+      import: './dist/institutions.js',
+      require: './dist/institutions.cjs'
+    });
+
+    const esmInst = resolve(distDir, 'institutions.js');
+    const cjsInst = resolve(distDir, 'institutions.cjs');
+    const dtsInst = resolve(distDir, 'institutions.d.ts');
+
+    assert.ok(existsSync(esmInst), 'institutions.js must exist');
+    assert.ok(existsSync(cjsInst), 'institutions.cjs must exist');
+    assert.ok(existsSync(dtsInst), 'institutions.d.ts must exist');
+
+    // Verify root index & hierarchy bundles do NOT pull in institutions (zero bundle cost)
+    const rootIndexSrc = readFileSync(resolve(distDir, 'index.js'), 'utf-8');
+    const hierarchySrc = readFileSync(esmHierarchy, 'utf-8');
+    assert.ok(!rootIndexSrc.includes('institutions'), 'index.js must not import institutions');
+    assert.ok(!hierarchySrc.includes('institutions'), 'hierarchy.js must not import institutions');
+
+    // Verify both ESM and CJS subpath imports work identically
+    const esm = await import(esmInst);
+    const cjs = require(cjsInst);
+
+    for (const mod of [esm, cjs]) {
+      assert.equal(typeof mod.getAllInstitutions, 'function');
+      assert.equal(typeof mod.getInstitutionById, 'function');
+      assert.equal(typeof mod.getInstitutionsByCategory, 'function');
+      assert.equal(typeof mod.getInstitutionsByCity, 'function');
+      assert.equal(typeof mod.getInstitutionsByProvince, 'function');
+      assert.equal(typeof mod.getBranchesByInstitution, 'function');
+      assert.equal(typeof mod.searchInstitutions, 'function');
+
+      assert.equal(mod.getAllInstitutions().length, 288);
+      assert.equal(mod.searchInstitutions('SMIU')[0]?.id, 'smiu');
+      assert.equal(mod.searchInstitutions('PAF Chapter')[0]?.id, 'the-city-school');
+    }
+  });
 });
+

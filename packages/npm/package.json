@@ -22,6 +22,11 @@
       "import": "./dist/hierarchy.js",
       "require": "./dist/hierarchy.cjs"
     },
+    "./institutions": {
+      "types": "./dist/institutions.d.ts",
+      "import": "./dist/institutions.js",
+      "require": "./dist/institutions.cjs"
+    },
     "./areas/*": {
       "types": "./dist/areas/*.d.ts",
       "import": "./dist/areas/*.js",

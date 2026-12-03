@@ -131,3 +131,34 @@ export type CityId =
   | 'faisalabad'
   | (string & {});
 
+export type InstitutionCategory = 'school' | 'college' | 'university';
+
+export type InstitutionSector = 'public' | 'private';
+
+export interface InstitutionBranch {
+  id: string;
+  name: string;
+  cityId: string;
+  provinceId: string;
+  aliases: string[];
+}
+
+export interface PakistanInstitution {
+  id: string;
+  name: string;
+  category: InstitutionCategory;
+  sector?: InstitutionSector;
+  cityId?: string;
+  provinceId?: string;
+  aliases: string[];
+  branches: InstitutionBranch[];
+}
+
+export interface InstitutionSearchOptions {
+  category?: InstitutionCategory;
+  cityId?: string;
+  provinceId?: string;
+  limit?: number;
+}
+
+
