@@ -473,10 +473,10 @@ class TestPakGeodata(unittest.TestCase):
         )
 
         all_insts = get_all_institutions()
-        self.assertEqual(len(all_insts), 288)
+        self.assertEqual(len(all_insts), 405)
         self.assertEqual(len(get_institutions_by_category("school")), 61)
         self.assertEqual(len(get_institutions_by_category("college")), 68)
-        self.assertEqual(len(get_institutions_by_category("university")), 159)
+        self.assertEqual(len(get_institutions_by_category("university")), 276)
 
         # Issue #25 required institutions & branch aliases
         smiu = get_institution_by_id("smiu")
@@ -504,6 +504,8 @@ class TestPakGeodata(unittest.TestCase):
         self.assertEqual(search_institutions("JUW")[0].id, "jinnah-university-for-women")
         self.assertEqual(search_institutions("PAF Chapter")[0].id, "the-city-school")
         self.assertEqual(search_institutions("GIKI")[0].id, "giki")
+        self.assertEqual(search_institutions("University of Home Economics")[0].id, "uhe")
+        self.assertEqual(search_institutions("Lahore College of Women")[0].id, "lcwu")
         self.assertEqual(
             search_institutions("Beaconhouse", category="college")[0].id,
             "beaconhouse-college-programme",

@@ -290,11 +290,11 @@ void main() {
   });
 
   group('Educational Institutions', () {
-    test('loads all 288 verified educational institutions across 3 categories', () {
-      expect(getAllInstitutions().length, equals(288));
+    test('loads all 405 verified educational institutions across 3 categories', () {
+      expect(getAllInstitutions().length, equals(405));
       expect(getInstitutionsByCategory('school').length, equals(61));
       expect(getInstitutionsByCategory('college').length, equals(68));
-      expect(getInstitutionsByCategory('university').length, equals(159));
+      expect(getInstitutionsByCategory('university').length, equals(276));
     });
 
     test('includes Issue #25 institutions and branch aliases', () {
@@ -329,6 +329,14 @@ void main() {
         equals('the-city-school'),
       );
       expect(searchInstitutions('GIKI').first.id, equals('giki'));
+      expect(
+        searchInstitutions('University of Home Economics').first.id,
+        equals('uhe'),
+      );
+      expect(
+        searchInstitutions('Lahore College of Women').first.id,
+        equals('lcwu'),
+      );
 
       final bcp = searchInstitutions(
         'Beaconhouse',

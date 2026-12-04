@@ -715,7 +715,7 @@ export function verifyMultiPackageParity(
     provinces: 7,
     cities: 136,
     areas: 3953,
-    institutions: 288
+    institutions: 405
   };
 
   const targets = [

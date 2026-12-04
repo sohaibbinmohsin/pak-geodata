@@ -1,3 +1,9 @@
+## 0.12.0
+
+- Expanded verified Pakistani cities & tehsils coverage from 79 to 136 across all 7 provinces and territories, plus 15 new colloquial city aliases (`ryk`, `dg khan`, `di khan`, `swat`, `wah`, `shaheed benazirabad`, etc.).
+- Added comprehensive offline educational institutions dataset covering 405 verified Pakistani institutions (61 schools, 68 colleges, 276 HEC-recognized universities) and 571 multi-campus branches linked to verified `cityId` / `provinceId`.
+- Added tree-shakeable `package:pak_geodata/institutions.dart` subpath export with `getAllInstitutions`, `getInstitutionById`, `getInstitutionsByCategory`, `getInstitutionsByCity`, `getInstitutionsByProvince`, `getBranchesByInstitution`, and `searchInstitutions`.
+
 ## 0.11.0
 
 - Added official PHP package (`sohaibbinmohsin/pak-geodata`) with pre-compiled OPcache arrays.

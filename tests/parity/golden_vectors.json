@@ -6,7 +6,7 @@
     "provinces": 7,
     "cities": 136,
     "areas": 3953,
-    "institutions": 288
+    "institutions": 405
   },
   "postalCodeLookups": [
     {
@@ -176,6 +176,18 @@
     {
       "query": "PGC",
       "expectedInstitutionId": "punjab-group-of-colleges"
+    },
+    {
+      "query": "University of Home Economics",
+      "expectedInstitutionId": "uhe"
+    },
+    {
+      "query": "Lahore College of Women",
+      "expectedInstitutionId": "lcwu"
+    },
+    {
+      "query": "NUTECH",
+      "expectedInstitutionId": "nutech"
     }
   ]
 }

@@ -80,7 +80,7 @@ function runPython<T = unknown>(code: string): T {
 
 describe('Cross-Language Golden Vectors Parity Suite (TypeScript & Python)', () => {
   describe('Dataset Count Parity Gate', () => {
-    test('TypeScript package holds exact entity counts (7 provinces, 136 cities, 3953 areas, 288 institutions)', () => {
+    test('TypeScript package holds exact entity counts (7 provinces, 136 cities, 3953 areas, 405 institutions)', () => {
       const provinces = getAllProvinces();
       const cities = getAllCities();
       const areas = getAllAreas();
@@ -92,7 +92,7 @@ describe('Cross-Language Golden Vectors Parity Suite (TypeScript & Python)', () 
       assert.equal(institutions.length, vectors.datasetCounts.institutions);
     });
 
-    test('Python package holds exact entity counts (7 provinces, 136 cities, 3953 areas, 288 institutions)', () => {
+    test('Python package holds exact entity counts (7 provinces, 136 cities, 3953 areas, 405 institutions)', () => {
       const counts = runPython<{
         provinces: number;
         cities: number;

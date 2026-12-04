@@ -92,7 +92,7 @@ composer require sohaibbinmohsin/pak-geodata
 | **Provinces & Territories** | **7** | 100% of Pakistan | Punjab, Sindh, KPK, Balochistan, Islamabad (ICT), Azad Jammu & Kashmir (AJK), Gilgit-Baltistan |
 | **Verified Cities** | **136** | National City & Tehsil Coverage | District centroids, bounding boxes, administrative divisions, 5-digit postal code ranges |
 | **Foundational & Metro Urban Areas** | **3,953** | 79 Major & Secondary Cities Across All 7 Territories | Foundational & verified areas spanning metropolitan centers, regional economic hubs, and secondary cities |
-| **Educational Institutions** | **288** | 61 Schools, 68 Colleges, 159 Universities (562 Campuses/Branches) | Tree-shakeable `pak-geodata/institutions` subpath with aliases, acronyms, and multi-campus hierarchies linked to verified `cityId` / `provinceId` |
+| **Educational Institutions** | **405** | 61 Schools, 68 Colleges, 276 Universities (571 Campuses/Branches) | Tree-shakeable `pak-geodata/institutions` subpath with aliases, acronyms, and multi-campus hierarchies linked to verified `cityId` / `provinceId` |
 
 ---
 

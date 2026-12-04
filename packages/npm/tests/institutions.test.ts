@@ -10,9 +10,9 @@ import {
   searchInstitutions
 } from '../src/institutions.js';
 
-test('getAllInstitutions returns all 288 verified educational institutions across 3 categories', () => {
+test('getAllInstitutions returns all 405 verified educational institutions across 3 categories', () => {
   const all = getAllInstitutions();
-  assert.equal(all.length, 288);
+  assert.equal(all.length, 405);
 
   const schools = getInstitutionsByCategory('school');
   const colleges = getInstitutionsByCategory('college');
@@ -20,7 +20,7 @@ test('getAllInstitutions returns all 288 verified educational institutions acros
 
   assert.equal(schools.length, 61);
   assert.equal(colleges.length, 68);
-  assert.equal(universities.length, 159);
+  assert.equal(universities.length, 276);
   assert.equal(schools.length + colleges.length + universities.length, all.length);
 });
 
@@ -174,6 +174,9 @@ test('searchInstitutions ranks aliases, branch aliases, multi-token queries, fil
   assert.equal(searchInstitutions('PGC')[0]?.id, 'punjab-group-of-colleges');
   assert.equal(searchInstitutions('Heuser')[0]?.id, 'heuser-college');
   assert.equal(searchInstitutions('GIKI')[0]?.id, 'giki');
+  assert.equal(searchInstitutions('University of Home Economics')[0]?.id, 'uhe');
+  assert.equal(searchInstitutions('Lahore College of Women')[0]?.id, 'lcwu');
+  assert.equal(searchInstitutions('NUTECH')[0]?.id, 'nutech');
 
   // Category filter
   const beaconhouseColleges = searchInstitutions('Beaconhouse', { category: 'college' });

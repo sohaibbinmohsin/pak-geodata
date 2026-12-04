@@ -475,8 +475,8 @@ func TestConcurrentAccess(t *testing.T) {
 
 func TestInstitutions(t *testing.T) {
 	all := GetAllInstitutions()
-	if len(all) != 288 {
-		t.Fatalf("expected 288 institutions, got %d", len(all))
+	if len(all) != 405 {
+		t.Fatalf("expected 405 institutions, got %d", len(all))
 	}
 
 	if got := len(GetInstitutionsByCategory("school")); got != 61 {
@@ -485,8 +485,8 @@ func TestInstitutions(t *testing.T) {
 	if got := len(GetInstitutionsByCategory("college")); got != 68 {
 		t.Errorf("expected 68 colleges, got %d", got)
 	}
-	if got := len(GetInstitutionsByCategory("university")); got != 159 {
-		t.Errorf("expected 159 universities, got %d", got)
+	if got := len(GetInstitutionsByCategory("university")); got != 276 {
+		t.Errorf("expected 276 universities, got %d", got)
 	}
 
 	// Issue #25 required institutions
@@ -503,6 +503,9 @@ func TestInstitutions(t *testing.T) {
 	}
 	if _, ok := GetInstitutionByID("ziauddin-university"); !ok {
 		t.Fatal("expected Ziauddin University to be found")
+	}
+	if _, ok := GetInstitutionByID("uhe"); !ok {
+		t.Fatal("expected University of Home Economics (uhe) to be found")
 	}
 
 	tcsBranches := GetBranchesByInstitution("the-city-school")
@@ -526,6 +529,12 @@ func TestInstitutions(t *testing.T) {
 	}
 	if res := SearchInstitutions("PAF Chapter", nil); len(res) == 0 || res[0].ID != "the-city-school" {
 		t.Fatalf("expected PAF Chapter top search hit to be the-city-school, got %+v", res)
+	}
+	if res := SearchInstitutions("University of Home Economics", nil); len(res) == 0 || res[0].ID != "uhe" {
+		t.Fatalf("expected UHE top search hit, got %+v", res)
+	}
+	if res := SearchInstitutions("Lahore College of Women", nil); len(res) == 0 || res[0].ID != "lcwu" {
+		t.Fatalf("expected LCWU top search hit, got %+v", res)
 	}
 	if res := SearchInstitutions("Beaconhouse", &InstitutionSearchOptions{Category: "college"}); len(res) == 0 || res[0].ID != "beaconhouse-college-programme" {
 		t.Fatalf("expected BCP when filtering Beaconhouse by college, got %+v", res)

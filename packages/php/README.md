@@ -315,7 +315,7 @@ All methods are static on `PakGeoData\PakGeoData`:
 | `getNearestArea(Coordinates $coords, ?string $cityId = null, ?float $maxRadiusKm = null, ?string $provinceId = null)` | `?NearestAreaResult` | Finds the closest area to target coordinates |
 | `searchAreas(string $query, ?string $cityId = null, int $limit = 20, ?string $provinceId = null)` | `array<SearchResult>` | Multi-script ranked search across English, Urdu, and aliases |
 | `normalizeUrduText(string $text)` | `string` | Standard Urdu NLP normalization (diacritics, letters, digits) |
-| `getAllInstitutions()` | `array<Institution>` | Returns all 288 verified Pakistani schools, colleges, and universities |
+| `getAllInstitutions()` | `array<Institution>` | Returns all 405 verified Pakistani schools, colleges, and universities |
 | `getInstitutionById(string $id)` | `?Institution` | Finds an institution by canonical slug (case-insensitive) |
 | `getInstitutionsByCategory(string $category)` | `array<Institution>` | Filters institutions by `school`, `college`, or `university` |
 | `getInstitutionsByCity(string $cityId)` | `array<Institution>` | Returns institutions located in or operating a branch in `$cityId` |
@@ -332,7 +332,7 @@ In traditional PHP applications, reading large JSON files on every request incur
 2. `json_decode()` consumes CPU cycles and transient memory allocation.
 
 `pak-geodata` solves this through code-generated native PHP return arrays (`src/Data/Provinces.php`, `src/Data/Cities.php`, `src/Data/Areas.php`, `src/Data/Institutions.php`). When OPcache is enabled:
-- The compiled PHP bytecode of all 3,953 areas, 136 cities, 7 provinces, and 288 educational institutions is loaded once into shared memory (`SHM`).
+- The compiled PHP bytecode of all 3,953 areas, 136 cities, 7 provinces, and 405 educational institutions is loaded once into shared memory (`SHM`).
 - Successive web requests share the pre-allocated memory structures with zero re-parsing.
 - Static lookup dictionaries are constructed lazily on first access and cached statically for the lifetime of worker processes in long-running runtimes (Laravel Octane, Swoole, RoadRunner, FrankenPHP).
 

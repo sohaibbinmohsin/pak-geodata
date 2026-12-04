@@ -6,14 +6,72 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["NUST"],
+    "aliases": [
+      "NUST"
+    ],
     "branches": [
-      { "id": "nust-islamabad-h12", "name": "H-12 Main Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["NUST H-12", "SEECS", "NBS", "SMME"] },
-      { "id": "nust-rawalpindi-eme", "name": "College of Electrical & Mechanical Engineering (CEME), Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["NUST EME", "CEME"] },
-      { "id": "nust-rawalpindi-mcs", "name": "Military College of Signals (MCS), Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["NUST MCS", "MCS"] },
-      { "id": "nust-nowshera-cae", "name": "College of Aeronautical Engineering (CAE), Risalpur", "cityId": "nowshera", "provinceId": "kpk", "aliases": ["NUST CAE", "CAE Risalpur"] },
-      { "id": "nust-karachi-pnec", "name": "Pakistan Navy Engineering College (PNEC), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["NUST PNEC", "PNEC"] },
-      { "id": "nust-quetta-nbc", "name": "NUST Balochistan Campus (NBC), Quetta", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["NUST Quetta", "NBC Quetta"] }
+      {
+        "id": "nust-islamabad-h12",
+        "name": "H-12 Main Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "NUST H-12",
+          "SEECS",
+          "NBS",
+          "SMME"
+        ]
+      },
+      {
+        "id": "nust-rawalpindi-eme",
+        "name": "College of Electrical & Mechanical Engineering (CEME), Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "NUST EME",
+          "CEME"
+        ]
+      },
+      {
+        "id": "nust-rawalpindi-mcs",
+        "name": "Military College of Signals (MCS), Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "NUST MCS",
+          "MCS"
+        ]
+      },
+      {
+        "id": "nust-nowshera-cae",
+        "name": "College of Aeronautical Engineering (CAE), Risalpur",
+        "cityId": "nowshera",
+        "provinceId": "kpk",
+        "aliases": [
+          "NUST CAE",
+          "CAE Risalpur"
+        ]
+      },
+      {
+        "id": "nust-karachi-pnec",
+        "name": "Pakistan Navy Engineering College (PNEC), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "NUST PNEC",
+          "PNEC"
+        ]
+      },
+      {
+        "id": "nust-quetta-nbc",
+        "name": "NUST Balochistan Campus (NBC), Quetta",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "NUST Quetta",
+          "NBC Quetta"
+        ]
+      }
     ]
   },
   {
@@ -23,7 +81,9 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["LUMS"],
+    "aliases": [
+      "LUMS"
+    ],
     "branches": []
   },
   {
@@ -33,12 +93,50 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["PU", "Punjab University", "PUCIT"],
+    "aliases": [
+      "PU",
+      "Punjab University",
+      "PUCIT"
+    ],
     "branches": [
-      { "id": "university-of-the-punjab-quaid-e-azam", "name": "Quaid-e-Azam (New) Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["PU New Campus"] },
-      { "id": "university-of-the-punjab-allama-iqbal", "name": "Allama Iqbal (Old) Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["PU Old Campus"] },
-      { "id": "university-of-the-punjab-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["PU Gujranwala", "PUGC"] },
-      { "id": "university-of-the-punjab-jhelum", "name": "Jhelum Campus", "cityId": "jhelum", "provinceId": "punjab", "aliases": ["PU Jhelum", "PUJC"] }
+      {
+        "id": "university-of-the-punjab-quaid-e-azam",
+        "name": "Quaid-e-Azam (New) Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "PU New Campus"
+        ]
+      },
+      {
+        "id": "university-of-the-punjab-allama-iqbal",
+        "name": "Allama Iqbal (Old) Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "PU Old Campus"
+        ]
+      },
+      {
+        "id": "university-of-the-punjab-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "PU Gujranwala",
+          "PUGC"
+        ]
+      },
+      {
+        "id": "university-of-the-punjab-jhelum",
+        "name": "Jhelum Campus",
+        "cityId": "jhelum",
+        "provinceId": "punjab",
+        "aliases": [
+          "PU Jhelum",
+          "PUJC"
+        ]
+      }
     ]
   },
   {
@@ -48,14 +146,68 @@
     "sector": "private",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["FAST", "FAST-NUCES", "NUCES", "FAST University"],
+    "aliases": [
+      "FAST",
+      "FAST-NUCES",
+      "NUCES",
+      "FAST University"
+    ],
     "branches": [
-      { "id": "fast-nuces-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["FAST Islamabad"] },
-      { "id": "fast-nuces-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["FAST Lahore"] },
-      { "id": "fast-nuces-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["FAST Karachi"] },
-      { "id": "fast-nuces-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["FAST Peshawar"] },
-      { "id": "fast-nuces-chiniot-faisalabad", "name": "Chiniot-Faisalabad Campus", "cityId": "chiniot", "provinceId": "punjab", "aliases": ["FAST CFD", "FAST Faisalabad"] },
-      { "id": "fast-nuces-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["FAST Multan"] }
+      {
+        "id": "fast-nuces-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "FAST Islamabad"
+        ]
+      },
+      {
+        "id": "fast-nuces-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "FAST Lahore"
+        ]
+      },
+      {
+        "id": "fast-nuces-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "FAST Karachi"
+        ]
+      },
+      {
+        "id": "fast-nuces-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "FAST Peshawar"
+        ]
+      },
+      {
+        "id": "fast-nuces-chiniot-faisalabad",
+        "name": "Chiniot-Faisalabad Campus",
+        "cityId": "chiniot",
+        "provinceId": "punjab",
+        "aliases": [
+          "FAST CFD",
+          "FAST Faisalabad"
+        ]
+      },
+      {
+        "id": "fast-nuces-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "FAST Multan"
+        ]
+      }
     ]
   },
   {
@@ -65,15 +217,75 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["COMSATS", "CUI", "CIIT"],
+    "aliases": [
+      "COMSATS",
+      "CUI",
+      "CIIT"
+    ],
     "branches": [
-      { "id": "comsats-university-islamabad", "name": "Islamabad Campus (Park Road)", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["COMSATS Islamabad"] },
-      { "id": "comsats-university-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["COMSATS Lahore"] },
-      { "id": "comsats-university-abbottabad", "name": "Abbottabad Campus", "cityId": "abbottabad", "provinceId": "kpk", "aliases": ["COMSATS Abbottabad"] },
-      { "id": "comsats-university-wah", "name": "Wah Campus", "cityId": "wah-cantt", "provinceId": "punjab", "aliases": ["COMSATS Wah"] },
-      { "id": "comsats-university-attock", "name": "Attock Campus", "cityId": "attock", "provinceId": "punjab", "aliases": ["COMSATS Attock"] },
-      { "id": "comsats-university-sahiwal", "name": "Sahiwal Campus", "cityId": "sahiwal", "provinceId": "punjab", "aliases": ["COMSATS Sahiwal"] },
-      { "id": "comsats-university-vehari", "name": "Vehari Campus", "cityId": "vehari", "provinceId": "punjab", "aliases": ["COMSATS Vehari"] }
+      {
+        "id": "comsats-university-islamabad",
+        "name": "Islamabad Campus (Park Road)",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "COMSATS Islamabad"
+        ]
+      },
+      {
+        "id": "comsats-university-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "COMSATS Lahore"
+        ]
+      },
+      {
+        "id": "comsats-university-abbottabad",
+        "name": "Abbottabad Campus",
+        "cityId": "abbottabad",
+        "provinceId": "kpk",
+        "aliases": [
+          "COMSATS Abbottabad"
+        ]
+      },
+      {
+        "id": "comsats-university-wah",
+        "name": "Wah Campus",
+        "cityId": "wah-cantt",
+        "provinceId": "punjab",
+        "aliases": [
+          "COMSATS Wah"
+        ]
+      },
+      {
+        "id": "comsats-university-attock",
+        "name": "Attock Campus",
+        "cityId": "attock",
+        "provinceId": "punjab",
+        "aliases": [
+          "COMSATS Attock"
+        ]
+      },
+      {
+        "id": "comsats-university-sahiwal",
+        "name": "Sahiwal Campus",
+        "cityId": "sahiwal",
+        "provinceId": "punjab",
+        "aliases": [
+          "COMSATS Sahiwal"
+        ]
+      },
+      {
+        "id": "comsats-university-vehari",
+        "name": "Vehari Campus",
+        "cityId": "vehari",
+        "provinceId": "punjab",
+        "aliases": [
+          "COMSATS Vehari"
+        ]
+      }
     ]
   },
   {
@@ -83,13 +295,57 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["AU", "Air Uni"],
+    "aliases": [
+      "AU",
+      "Air Uni"
+    ],
     "branches": [
-      { "id": "air-university-islamabad", "name": "Main Campus (E-9), Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["AU Islamabad"] },
-      { "id": "air-university-kamra", "name": "Aerospace & Aviation Campus, Kamra", "cityId": "kamra", "provinceId": "punjab", "aliases": ["AU Kamra", "AACK"] },
-      { "id": "air-university-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["AU Multan"] },
-      { "id": "air-university-kharian", "name": "Kharian Campus", "cityId": "kharian", "provinceId": "punjab", "aliases": ["AU Kharian"] },
-      { "id": "air-university-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["AU Karachi"] }
+      {
+        "id": "air-university-islamabad",
+        "name": "Main Campus (E-9), Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "AU Islamabad"
+        ]
+      },
+      {
+        "id": "air-university-kamra",
+        "name": "Aerospace & Aviation Campus, Kamra",
+        "cityId": "kamra",
+        "provinceId": "punjab",
+        "aliases": [
+          "AU Kamra",
+          "AACK"
+        ]
+      },
+      {
+        "id": "air-university-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "AU Multan"
+        ]
+      },
+      {
+        "id": "air-university-kharian",
+        "name": "Kharian Campus",
+        "cityId": "kharian",
+        "provinceId": "punjab",
+        "aliases": [
+          "AU Kharian"
+        ]
+      },
+      {
+        "id": "air-university-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "AU Karachi"
+        ]
+      }
     ]
   },
   {
@@ -99,12 +355,54 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["BU", "Bahria", "BUIC", "BUKC", "BULC"],
+    "aliases": [
+      "BU",
+      "Bahria",
+      "BUIC",
+      "BUKC",
+      "BULC"
+    ],
     "branches": [
-      { "id": "bahria-university-islamabad-e8", "name": "Islamabad E-8 Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["BUIC E-8", "Bahria Islamabad"] },
-      { "id": "bahria-university-islamabad-h11", "name": "Islamabad H-11 Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["BUIC H-11"] },
-      { "id": "bahria-university-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BUKC", "Bahria Karachi", "BUMDC"] },
-      { "id": "bahria-university-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BULC", "Bahria Lahore"] }
+      {
+        "id": "bahria-university-islamabad-e8",
+        "name": "Islamabad E-8 Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "BUIC E-8",
+          "Bahria Islamabad"
+        ]
+      },
+      {
+        "id": "bahria-university-islamabad-h11",
+        "name": "Islamabad H-11 Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "BUIC H-11"
+        ]
+      },
+      {
+        "id": "bahria-university-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "BUKC",
+          "Bahria Karachi",
+          "BUMDC"
+        ]
+      },
+      {
+        "id": "bahria-university-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BULC",
+          "Bahria Lahore"
+        ]
+      }
     ]
   },
   {
@@ -114,13 +412,58 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["UET", "UET Lahore"],
+    "aliases": [
+      "UET",
+      "UET Lahore"
+    ],
     "branches": [
-      { "id": "uet-lahore-main", "name": "Main Campus (GT Road), Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["UET Main Campus"] },
-      { "id": "uet-lahore-ksk", "name": "New Campus (Kala Shah Kaku)", "cityId": "sheikhupura", "provinceId": "punjab", "aliases": ["UET KSK", "Kala Shah Kaku"] },
-      { "id": "uet-lahore-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["UET Faisalabad"] },
-      { "id": "uet-lahore-rachna-gujranwala", "name": "Rachna College of Engineering & Technology, Gujranwala", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["RCET", "UET Gujranwala"] },
-      { "id": "uet-lahore-narowal", "name": "Narowal Campus", "cityId": "narowal", "provinceId": "punjab", "aliases": ["UET Narowal"] }
+      {
+        "id": "uet-lahore-main",
+        "name": "Main Campus (GT Road), Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "UET Main Campus"
+        ]
+      },
+      {
+        "id": "uet-lahore-ksk",
+        "name": "New Campus (Kala Shah Kaku)",
+        "cityId": "sheikhupura",
+        "provinceId": "punjab",
+        "aliases": [
+          "UET KSK",
+          "Kala Shah Kaku"
+        ]
+      },
+      {
+        "id": "uet-lahore-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "UET Faisalabad"
+        ]
+      },
+      {
+        "id": "uet-lahore-rachna-gujranwala",
+        "name": "Rachna College of Engineering & Technology, Gujranwala",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "RCET",
+          "UET Gujranwala"
+        ]
+      },
+      {
+        "id": "uet-lahore-narowal",
+        "name": "Narowal Campus",
+        "cityId": "narowal",
+        "provinceId": "punjab",
+        "aliases": [
+          "UET Narowal"
+        ]
+      }
     ]
   },
   {
@@ -130,10 +473,29 @@
     "sector": "public",
     "cityId": "taxila",
     "provinceId": "punjab",
-    "aliases": ["UET Taxila", "UETT"],
+    "aliases": [
+      "UET Taxila",
+      "UETT"
+    ],
     "branches": [
-      { "id": "uet-taxila-main", "name": "Main Campus, Taxila", "cityId": "taxila", "provinceId": "punjab", "aliases": ["UETT Main"] },
-      { "id": "uet-taxila-chakwal", "name": "Chakwal Campus", "cityId": "chakwal", "provinceId": "punjab", "aliases": ["UET Chakwal"] }
+      {
+        "id": "uet-taxila-main",
+        "name": "Main Campus, Taxila",
+        "cityId": "taxila",
+        "provinceId": "punjab",
+        "aliases": [
+          "UETT Main"
+        ]
+      },
+      {
+        "id": "uet-taxila-chakwal",
+        "name": "Chakwal Campus",
+        "cityId": "chakwal",
+        "provinceId": "punjab",
+        "aliases": [
+          "UET Chakwal"
+        ]
+      }
     ]
   },
   {
@@ -143,13 +505,56 @@
     "sector": "public",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["UET Peshawar", "UETP"],
+    "aliases": [
+      "UET Peshawar",
+      "UETP"
+    ],
     "branches": [
-      { "id": "uet-peshawar-main", "name": "Main Campus, Peshawar", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["UETP Main"] },
-      { "id": "uet-peshawar-jalozai", "name": "Jalozai Campus", "cityId": "nowshera", "provinceId": "kpk", "aliases": ["UET Jalozai"] },
-      { "id": "uet-peshawar-abbottabad", "name": "Abbottabad Campus", "cityId": "abbottabad", "provinceId": "kpk", "aliases": ["UET Abbottabad"] },
-      { "id": "uet-peshawar-bannu", "name": "Bannu Campus", "cityId": "bannu", "provinceId": "kpk", "aliases": ["UET Bannu"] },
-      { "id": "uet-peshawar-kohat", "name": "Kohat Campus", "cityId": "kohat", "provinceId": "kpk", "aliases": ["UET Kohat"] }
+      {
+        "id": "uet-peshawar-main",
+        "name": "Main Campus, Peshawar",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "UETP Main"
+        ]
+      },
+      {
+        "id": "uet-peshawar-jalozai",
+        "name": "Jalozai Campus",
+        "cityId": "nowshera",
+        "provinceId": "kpk",
+        "aliases": [
+          "UET Jalozai"
+        ]
+      },
+      {
+        "id": "uet-peshawar-abbottabad",
+        "name": "Abbottabad Campus",
+        "cityId": "abbottabad",
+        "provinceId": "kpk",
+        "aliases": [
+          "UET Abbottabad"
+        ]
+      },
+      {
+        "id": "uet-peshawar-bannu",
+        "name": "Bannu Campus",
+        "cityId": "bannu",
+        "provinceId": "kpk",
+        "aliases": [
+          "UET Bannu"
+        ]
+      },
+      {
+        "id": "uet-peshawar-kohat",
+        "name": "Kohat Campus",
+        "cityId": "kohat",
+        "provinceId": "kpk",
+        "aliases": [
+          "UET Kohat"
+        ]
+      }
     ]
   },
   {
@@ -159,7 +564,10 @@
     "sector": "public",
     "cityId": "mardan",
     "provinceId": "kpk",
-    "aliases": ["UET Mardan", "UETM"],
+    "aliases": [
+      "UET Mardan",
+      "UETM"
+    ],
     "branches": []
   },
   {
@@ -169,11 +577,38 @@
     "sector": "public",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["NED", "NEDUET"],
+    "aliases": [
+      "NED",
+      "NEDUET"
+    ],
     "branches": [
-      { "id": "ned-university-main", "name": "Main Campus (University Road), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["NED Main Campus"] },
-      { "id": "ned-university-city", "name": "City Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["NED City Campus"] },
-      { "id": "ned-university-lej", "name": "LEJ Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["NED LEJ"] }
+      {
+        "id": "ned-university-main",
+        "name": "Main Campus (University Road), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "NED Main Campus"
+        ]
+      },
+      {
+        "id": "ned-university-city",
+        "name": "City Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "NED City Campus"
+        ]
+      },
+      {
+        "id": "ned-university-lej",
+        "name": "LEJ Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "NED LEJ"
+        ]
+      }
     ]
   },
   {
@@ -183,10 +618,29 @@
     "sector": "public",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["IBA", "IBA Karachi"],
+    "aliases": [
+      "IBA",
+      "IBA Karachi"
+    ],
     "branches": [
-      { "id": "iba-karachi-main", "name": "Main Campus (University Road), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["IBA Main Campus"] },
-      { "id": "iba-karachi-city", "name": "City Campus (Saddar), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["IBA City Campus"] }
+      {
+        "id": "iba-karachi-main",
+        "name": "Main Campus (University Road), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "IBA Main Campus"
+        ]
+      },
+      {
+        "id": "iba-karachi-city",
+        "name": "City Campus (Saddar), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "IBA City Campus"
+        ]
+      }
     ]
   },
   {
@@ -196,7 +650,10 @@
     "sector": "private",
     "cityId": "topi",
     "provinceId": "kpk",
-    "aliases": ["GIKI", "GIK Institute"],
+    "aliases": [
+      "GIKI",
+      "GIK Institute"
+    ],
     "branches": []
   },
   {
@@ -206,7 +663,12 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["FCCU", "FCC", "FC College", "Forman Christian College"],
+    "aliases": [
+      "FCCU",
+      "FCC",
+      "FC College",
+      "Forman Christian College"
+    ],
     "branches": []
   },
   {
@@ -216,10 +678,31 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["GCU", "GCU Lahore", "GC Lahore", "Ravians"],
+    "aliases": [
+      "GCU",
+      "GCU Lahore",
+      "GC Lahore",
+      "Ravians"
+    ],
     "branches": [
-      { "id": "gcu-lahore-main", "name": "Main Campus (Katchery Road), Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["GCU Main"] },
-      { "id": "gcu-lahore-ksk", "name": "New Campus (Kala Shah Kaku)", "cityId": "sheikhupura", "provinceId": "punjab", "aliases": ["GCU KSK"] }
+      {
+        "id": "gcu-lahore-main",
+        "name": "Main Campus (Katchery Road), Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "GCU Main"
+        ]
+      },
+      {
+        "id": "gcu-lahore-ksk",
+        "name": "New Campus (Kala Shah Kaku)",
+        "cityId": "sheikhupura",
+        "provinceId": "punjab",
+        "aliases": [
+          "GCU KSK"
+        ]
+      }
     ]
   },
   {
@@ -229,7 +712,9 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["UCP"],
+    "aliases": [
+      "UCP"
+    ],
     "branches": []
   },
   {
@@ -239,10 +724,28 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["UMT"],
+    "aliases": [
+      "UMT"
+    ],
     "branches": [
-      { "id": "umt-lahore", "name": "Lahore Main Campus (Johar Town)", "cityId": "lahore", "provinceId": "punjab", "aliases": ["UMT Lahore"] },
-      { "id": "umt-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["UMT Sialkot"] }
+      {
+        "id": "umt-lahore",
+        "name": "Lahore Main Campus (Johar Town)",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "UMT Lahore"
+        ]
+      },
+      {
+        "id": "umt-sialkot",
+        "name": "Sialkot Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "UMT Sialkot"
+        ]
+      }
     ]
   },
   {
@@ -252,10 +755,29 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["UOL", "University of Lahore"],
+    "aliases": [
+      "UOL",
+      "University of Lahore"
+    ],
     "branches": [
-      { "id": "uol-lahore-defence-road", "name": "Main Campus (Defence Road), Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["UOL Lahore"] },
-      { "id": "uol-sargodha", "name": "Sargodha Campus", "cityId": "sargodha", "provinceId": "punjab", "aliases": ["UOL Sargodha"] }
+      {
+        "id": "uol-lahore-defence-road",
+        "name": "Main Campus (Defence Road), Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "UOL Lahore"
+        ]
+      },
+      {
+        "id": "uol-sargodha",
+        "name": "Sargodha Campus",
+        "cityId": "sargodha",
+        "provinceId": "punjab",
+        "aliases": [
+          "UOL Sargodha"
+        ]
+      }
     ]
   },
   {
@@ -265,7 +787,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["AKU", "Aga Khan"],
+    "aliases": [
+      "AKU",
+      "Aga Khan"
+    ],
     "branches": []
   },
   {
@@ -275,10 +800,30 @@
     "sector": "public",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["SMIU", "Sindh Madressatul Islam"],
+    "aliases": [
+      "SMIU",
+      "Sindh Madressatul Islam",
+      "Sindh Madresatul Islam University"
+    ],
     "branches": [
-      { "id": "smiu-city-campus", "name": "City Campus (Aiwan-e-Tijarat Road), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["SMIU Main Campus"] },
-      { "id": "smiu-malir-campus", "name": "Malir Campus (Education City), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["SMIU Malir"] }
+      {
+        "id": "smiu-city-campus",
+        "name": "City Campus (Aiwan-e-Tijarat Road), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "SMIU Main Campus"
+        ]
+      },
+      {
+        "id": "smiu-malir-campus",
+        "name": "Malir Campus (Education City), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "SMIU Malir"
+        ]
+      }
     ]
   },
   {
@@ -288,7 +833,9 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["JUW"],
+    "aliases": [
+      "JUW"
+    ],
     "branches": []
   },
   {
@@ -298,12 +845,47 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["ZU", "Ziauddin"],
+    "aliases": [
+      "ZU",
+      "Ziauddin"
+    ],
     "branches": [
-      { "id": "ziauddin-university-clifton", "name": "Clifton Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Ziauddin Clifton"] },
-      { "id": "ziauddin-university-north-nazimabad", "name": "North Nazimabad Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Ziauddin North"] },
-      { "id": "ziauddin-university-education-city", "name": "Education City Campus (Link Road), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Ziauddin Link Road"] },
-      { "id": "ziauddin-university-sukkur", "name": "Sukkur Campus", "cityId": "sukkur", "provinceId": "sindh", "aliases": ["Ziauddin Sukkur"] }
+      {
+        "id": "ziauddin-university-clifton",
+        "name": "Clifton Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Ziauddin Clifton"
+        ]
+      },
+      {
+        "id": "ziauddin-university-north-nazimabad",
+        "name": "North Nazimabad Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Ziauddin North"
+        ]
+      },
+      {
+        "id": "ziauddin-university-education-city",
+        "name": "Education City Campus (Link Road), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Ziauddin Link Road"
+        ]
+      },
+      {
+        "id": "ziauddin-university-sukkur",
+        "name": "Sukkur Campus",
+        "cityId": "sukkur",
+        "provinceId": "sindh",
+        "aliases": [
+          "Ziauddin Sukkur"
+        ]
+      }
     ]
   },
   {
@@ -313,7 +895,10 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["QAU", "Quaid-e-Azam University"],
+    "aliases": [
+      "QAU",
+      "Quaid-e-Azam University"
+    ],
     "branches": []
   },
   {
@@ -323,7 +908,10 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["IIUI", "IIU"],
+    "aliases": [
+      "IIUI",
+      "IIU"
+    ],
     "branches": []
   },
   {
@@ -333,18 +921,100 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["NUML"],
+    "aliases": [
+      "NUML"
+    ],
     "branches": [
-      { "id": "numl-islamabad", "name": "Main Campus (H-9), Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["NUML Islamabad"] },
-      { "id": "numl-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["NUML Rawalpindi"] },
-      { "id": "numl-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["NUML Lahore"] },
-      { "id": "numl-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["NUML Karachi"] },
-      { "id": "numl-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["NUML Peshawar"] },
-      { "id": "numl-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["NUML Multan"] },
-      { "id": "numl-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["NUML Faisalabad"] },
-      { "id": "numl-quetta", "name": "Quetta Campus", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["NUML Quetta"] },
-      { "id": "numl-hyderabad", "name": "Hyderabad Campus", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["NUML Hyderabad"] },
-      { "id": "numl-mirpur", "name": "Mirpur Campus", "cityId": "mirpur", "provinceId": "ajk", "aliases": ["NUML Mirpur"] }
+      {
+        "id": "numl-islamabad",
+        "name": "Main Campus (H-9), Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "NUML Islamabad"
+        ]
+      },
+      {
+        "id": "numl-rawalpindi",
+        "name": "Rawalpindi Campus",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "NUML Rawalpindi"
+        ]
+      },
+      {
+        "id": "numl-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "NUML Lahore"
+        ]
+      },
+      {
+        "id": "numl-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "NUML Karachi"
+        ]
+      },
+      {
+        "id": "numl-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "NUML Peshawar"
+        ]
+      },
+      {
+        "id": "numl-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "NUML Multan"
+        ]
+      },
+      {
+        "id": "numl-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "NUML Faisalabad"
+        ]
+      },
+      {
+        "id": "numl-quetta",
+        "name": "Quetta Campus",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "NUML Quetta"
+        ]
+      },
+      {
+        "id": "numl-hyderabad",
+        "name": "Hyderabad Campus",
+        "cityId": "hyderabad",
+        "provinceId": "sindh",
+        "aliases": [
+          "NUML Hyderabad"
+        ]
+      },
+      {
+        "id": "numl-mirpur",
+        "name": "Mirpur Campus",
+        "cityId": "mirpur",
+        "provinceId": "ajk",
+        "aliases": [
+          "NUML Mirpur"
+        ]
+      }
     ]
   },
   {
@@ -354,7 +1024,9 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["PIEAS"],
+    "aliases": [
+      "PIEAS"
+    ],
     "branches": []
   },
   {
@@ -364,7 +1036,9 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["NDU"],
+    "aliases": [
+      "NDU"
+    ],
     "branches": []
   },
   {
@@ -374,7 +1048,9 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["IST"],
+    "aliases": [
+      "IST"
+    ],
     "branches": []
   },
   {
@@ -384,7 +1060,9 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["PIDE"],
+    "aliases": [
+      "PIDE"
+    ],
     "branches": []
   },
   {
@@ -394,12 +1072,47 @@
     "sector": "private",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["Riphah", "RIU"],
+    "aliases": [
+      "Riphah",
+      "RIU"
+    ],
     "branches": [
-      { "id": "riphah-islamabad", "name": "I-14 Main Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Riphah Islamabad"] },
-      { "id": "riphah-rawalpindi", "name": "Al-Mizan Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Riphah Rawalpindi"] },
-      { "id": "riphah-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Riphah Lahore"] },
-      { "id": "riphah-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["Riphah Faisalabad"] }
+      {
+        "id": "riphah-islamabad",
+        "name": "I-14 Main Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Riphah Islamabad"
+        ]
+      },
+      {
+        "id": "riphah-rawalpindi",
+        "name": "Al-Mizan Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Riphah Rawalpindi"
+        ]
+      },
+      {
+        "id": "riphah-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Riphah Lahore"
+        ]
+      },
+      {
+        "id": "riphah-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "Riphah Faisalabad"
+        ]
+      }
     ]
   },
   {
@@ -409,13 +1122,55 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["SZABIST"],
+    "aliases": [
+      "SZABIST"
+    ],
     "branches": [
-      { "id": "szabist-karachi", "name": "Clifton Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["SZABIST Karachi"] },
-      { "id": "szabist-islamabad", "name": "H-8/4 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["SZABIST Islamabad"] },
-      { "id": "szabist-hyderabad", "name": "Hyderabad Campus", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["SZABIST Hyderabad"] },
-      { "id": "szabist-larkana", "name": "Larkana Campus", "cityId": "larkana", "provinceId": "sindh", "aliases": ["SZABIST Larkana"] },
-      { "id": "szabist-thatta", "name": "Gharo Campus, Thatta", "cityId": "thatta", "provinceId": "sindh", "aliases": ["SZABIST Gharo"] }
+      {
+        "id": "szabist-karachi",
+        "name": "Clifton Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "SZABIST Karachi"
+        ]
+      },
+      {
+        "id": "szabist-islamabad",
+        "name": "H-8/4 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "SZABIST Islamabad"
+        ]
+      },
+      {
+        "id": "szabist-hyderabad",
+        "name": "Hyderabad Campus",
+        "cityId": "hyderabad",
+        "provinceId": "sindh",
+        "aliases": [
+          "SZABIST Hyderabad"
+        ]
+      },
+      {
+        "id": "szabist-larkana",
+        "name": "Larkana Campus",
+        "cityId": "larkana",
+        "provinceId": "sindh",
+        "aliases": [
+          "SZABIST Larkana"
+        ]
+      },
+      {
+        "id": "szabist-thatta",
+        "name": "Gharo Campus, Thatta",
+        "cityId": "thatta",
+        "provinceId": "sindh",
+        "aliases": [
+          "SZABIST Gharo"
+        ]
+      }
     ]
   },
   {
@@ -425,7 +1180,9 @@
     "sector": "private",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["CUST"],
+    "aliases": [
+      "CUST"
+    ],
     "branches": []
   },
   {
@@ -435,7 +1192,10 @@
     "sector": "private",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["STMU", "Shifa University"],
+    "aliases": [
+      "STMU",
+      "Shifa University"
+    ],
     "branches": []
   },
   {
@@ -445,11 +1205,38 @@
     "sector": "private",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["FUI", "Foundation University"],
+    "aliases": [
+      "FUI",
+      "Foundation University"
+    ],
     "branches": [
-      { "id": "fui-islamabad", "name": "School of Science & Technology, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["FUSST"] },
-      { "id": "fui-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["FURC"] },
-      { "id": "fui-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["FUI Sialkot"] }
+      {
+        "id": "fui-islamabad",
+        "name": "School of Science & Technology, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "FUSST"
+        ]
+      },
+      {
+        "id": "fui-rawalpindi",
+        "name": "Rawalpindi Campus",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "FURC"
+        ]
+      },
+      {
+        "id": "fui-sialkot",
+        "name": "Sialkot Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "FUI Sialkot"
+        ]
+      }
     ]
   },
   {
@@ -459,7 +1246,9 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["AIOU"],
+    "aliases": [
+      "AIOU"
+    ],
     "branches": []
   },
   {
@@ -469,7 +1258,11 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["VU", "VUP", "Virtual University"],
+    "aliases": [
+      "VU",
+      "VUP",
+      "Virtual University"
+    ],
     "branches": []
   },
   {
@@ -479,7 +1272,10 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["LSE", "LSE Lahore"],
+    "aliases": [
+      "LSE",
+      "LSE Lahore"
+    ],
     "branches": []
   },
   {
@@ -489,7 +1285,10 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["ITU", "ITU Lahore"],
+    "aliases": [
+      "ITU",
+      "ITU Lahore"
+    ],
     "branches": []
   },
   {
@@ -499,7 +1298,9 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["BNU"],
+    "aliases": [
+      "BNU"
+    ],
     "branches": []
   },
   {
@@ -509,10 +1310,28 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["NCA"],
+    "aliases": [
+      "NCA"
+    ],
     "branches": [
-      { "id": "nca-lahore", "name": "Main Campus (Mall Road), Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["NCA Lahore"] },
-      { "id": "nca-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["NCA Rawalpindi"] }
+      {
+        "id": "nca-lahore",
+        "name": "Main Campus (Mall Road), Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "NCA Lahore"
+        ]
+      },
+      {
+        "id": "nca-rawalpindi",
+        "name": "Rawalpindi Campus",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "NCA Rawalpindi"
+        ]
+      }
     ]
   },
   {
@@ -522,7 +1341,9 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["PIFD"],
+    "aliases": [
+      "PIFD"
+    ],
     "branches": []
   },
   {
@@ -532,7 +1353,11 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["KEMU", "KEMC", "King Edward"],
+    "aliases": [
+      "KEMU",
+      "KEMC",
+      "King Edward"
+    ],
     "branches": []
   },
   {
@@ -542,7 +1367,10 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["UHS", "UHS Lahore"],
+    "aliases": [
+      "UHS",
+      "UHS Lahore"
+    ],
     "branches": []
   },
   {
@@ -552,7 +1380,10 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["FJMU", "FJMC"],
+    "aliases": [
+      "FJMU",
+      "FJMC"
+    ],
     "branches": []
   },
   {
@@ -562,7 +1393,12 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["LCWU"],
+    "aliases": [
+      "LCWU",
+      "Lahore College of Women",
+      "Lahore College",
+      "LCW"
+    ],
     "branches": []
   },
   {
@@ -572,7 +1408,11 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["Kinnaird", "Kinnaird College", "KCW"],
+    "aliases": [
+      "Kinnaird",
+      "Kinnaird College",
+      "KCW"
+    ],
     "branches": []
   },
   {
@@ -582,12 +1422,46 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["UVAS"],
+    "aliases": [
+      "UVAS"
+    ],
     "branches": [
-      { "id": "uvas-lahore", "name": "City Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["UVAS Lahore"] },
-      { "id": "uvas-pattoki", "name": "Ravi Campus, Pattoki", "cityId": "pattoki", "provinceId": "punjab", "aliases": ["UVAS Pattoki"] },
-      { "id": "uvas-jhang", "name": "CVAS Campus, Jhang", "cityId": "jhang", "provinceId": "punjab", "aliases": ["UVAS Jhang"] },
-      { "id": "uvas-narowal", "name": "KBCMA CVAS Campus, Narowal", "cityId": "narowal", "provinceId": "punjab", "aliases": ["UVAS Narowal"] }
+      {
+        "id": "uvas-lahore",
+        "name": "City Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "UVAS Lahore"
+        ]
+      },
+      {
+        "id": "uvas-pattoki",
+        "name": "Ravi Campus, Pattoki",
+        "cityId": "pattoki",
+        "provinceId": "punjab",
+        "aliases": [
+          "UVAS Pattoki"
+        ]
+      },
+      {
+        "id": "uvas-jhang",
+        "name": "CVAS Campus, Jhang",
+        "cityId": "jhang",
+        "provinceId": "punjab",
+        "aliases": [
+          "UVAS Jhang"
+        ]
+      },
+      {
+        "id": "uvas-narowal",
+        "name": "KBCMA CVAS Campus, Narowal",
+        "cityId": "narowal",
+        "provinceId": "punjab",
+        "aliases": [
+          "UVAS Narowal"
+        ]
+      }
     ]
   },
   {
@@ -597,16 +1471,83 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["UE", "UE Lahore"],
+    "aliases": [
+      "UE",
+      "UE Lahore"
+    ],
     "branches": [
-      { "id": "university-of-education-lahore-township", "name": "Township Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["UE Township"] },
-      { "id": "university-of-education-lahore-bank-road", "name": "Bank Road Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["UE Bank Road"] },
-      { "id": "university-of-education-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["UE Multan"] },
-      { "id": "university-of-education-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["UE Faisalabad"] },
-      { "id": "university-of-education-attock", "name": "Attock Campus", "cityId": "attock", "provinceId": "punjab", "aliases": ["UE Attock"] },
-      { "id": "university-of-education-dg-khan", "name": "Dera Ghazi Khan Campus", "cityId": "dera-ghazi-khan", "provinceId": "punjab", "aliases": ["UE DG Khan"] },
-      { "id": "university-of-education-vehari", "name": "Vehari Campus", "cityId": "vehari", "provinceId": "punjab", "aliases": ["UE Vehari"] },
-      { "id": "university-of-education-khushab", "name": "Jauharabad Campus, Khushab", "cityId": "khushab", "provinceId": "punjab", "aliases": ["UE Jauharabad"] }
+      {
+        "id": "university-of-education-lahore-township",
+        "name": "Township Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "UE Township"
+        ]
+      },
+      {
+        "id": "university-of-education-lahore-bank-road",
+        "name": "Bank Road Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "UE Bank Road"
+        ]
+      },
+      {
+        "id": "university-of-education-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "UE Multan"
+        ]
+      },
+      {
+        "id": "university-of-education-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "UE Faisalabad"
+        ]
+      },
+      {
+        "id": "university-of-education-attock",
+        "name": "Attock Campus",
+        "cityId": "attock",
+        "provinceId": "punjab",
+        "aliases": [
+          "UE Attock"
+        ]
+      },
+      {
+        "id": "university-of-education-dg-khan",
+        "name": "Dera Ghazi Khan Campus",
+        "cityId": "dera-ghazi-khan",
+        "provinceId": "punjab",
+        "aliases": [
+          "UE DG Khan"
+        ]
+      },
+      {
+        "id": "university-of-education-vehari",
+        "name": "Vehari Campus",
+        "cityId": "vehari",
+        "provinceId": "punjab",
+        "aliases": [
+          "UE Vehari"
+        ]
+      },
+      {
+        "id": "university-of-education-khushab",
+        "name": "Jauharabad Campus, Khushab",
+        "cityId": "khushab",
+        "provinceId": "punjab",
+        "aliases": [
+          "UE Jauharabad"
+        ]
+      }
     ]
   },
   {
@@ -616,7 +1557,10 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["Superior University", "SU Lahore"],
+    "aliases": [
+      "Superior University",
+      "SU Lahore"
+    ],
     "branches": []
   },
   {
@@ -626,7 +1570,10 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["MUL", "Minhaj University"],
+    "aliases": [
+      "MUL",
+      "Minhaj University"
+    ],
     "branches": []
   },
   {
@@ -636,7 +1583,9 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["USA Lahore"],
+    "aliases": [
+      "USA Lahore"
+    ],
     "branches": []
   },
   {
@@ -646,12 +1595,46 @@
     "sector": "public",
     "cityId": "faisalabad",
     "provinceId": "punjab",
-    "aliases": ["UAF"],
+    "aliases": [
+      "UAF"
+    ],
     "branches": [
-      { "id": "uaf-faisalabad", "name": "Main Campus, Faisalabad", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["UAF Main"] },
-      { "id": "uaf-toba-tek-singh", "name": "Toba Tek Singh Sub-Campus", "cityId": "toba-tek-singh", "provinceId": "punjab", "aliases": ["UAF TTS"] },
-      { "id": "uaf-burewala", "name": "Burewala Sub-Campus", "cityId": "burewala", "provinceId": "punjab", "aliases": ["UAF Burewala"] },
-      { "id": "uaf-okara", "name": "Depalpur Sub-Campus, Okara", "cityId": "okara", "provinceId": "punjab", "aliases": ["UAF Okara"] }
+      {
+        "id": "uaf-faisalabad",
+        "name": "Main Campus, Faisalabad",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "UAF Main"
+        ]
+      },
+      {
+        "id": "uaf-toba-tek-singh",
+        "name": "Toba Tek Singh Sub-Campus",
+        "cityId": "toba-tek-singh",
+        "provinceId": "punjab",
+        "aliases": [
+          "UAF TTS"
+        ]
+      },
+      {
+        "id": "uaf-burewala",
+        "name": "Burewala Sub-Campus",
+        "cityId": "burewala",
+        "provinceId": "punjab",
+        "aliases": [
+          "UAF Burewala"
+        ]
+      },
+      {
+        "id": "uaf-okara",
+        "name": "Depalpur Sub-Campus, Okara",
+        "cityId": "okara",
+        "provinceId": "punjab",
+        "aliases": [
+          "UAF Okara"
+        ]
+      }
     ]
   },
   {
@@ -661,12 +1644,46 @@
     "sector": "public",
     "cityId": "faisalabad",
     "provinceId": "punjab",
-    "aliases": ["GCUF"],
+    "aliases": [
+      "GCUF"
+    ],
     "branches": [
-      { "id": "gcuf-faisalabad", "name": "Main Campus, Faisalabad", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["GCUF Main"] },
-      { "id": "gcuf-chiniot", "name": "Chiniot Campus", "cityId": "chiniot", "provinceId": "punjab", "aliases": ["GCUF Chiniot"] },
-      { "id": "gcuf-hafizabad", "name": "Hafizabad Campus", "cityId": "hafizabad", "provinceId": "punjab", "aliases": ["GCUF Hafizabad"] },
-      { "id": "gcuf-sahiwal", "name": "Sahiwal Campus", "cityId": "sahiwal", "provinceId": "punjab", "aliases": ["GCUF Sahiwal"] }
+      {
+        "id": "gcuf-faisalabad",
+        "name": "Main Campus, Faisalabad",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "GCUF Main"
+        ]
+      },
+      {
+        "id": "gcuf-chiniot",
+        "name": "Chiniot Campus",
+        "cityId": "chiniot",
+        "provinceId": "punjab",
+        "aliases": [
+          "GCUF Chiniot"
+        ]
+      },
+      {
+        "id": "gcuf-hafizabad",
+        "name": "Hafizabad Campus",
+        "cityId": "hafizabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "GCUF Hafizabad"
+        ]
+      },
+      {
+        "id": "gcuf-sahiwal",
+        "name": "Sahiwal Campus",
+        "cityId": "sahiwal",
+        "provinceId": "punjab",
+        "aliases": [
+          "GCUF Sahiwal"
+        ]
+      }
     ]
   },
   {
@@ -676,10 +1693,28 @@
     "sector": "public",
     "cityId": "faisalabad",
     "provinceId": "punjab",
-    "aliases": ["NTU"],
+    "aliases": [
+      "NTU"
+    ],
     "branches": [
-      { "id": "ntu-faisalabad", "name": "Main Campus, Faisalabad", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["NTU Faisalabad"] },
-      { "id": "ntu-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["NTU Karachi"] }
+      {
+        "id": "ntu-faisalabad",
+        "name": "Main Campus, Faisalabad",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "NTU Faisalabad"
+        ]
+      },
+      {
+        "id": "ntu-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "NTU Karachi"
+        ]
+      }
     ]
   },
   {
@@ -689,7 +1724,9 @@
     "sector": "private",
     "cityId": "faisalabad",
     "provinceId": "punjab",
-    "aliases": ["TUF"],
+    "aliases": [
+      "TUF"
+    ],
     "branches": []
   },
   {
@@ -699,12 +1736,46 @@
     "sector": "public",
     "cityId": "multan",
     "provinceId": "punjab",
-    "aliases": ["BZU"],
+    "aliases": [
+      "BZU"
+    ],
     "branches": [
-      { "id": "bzu-multan", "name": "Main Campus, Multan", "cityId": "multan", "provinceId": "punjab", "aliases": ["BZU Multan"] },
-      { "id": "bzu-layyah", "name": "Bahadur Sub-Campus, Layyah", "cityId": "layyah", "provinceId": "punjab", "aliases": ["BZU Layyah"] },
-      { "id": "bzu-vehari", "name": "Vehari Sub-Campus", "cityId": "vehari", "provinceId": "punjab", "aliases": ["BZU Vehari"] },
-      { "id": "bzu-lodhran", "name": "Lodhran Sub-Campus", "cityId": "lodhran", "provinceId": "punjab", "aliases": ["BZU Lodhran"] }
+      {
+        "id": "bzu-multan",
+        "name": "Main Campus, Multan",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "BZU Multan"
+        ]
+      },
+      {
+        "id": "bzu-layyah",
+        "name": "Bahadur Sub-Campus, Layyah",
+        "cityId": "layyah",
+        "provinceId": "punjab",
+        "aliases": [
+          "BZU Layyah"
+        ]
+      },
+      {
+        "id": "bzu-vehari",
+        "name": "Vehari Sub-Campus",
+        "cityId": "vehari",
+        "provinceId": "punjab",
+        "aliases": [
+          "BZU Vehari"
+        ]
+      },
+      {
+        "id": "bzu-lodhran",
+        "name": "Lodhran Sub-Campus",
+        "cityId": "lodhran",
+        "provinceId": "punjab",
+        "aliases": [
+          "BZU Lodhran"
+        ]
+      }
     ]
   },
   {
@@ -714,7 +1785,9 @@
     "sector": "public",
     "cityId": "multan",
     "provinceId": "punjab",
-    "aliases": ["MNSUAM"],
+    "aliases": [
+      "MNSUAM"
+    ],
     "branches": []
   },
   {
@@ -724,7 +1797,11 @@
     "sector": "public",
     "cityId": "multan",
     "provinceId": "punjab",
-    "aliases": ["NMU", "NMC", "Nishtar"],
+    "aliases": [
+      "NMU",
+      "NMC",
+      "Nishtar"
+    ],
     "branches": []
   },
   {
@@ -734,7 +1811,9 @@
     "sector": "public",
     "cityId": "multan",
     "provinceId": "punjab",
-    "aliases": ["WUM"],
+    "aliases": [
+      "WUM"
+    ],
     "branches": []
   },
   {
@@ -744,11 +1823,37 @@
     "sector": "public",
     "cityId": "bahawalpur",
     "provinceId": "punjab",
-    "aliases": ["IUB"],
+    "aliases": [
+      "IUB"
+    ],
     "branches": [
-      { "id": "iub-bahawalpur", "name": "Baghdad-ul-Jadeed Campus, Bahawalpur", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["IUB Bahawalpur"] },
-      { "id": "iub-rahim-yar-khan", "name": "Rahim Yar Khan Campus", "cityId": "rahim-yar-khan", "provinceId": "punjab", "aliases": ["IUB RYK"] },
-      { "id": "iub-bahawalnagar", "name": "Bahawalnagar Campus", "cityId": "bahawalnagar", "provinceId": "punjab", "aliases": ["IUB Bahawalnagar"] }
+      {
+        "id": "iub-bahawalpur",
+        "name": "Baghdad-ul-Jadeed Campus, Bahawalpur",
+        "cityId": "bahawalpur",
+        "provinceId": "punjab",
+        "aliases": [
+          "IUB Bahawalpur"
+        ]
+      },
+      {
+        "id": "iub-rahim-yar-khan",
+        "name": "Rahim Yar Khan Campus",
+        "cityId": "rahim-yar-khan",
+        "provinceId": "punjab",
+        "aliases": [
+          "IUB RYK"
+        ]
+      },
+      {
+        "id": "iub-bahawalnagar",
+        "name": "Bahawalnagar Campus",
+        "cityId": "bahawalnagar",
+        "provinceId": "punjab",
+        "aliases": [
+          "IUB Bahawalnagar"
+        ]
+      }
     ]
   },
   {
@@ -758,7 +1863,11 @@
     "sector": "public",
     "cityId": "rawalpindi",
     "provinceId": "punjab",
-    "aliases": ["UAAR", "PMAS", "Arid University"],
+    "aliases": [
+      "UAAR",
+      "PMAS",
+      "Arid University"
+    ],
     "branches": []
   },
   {
@@ -768,7 +1877,9 @@
     "sector": "public",
     "cityId": "rawalpindi",
     "provinceId": "punjab",
-    "aliases": ["FJWU"],
+    "aliases": [
+      "FJWU"
+    ],
     "branches": []
   },
   {
@@ -778,7 +1889,10 @@
     "sector": "public",
     "cityId": "rawalpindi",
     "provinceId": "punjab",
-    "aliases": ["RMU", "RMC"],
+    "aliases": [
+      "RMU",
+      "RMC"
+    ],
     "branches": []
   },
   {
@@ -788,7 +1902,9 @@
     "sector": "public",
     "cityId": "rawalpindi",
     "provinceId": "punjab",
-    "aliases": ["NUMS"],
+    "aliases": [
+      "NUMS"
+    ],
     "branches": []
   },
   {
@@ -798,10 +1914,28 @@
     "sector": "public",
     "cityId": "gujrat",
     "provinceId": "punjab",
-    "aliases": ["UOG"],
+    "aliases": [
+      "UOG"
+    ],
     "branches": [
-      { "id": "uog-gujrat", "name": "Hafiz Hayat Main Campus, Gujrat", "cityId": "gujrat", "provinceId": "punjab", "aliases": ["UOG Main"] },
-      { "id": "uog-mandi-bahauddin", "name": "Mandi Bahauddin Sub-Campus", "cityId": "mandi-bahauddin", "provinceId": "punjab", "aliases": ["UOG MBDin"] }
+      {
+        "id": "uog-gujrat",
+        "name": "Hafiz Hayat Main Campus, Gujrat",
+        "cityId": "gujrat",
+        "provinceId": "punjab",
+        "aliases": [
+          "UOG Main"
+        ]
+      },
+      {
+        "id": "uog-mandi-bahauddin",
+        "name": "Mandi Bahauddin Sub-Campus",
+        "cityId": "mandi-bahauddin",
+        "provinceId": "punjab",
+        "aliases": [
+          "UOG MBDin"
+        ]
+      }
     ]
   },
   {
@@ -811,7 +1945,9 @@
     "sector": "private",
     "cityId": "gujranwala",
     "provinceId": "punjab",
-    "aliases": ["GIFT"],
+    "aliases": [
+      "GIFT"
+    ],
     "branches": []
   },
   {
@@ -821,7 +1957,9 @@
     "sector": "public",
     "cityId": "sargodha",
     "provinceId": "punjab",
-    "aliases": ["UOS"],
+    "aliases": [
+      "UOS"
+    ],
     "branches": []
   },
   {
@@ -831,7 +1969,9 @@
     "sector": "private",
     "cityId": "sialkot",
     "provinceId": "punjab",
-    "aliases": ["USKT"],
+    "aliases": [
+      "USKT"
+    ],
     "branches": []
   },
   {
@@ -841,7 +1981,9 @@
     "sector": "public",
     "cityId": "sialkot",
     "provinceId": "punjab",
-    "aliases": ["GCWUS"],
+    "aliases": [
+      "GCWUS"
+    ],
     "branches": []
   },
   {
@@ -851,7 +1993,9 @@
     "sector": "public",
     "cityId": "sahiwal",
     "provinceId": "punjab",
-    "aliases": ["UOS Sahiwal"],
+    "aliases": [
+      "UOS Sahiwal"
+    ],
     "branches": []
   },
   {
@@ -861,7 +2005,9 @@
     "sector": "public",
     "cityId": "okara",
     "provinceId": "punjab",
-    "aliases": ["UO"],
+    "aliases": [
+      "UO"
+    ],
     "branches": []
   },
   {
@@ -871,7 +2017,9 @@
     "sector": "public",
     "cityId": "jhang",
     "provinceId": "punjab",
-    "aliases": ["UOJ"],
+    "aliases": [
+      "UOJ"
+    ],
     "branches": []
   },
   {
@@ -881,7 +2029,9 @@
     "sector": "public",
     "cityId": "narowal",
     "provinceId": "punjab",
-    "aliases": ["UON"],
+    "aliases": [
+      "UON"
+    ],
     "branches": []
   },
   {
@@ -891,7 +2041,9 @@
     "sector": "public",
     "cityId": "chakwal",
     "provinceId": "punjab",
-    "aliases": ["UOC"],
+    "aliases": [
+      "UOC"
+    ],
     "branches": []
   },
   {
@@ -901,7 +2053,9 @@
     "sector": "public",
     "cityId": "mianwali",
     "provinceId": "punjab",
-    "aliases": ["UOM Mianwali"],
+    "aliases": [
+      "UOM Mianwali"
+    ],
     "branches": []
   },
   {
@@ -911,7 +2065,9 @@
     "sector": "private",
     "cityId": "mianwali",
     "provinceId": "punjab",
-    "aliases": ["Namal"],
+    "aliases": [
+      "Namal"
+    ],
     "branches": []
   },
   {
@@ -921,7 +2077,9 @@
     "sector": "public",
     "cityId": "dera-ghazi-khan",
     "provinceId": "punjab",
-    "aliases": ["GU DG Khan"],
+    "aliases": [
+      "GU DG Khan"
+    ],
     "branches": []
   },
   {
@@ -931,7 +2089,9 @@
     "sector": "public",
     "cityId": "rahim-yar-khan",
     "provinceId": "punjab",
-    "aliases": ["KFUEIT"],
+    "aliases": [
+      "KFUEIT"
+    ],
     "branches": []
   },
   {
@@ -941,7 +2101,9 @@
     "sector": "private",
     "cityId": "wah-cantt",
     "provinceId": "punjab",
-    "aliases": ["UOW"],
+    "aliases": [
+      "UOW"
+    ],
     "branches": []
   },
   {
@@ -951,7 +2113,9 @@
     "sector": "private",
     "cityId": "taxila",
     "provinceId": "punjab",
-    "aliases": ["HITEC"],
+    "aliases": [
+      "HITEC"
+    ],
     "branches": []
   },
   {
@@ -961,7 +2125,9 @@
     "sector": "public",
     "cityId": "nankana-sahib",
     "provinceId": "punjab",
-    "aliases": ["BGNU"],
+    "aliases": [
+      "BGNU"
+    ],
     "branches": []
   },
   {
@@ -971,7 +2137,9 @@
     "sector": "public",
     "cityId": "bhakkar",
     "provinceId": "punjab",
-    "aliases": ["TU Bhakkar"],
+    "aliases": [
+      "TU Bhakkar"
+    ],
     "branches": []
   },
   {
@@ -981,7 +2149,9 @@
     "sector": "public",
     "cityId": "layyah",
     "provinceId": "punjab",
-    "aliases": ["UOL Layyah"],
+    "aliases": [
+      "UOL Layyah"
+    ],
     "branches": []
   },
   {
@@ -991,7 +2161,11 @@
     "sector": "public",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["KU", "UoK", "Karachi University"],
+    "aliases": [
+      "KU",
+      "UoK",
+      "Karachi University"
+    ],
     "branches": []
   },
   {
@@ -1001,7 +2175,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["HU", "Habib"],
+    "aliases": [
+      "HU",
+      "Habib"
+    ],
     "branches": []
   },
   {
@@ -1011,7 +2188,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["IoBM", "CBM"],
+    "aliases": [
+      "IoBM",
+      "CBM"
+    ],
     "branches": []
   },
   {
@@ -1021,10 +2201,30 @@
     "sector": "public",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["DUHS", "Dow", "DMC"],
+    "aliases": [
+      "DUHS",
+      "Dow",
+      "DMC"
+    ],
     "branches": [
-      { "id": "duhs-baba-e-urdu", "name": "Dow Medical College (Baba-e-Urdu Road), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["DMC Karachi"] },
-      { "id": "duhs-ojha", "name": "Ojha Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Dow Ojha"] }
+      {
+        "id": "duhs-baba-e-urdu",
+        "name": "Dow Medical College (Baba-e-Urdu Road), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "DMC Karachi"
+        ]
+      },
+      {
+        "id": "duhs-ojha",
+        "name": "Ojha Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Dow Ojha"
+        ]
+      }
     ]
   },
   {
@@ -1034,7 +2234,11 @@
     "sector": "public",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["JSMU", "SMC", "Sindh Medical College"],
+    "aliases": [
+      "JSMU",
+      "SMC",
+      "Sindh Medical College"
+    ],
     "branches": []
   },
   {
@@ -1044,7 +2248,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["SSUET", "Sir Syed University"],
+    "aliases": [
+      "SSUET",
+      "Sir Syed University"
+    ],
     "branches": []
   },
   {
@@ -1054,15 +2261,74 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["IU", "Iqra"],
+    "aliases": [
+      "IU",
+      "Iqra"
+    ],
     "branches": [
-      { "id": "iqra-university-karachi-main", "name": "Main Campus (Defence View), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["IU Main Karachi"] },
-      { "id": "iqra-university-karachi-north", "name": "North Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["IU North"] },
-      { "id": "iqra-university-karachi-gulshan", "name": "Gulshan Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["IU Gulshan"] },
-      { "id": "iqra-university-karachi-bahria", "name": "Bahria Town Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["IU Bahria Town"] },
-      { "id": "iqra-university-islamabad", "name": "Islamabad Campus (H-9)", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["IU Islamabad"] },
-      { "id": "iqra-university-quetta", "name": "Quetta Campus", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["IU Quetta"] },
-      { "id": "iqra-university-chakwal", "name": "Chakwal Campus", "cityId": "chakwal", "provinceId": "punjab", "aliases": ["IU Chakwal"] }
+      {
+        "id": "iqra-university-karachi-main",
+        "name": "Main Campus (Defence View), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "IU Main Karachi"
+        ]
+      },
+      {
+        "id": "iqra-university-karachi-north",
+        "name": "North Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "IU North"
+        ]
+      },
+      {
+        "id": "iqra-university-karachi-gulshan",
+        "name": "Gulshan Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "IU Gulshan"
+        ]
+      },
+      {
+        "id": "iqra-university-karachi-bahria",
+        "name": "Bahria Town Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "IU Bahria Town"
+        ]
+      },
+      {
+        "id": "iqra-university-islamabad",
+        "name": "Islamabad Campus (H-9)",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "IU Islamabad"
+        ]
+      },
+      {
+        "id": "iqra-university-quetta",
+        "name": "Quetta Campus",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "IU Quetta"
+        ]
+      },
+      {
+        "id": "iqra-university-chakwal",
+        "name": "Chakwal Campus",
+        "cityId": "chakwal",
+        "provinceId": "punjab",
+        "aliases": [
+          "IU Chakwal"
+        ]
+      }
     ]
   },
   {
@@ -1072,10 +2338,28 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["Hamdard"],
+    "aliases": [
+      "Hamdard"
+    ],
     "branches": [
-      { "id": "hamdard-university-karachi", "name": "Madinat al-Hikmah Main Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Hamdard Karachi"] },
-      { "id": "hamdard-university-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Hamdard Islamabad"] }
+      {
+        "id": "hamdard-university-karachi",
+        "name": "Madinat al-Hikmah Main Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Hamdard Karachi"
+        ]
+      },
+      {
+        "id": "hamdard-university-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Hamdard Islamabad"
+        ]
+      }
     ]
   },
   {
@@ -1085,7 +2369,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["IVS", "IVSAA"],
+    "aliases": [
+      "IVS",
+      "IVSAA"
+    ],
     "branches": []
   },
   {
@@ -1095,7 +2382,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["MAJU"],
+    "aliases": [
+      "MAJU",
+      "Muhammad Ali Jinnah University"
+    ],
     "branches": []
   },
   {
@@ -1105,11 +2395,38 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["PAF-KIET", "KIET"],
+    "aliases": [
+      "PAF-KIET",
+      "KIET"
+    ],
     "branches": [
-      { "id": "paf-kiet-korangi", "name": "Main Campus (Korangi Creek), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["KIET Main"] },
-      { "id": "paf-kiet-city", "name": "City Campus (Shahrah-e-Faisal), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["KIET City"] },
-      { "id": "paf-kiet-north", "name": "North Nazimabad Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["KIET North"] }
+      {
+        "id": "paf-kiet-korangi",
+        "name": "Main Campus (Korangi Creek), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "KIET Main"
+        ]
+      },
+      {
+        "id": "paf-kiet-city",
+        "name": "City Campus (Shahrah-e-Faisal), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "KIET City"
+        ]
+      },
+      {
+        "id": "paf-kiet-north",
+        "name": "North Nazimabad Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "KIET North"
+        ]
+      }
     ]
   },
   {
@@ -1119,7 +2436,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["DSU", "Suffa University"],
+    "aliases": [
+      "DSU",
+      "Suffa University"
+    ],
     "branches": []
   },
   {
@@ -1129,7 +2449,11 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["SHU"],
+    "aliases": [
+      "SHU",
+      "Barret Hodgson University",
+      "BHU"
+    ],
     "branches": []
   },
   {
@@ -1139,7 +2463,10 @@
     "sector": "public",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["DUET", "Dawood University"],
+    "aliases": [
+      "DUET",
+      "Dawood University"
+    ],
     "branches": []
   },
   {
@@ -1149,11 +2476,38 @@
     "sector": "public",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["FUUAST", "Urdu University"],
+    "aliases": [
+      "FUUAST",
+      "Urdu University"
+    ],
     "branches": [
-      { "id": "fuuast-karachi-gulshan", "name": "Gulshan-e-Iqbal Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["FUUAST Gulshan"] },
-      { "id": "fuuast-karachi-abdul-haq", "name": "Abdul Haq Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["FUUAST Abdul Haq"] },
-      { "id": "fuuast-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["FUUAST Islamabad"] }
+      {
+        "id": "fuuast-karachi-gulshan",
+        "name": "Gulshan-e-Iqbal Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "FUUAST Gulshan"
+        ]
+      },
+      {
+        "id": "fuuast-karachi-abdul-haq",
+        "name": "Abdul Haq Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "FUUAST Abdul Haq"
+        ]
+      },
+      {
+        "id": "fuuast-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "FUUAST Islamabad"
+        ]
+      }
     ]
   },
   {
@@ -1163,7 +2517,9 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["Greenwich"],
+    "aliases": [
+      "Greenwich"
+    ],
     "branches": []
   },
   {
@@ -1173,7 +2529,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["BMU", "Baqai"],
+    "aliases": [
+      "BMU",
+      "Baqai"
+    ],
     "branches": []
   },
   {
@@ -1183,7 +2542,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["ILMA", "IBT"],
+    "aliases": [
+      "ILMA",
+      "IBT"
+    ],
     "branches": []
   },
   {
@@ -1193,7 +2555,9 @@
     "sector": "public",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["BBSUL"],
+    "aliases": [
+      "BBSUL"
+    ],
     "branches": []
   },
   {
@@ -1203,14 +2567,65 @@
     "sector": "public",
     "cityId": "jamshoro",
     "provinceId": "sindh",
-    "aliases": ["UoS Jamshoro", "Sindh University"],
+    "aliases": [
+      "UoS Jamshoro",
+      "Sindh University"
+    ],
     "branches": [
-      { "id": "university-of-sindh-jamshoro", "name": "Allama I.I. Kazi Main Campus, Jamshoro", "cityId": "jamshoro", "provinceId": "sindh", "aliases": ["Sindh University Jamshoro"] },
-      { "id": "university-of-sindh-badin", "name": "Laar Campus, Badin", "cityId": "badin", "provinceId": "sindh", "aliases": ["Sindh University Badin"] },
-      { "id": "university-of-sindh-dadu", "name": "Dadu Campus", "cityId": "dadu", "provinceId": "sindh", "aliases": ["Sindh University Dadu"] },
-      { "id": "university-of-sindh-mirpur-khas", "name": "Mirpur Khas Campus", "cityId": "mirpur-khas", "provinceId": "sindh", "aliases": ["Sindh University Mirpur Khas"] },
-      { "id": "university-of-sindh-thatta", "name": "Thatta Campus", "cityId": "thatta", "provinceId": "sindh", "aliases": ["Sindh University Thatta"] },
-      { "id": "university-of-sindh-larkana", "name": "Larkana Campus", "cityId": "larkana", "provinceId": "sindh", "aliases": ["Sindh University Larkana"] }
+      {
+        "id": "university-of-sindh-jamshoro",
+        "name": "Allama I.I. Kazi Main Campus, Jamshoro",
+        "cityId": "jamshoro",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sindh University Jamshoro"
+        ]
+      },
+      {
+        "id": "university-of-sindh-badin",
+        "name": "Laar Campus, Badin",
+        "cityId": "badin",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sindh University Badin"
+        ]
+      },
+      {
+        "id": "university-of-sindh-dadu",
+        "name": "Dadu Campus",
+        "cityId": "dadu",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sindh University Dadu"
+        ]
+      },
+      {
+        "id": "university-of-sindh-mirpur-khas",
+        "name": "Mirpur Khas Campus",
+        "cityId": "mirpur-khas",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sindh University Mirpur Khas"
+        ]
+      },
+      {
+        "id": "university-of-sindh-thatta",
+        "name": "Thatta Campus",
+        "cityId": "thatta",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sindh University Thatta"
+        ]
+      },
+      {
+        "id": "university-of-sindh-larkana",
+        "name": "Larkana Campus",
+        "cityId": "larkana",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sindh University Larkana"
+        ]
+      }
     ]
   },
   {
@@ -1220,10 +2635,30 @@
     "sector": "public",
     "cityId": "jamshoro",
     "provinceId": "sindh",
-    "aliases": ["MUET", "Mehran University"],
+    "aliases": [
+      "MUET",
+      "Mehran University"
+    ],
     "branches": [
-      { "id": "muet-jamshoro", "name": "Main Campus, Jamshoro", "cityId": "jamshoro", "provinceId": "sindh", "aliases": ["MUET Jamshoro"] },
-      { "id": "muet-khairpur", "name": "Shaheed Zulfiqar Ali Bhutto Campus, Khairpur", "cityId": "khairpur", "provinceId": "sindh", "aliases": ["MUET Khairpur", "MUET SZAB"] }
+      {
+        "id": "muet-jamshoro",
+        "name": "Main Campus, Jamshoro",
+        "cityId": "jamshoro",
+        "provinceId": "sindh",
+        "aliases": [
+          "MUET Jamshoro"
+        ]
+      },
+      {
+        "id": "muet-khairpur",
+        "name": "Shaheed Zulfiqar Ali Bhutto Campus, Khairpur",
+        "cityId": "khairpur",
+        "provinceId": "sindh",
+        "aliases": [
+          "MUET Khairpur",
+          "MUET SZAB"
+        ]
+      }
     ]
   },
   {
@@ -1233,7 +2668,10 @@
     "sector": "public",
     "cityId": "jamshoro",
     "provinceId": "sindh",
-    "aliases": ["LUMHS", "LMC Jamshoro"],
+    "aliases": [
+      "LUMHS",
+      "LMC Jamshoro"
+    ],
     "branches": []
   },
   {
@@ -1243,7 +2681,10 @@
     "sector": "public",
     "cityId": "hyderabad",
     "provinceId": "sindh",
-    "aliases": ["SAU", "SAU Tandojam"],
+    "aliases": [
+      "SAU",
+      "SAU Tandojam"
+    ],
     "branches": []
   },
   {
@@ -1253,11 +2694,37 @@
     "sector": "private",
     "cityId": "hyderabad",
     "provinceId": "sindh",
-    "aliases": ["Isra"],
+    "aliases": [
+      "Isra"
+    ],
     "branches": [
-      { "id": "isra-university-hyderabad", "name": "Main Campus, Hyderabad", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["Isra Hyderabad"] },
-      { "id": "isra-university-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Isra Islamabad"] },
-      { "id": "isra-university-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Isra Karachi"] }
+      {
+        "id": "isra-university-hyderabad",
+        "name": "Main Campus, Hyderabad",
+        "cityId": "hyderabad",
+        "provinceId": "sindh",
+        "aliases": [
+          "Isra Hyderabad"
+        ]
+      },
+      {
+        "id": "isra-university-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Isra Islamabad"
+        ]
+      },
+      {
+        "id": "isra-university-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Isra Karachi"
+        ]
+      }
     ]
   },
   {
@@ -1267,12 +2734,48 @@
     "sector": "public",
     "cityId": "sukkur",
     "provinceId": "sindh",
-    "aliases": ["SIBAU", "Sukkur IBA", "IBA Sukkur"],
+    "aliases": [
+      "SIBAU",
+      "Sukkur IBA",
+      "IBA Sukkur"
+    ],
     "branches": [
-      { "id": "sukkur-iba-main", "name": "Main Campus, Sukkur", "cityId": "sukkur", "provinceId": "sindh", "aliases": ["Sukkur IBA Main"] },
-      { "id": "sukkur-iba-mirpur-khas", "name": "Mirpur Khas Campus", "cityId": "mirpur-khas", "provinceId": "sindh", "aliases": ["Sukkur IBA Mirpur Khas"] },
-      { "id": "sukkur-iba-khairpur", "name": "Khairpur Campus", "cityId": "khairpur", "provinceId": "sindh", "aliases": ["Sukkur IBA Khairpur"] },
-      { "id": "sukkur-iba-dadu", "name": "Dadu Campus", "cityId": "dadu", "provinceId": "sindh", "aliases": ["Sukkur IBA Dadu"] }
+      {
+        "id": "sukkur-iba-main",
+        "name": "Main Campus, Sukkur",
+        "cityId": "sukkur",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sukkur IBA Main"
+        ]
+      },
+      {
+        "id": "sukkur-iba-mirpur-khas",
+        "name": "Mirpur Khas Campus",
+        "cityId": "mirpur-khas",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sukkur IBA Mirpur Khas"
+        ]
+      },
+      {
+        "id": "sukkur-iba-khairpur",
+        "name": "Khairpur Campus",
+        "cityId": "khairpur",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sukkur IBA Khairpur"
+        ]
+      },
+      {
+        "id": "sukkur-iba-dadu",
+        "name": "Dadu Campus",
+        "cityId": "dadu",
+        "provinceId": "sindh",
+        "aliases": [
+          "Sukkur IBA Dadu"
+        ]
+      }
     ]
   },
   {
@@ -1282,10 +2785,28 @@
     "sector": "public",
     "cityId": "khairpur",
     "provinceId": "sindh",
-    "aliases": ["SALU"],
+    "aliases": [
+      "SALU"
+    ],
     "branches": [
-      { "id": "salu-khairpur", "name": "Main Campus, Khairpur", "cityId": "khairpur", "provinceId": "sindh", "aliases": ["SALU Khairpur"] },
-      { "id": "salu-ghotki", "name": "Ghotki Campus", "cityId": "ghotki", "provinceId": "sindh", "aliases": ["SALU Ghotki"] }
+      {
+        "id": "salu-khairpur",
+        "name": "Main Campus, Khairpur",
+        "cityId": "khairpur",
+        "provinceId": "sindh",
+        "aliases": [
+          "SALU Khairpur"
+        ]
+      },
+      {
+        "id": "salu-ghotki",
+        "name": "Ghotki Campus",
+        "cityId": "ghotki",
+        "provinceId": "sindh",
+        "aliases": [
+          "SALU Ghotki"
+        ]
+      }
     ]
   },
   {
@@ -1295,10 +2816,28 @@
     "sector": "public",
     "cityId": "nawabshah",
     "provinceId": "sindh",
-    "aliases": ["QUEST"],
+    "aliases": [
+      "QUEST"
+    ],
     "branches": [
-      { "id": "quest-nawabshah", "name": "Main Campus, Nawabshah", "cityId": "nawabshah", "provinceId": "sindh", "aliases": ["QUEST Nawabshah"] },
-      { "id": "quest-larkana", "name": "Larkana Campus", "cityId": "larkana", "provinceId": "sindh", "aliases": ["QUEST Larkana"] }
+      {
+        "id": "quest-nawabshah",
+        "name": "Main Campus, Nawabshah",
+        "cityId": "nawabshah",
+        "provinceId": "sindh",
+        "aliases": [
+          "QUEST Nawabshah"
+        ]
+      },
+      {
+        "id": "quest-larkana",
+        "name": "Larkana Campus",
+        "cityId": "larkana",
+        "provinceId": "sindh",
+        "aliases": [
+          "QUEST Larkana"
+        ]
+      }
     ]
   },
   {
@@ -1308,7 +2847,11 @@
     "sector": "public",
     "cityId": "nawabshah",
     "provinceId": "sindh",
-    "aliases": ["PUMHSW", "PUMHS", "PMC Nawabshah"],
+    "aliases": [
+      "PUMHSW",
+      "PUMHS",
+      "PMC Nawabshah"
+    ],
     "branches": []
   },
   {
@@ -1318,7 +2861,9 @@
     "sector": "public",
     "cityId": "larkana",
     "provinceId": "sindh",
-    "aliases": ["SMBBMU"],
+    "aliases": [
+      "SMBBMU"
+    ],
     "branches": []
   },
   {
@@ -1328,7 +2873,10 @@
     "sector": "public",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["UoP", "Peshawar University"],
+    "aliases": [
+      "UoP",
+      "Peshawar University"
+    ],
     "branches": []
   },
   {
@@ -1338,7 +2886,11 @@
     "sector": "public",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["ICP", "ICUP", "Islamia College Peshawar"],
+    "aliases": [
+      "ICP",
+      "ICUP",
+      "Islamia College Peshawar"
+    ],
     "branches": []
   },
   {
@@ -1348,7 +2900,10 @@
     "sector": "public",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["IMSciences", "IMS Peshawar"],
+    "aliases": [
+      "IMSciences",
+      "IMS Peshawar"
+    ],
     "branches": []
   },
   {
@@ -1358,12 +2913,46 @@
     "sector": "public",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["KMU"],
+    "aliases": [
+      "KMU"
+    ],
     "branches": [
-      { "id": "kmu-peshawar", "name": "Main Campus (Hayatabad), Peshawar", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["KMU Peshawar"] },
-      { "id": "kmu-kohat", "name": "Kohat Campus (KIMS)", "cityId": "kohat", "provinceId": "kpk", "aliases": ["KIMS Kohat"] },
-      { "id": "kmu-swat", "name": "Swat Campus", "cityId": "mingora", "provinceId": "kpk", "aliases": ["KMU Swat"] },
-      { "id": "kmu-di-khan", "name": "Dera Ismail Khan Campus", "cityId": "dera-ismail-khan", "provinceId": "kpk", "aliases": ["KMU DI Khan"] }
+      {
+        "id": "kmu-peshawar",
+        "name": "Main Campus (Hayatabad), Peshawar",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "KMU Peshawar"
+        ]
+      },
+      {
+        "id": "kmu-kohat",
+        "name": "Kohat Campus (KIMS)",
+        "cityId": "kohat",
+        "provinceId": "kpk",
+        "aliases": [
+          "KIMS Kohat"
+        ]
+      },
+      {
+        "id": "kmu-swat",
+        "name": "Swat Campus",
+        "cityId": "mingora",
+        "provinceId": "kpk",
+        "aliases": [
+          "KMU Swat"
+        ]
+      },
+      {
+        "id": "kmu-di-khan",
+        "name": "Dera Ismail Khan Campus",
+        "cityId": "dera-ismail-khan",
+        "provinceId": "kpk",
+        "aliases": [
+          "KMU DI Khan"
+        ]
+      }
     ]
   },
   {
@@ -1373,7 +2962,10 @@
     "sector": "private",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["CECOS"],
+    "aliases": [
+      "CECOS",
+      "CECOS University of Information Technology and Emerging Sciences"
+    ],
     "branches": []
   },
   {
@@ -1383,7 +2975,10 @@
     "sector": "private",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["SUIT", "Sarhad University"],
+    "aliases": [
+      "SUIT",
+      "Sarhad University"
+    ],
     "branches": []
   },
   {
@@ -1393,10 +2988,28 @@
     "sector": "private",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["Abasyn"],
+    "aliases": [
+      "Abasyn"
+    ],
     "branches": [
-      { "id": "abasyn-university-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Abasyn Peshawar"] },
-      { "id": "abasyn-university-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Abasyn Islamabad"] }
+      {
+        "id": "abasyn-university-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "Abasyn Peshawar"
+        ]
+      },
+      {
+        "id": "abasyn-university-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Abasyn Islamabad"
+        ]
+      }
     ]
   },
   {
@@ -1406,10 +3019,31 @@
     "sector": "private",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["Qurtuba", "QUSIT"],
+    "aliases": [
+      "Qurtuba",
+      "QUSIT",
+      "Qurtaba",
+      "Qurtaba University"
+    ],
     "branches": [
-      { "id": "qurtuba-university-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Qurtuba Peshawar"] },
-      { "id": "qurtuba-university-di-khan", "name": "Dera Ismail Khan Campus", "cityId": "dera-ismail-khan", "provinceId": "kpk", "aliases": ["Qurtuba DI Khan"] }
+      {
+        "id": "qurtuba-university-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "Qurtuba Peshawar"
+        ]
+      },
+      {
+        "id": "qurtuba-university-di-khan",
+        "name": "Dera Ismail Khan Campus",
+        "cityId": "dera-ismail-khan",
+        "provinceId": "kpk",
+        "aliases": [
+          "Qurtuba DI Khan"
+        ]
+      }
     ]
   },
   {
@@ -1419,7 +3053,10 @@
     "sector": "private",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["CUSIT", "City University Peshawar"],
+    "aliases": [
+      "CUSIT",
+      "City University Peshawar"
+    ],
     "branches": []
   },
   {
@@ -1429,7 +3066,9 @@
     "sector": "public",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["AUP"],
+    "aliases": [
+      "AUP"
+    ],
     "branches": []
   },
   {
@@ -1439,7 +3078,9 @@
     "sector": "public",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["SBBWU"],
+    "aliases": [
+      "SBBWU"
+    ],
     "branches": []
   },
   {
@@ -1449,7 +3090,9 @@
     "sector": "public",
     "cityId": "mardan",
     "provinceId": "kpk",
-    "aliases": ["AWKUM"],
+    "aliases": [
+      "AWKUM"
+    ],
     "branches": []
   },
   {
@@ -1459,7 +3102,9 @@
     "sector": "public",
     "cityId": "mingora",
     "provinceId": "kpk",
-    "aliases": ["UoS Swat"],
+    "aliases": [
+      "UoS Swat"
+    ],
     "branches": []
   },
   {
@@ -1469,7 +3114,9 @@
     "sector": "public",
     "cityId": "timergara",
     "provinceId": "kpk",
-    "aliases": ["UOM Malakand"],
+    "aliases": [
+      "UOM Malakand"
+    ],
     "branches": []
   },
   {
@@ -1479,7 +3126,9 @@
     "sector": "public",
     "cityId": "mansehra",
     "provinceId": "kpk",
-    "aliases": ["HU Mansehra"],
+    "aliases": [
+      "HU Mansehra"
+    ],
     "branches": []
   },
   {
@@ -1489,7 +3138,9 @@
     "sector": "public",
     "cityId": "abbottabad",
     "provinceId": "kpk",
-    "aliases": ["AUST"],
+    "aliases": [
+      "AUST"
+    ],
     "branches": []
   },
   {
@@ -1499,7 +3150,9 @@
     "sector": "public",
     "cityId": "haripur",
     "provinceId": "kpk",
-    "aliases": ["UOH"],
+    "aliases": [
+      "UOH"
+    ],
     "branches": []
   },
   {
@@ -1509,7 +3162,10 @@
     "sector": "public",
     "cityId": "haripur",
     "provinceId": "kpk",
-    "aliases": ["PAF-IAST", "Pak-Austria"],
+    "aliases": [
+      "PAF-IAST",
+      "Pak-Austria"
+    ],
     "branches": []
   },
   {
@@ -1519,7 +3175,9 @@
     "sector": "public",
     "cityId": "swabi",
     "provinceId": "kpk",
-    "aliases": ["UoS Swabi"],
+    "aliases": [
+      "UoS Swabi"
+    ],
     "branches": []
   },
   {
@@ -1529,7 +3187,9 @@
     "sector": "public",
     "cityId": "kohat",
     "provinceId": "kpk",
-    "aliases": ["KUST"],
+    "aliases": [
+      "KUST"
+    ],
     "branches": []
   },
   {
@@ -1539,7 +3199,9 @@
     "sector": "public",
     "cityId": "dera-ismail-khan",
     "provinceId": "kpk",
-    "aliases": ["GU DI Khan"],
+    "aliases": [
+      "GU DI Khan"
+    ],
     "branches": []
   },
   {
@@ -1549,7 +3211,9 @@
     "sector": "public",
     "cityId": "bannu",
     "provinceId": "kpk",
-    "aliases": ["USTB"],
+    "aliases": [
+      "USTB"
+    ],
     "branches": []
   },
   {
@@ -1559,7 +3223,9 @@
     "sector": "public",
     "cityId": "charsadda",
     "provinceId": "kpk",
-    "aliases": ["BKUC"],
+    "aliases": [
+      "BKUC"
+    ],
     "branches": []
   },
   {
@@ -1569,7 +3235,9 @@
     "sector": "public",
     "cityId": "chitral",
     "provinceId": "kpk",
-    "aliases": ["UoCh"],
+    "aliases": [
+      "UoCh"
+    ],
     "branches": []
   },
   {
@@ -1579,7 +3247,9 @@
     "sector": "public",
     "cityId": "karak",
     "provinceId": "kpk",
-    "aliases": ["KKKUK"],
+    "aliases": [
+      "KKKUK"
+    ],
     "branches": []
   },
   {
@@ -1589,7 +3259,9 @@
     "sector": "public",
     "cityId": "lakki-marwat",
     "provinceId": "kpk",
-    "aliases": ["ULM"],
+    "aliases": [
+      "ULM"
+    ],
     "branches": []
   },
   {
@@ -1599,7 +3271,9 @@
     "sector": "public",
     "cityId": "buner",
     "provinceId": "kpk",
-    "aliases": ["UoB Buner"],
+    "aliases": [
+      "UoB Buner"
+    ],
     "branches": []
   },
   {
@@ -1609,7 +3283,10 @@
     "sector": "public",
     "cityId": "quetta",
     "provinceId": "balochistan",
-    "aliases": ["UoB", "Balochistan University"],
+    "aliases": [
+      "UoB",
+      "Balochistan University"
+    ],
     "branches": []
   },
   {
@@ -1619,7 +3296,9 @@
     "sector": "public",
     "cityId": "quetta",
     "provinceId": "balochistan",
-    "aliases": ["BUITEMS"],
+    "aliases": [
+      "BUITEMS"
+    ],
     "branches": []
   },
   {
@@ -1629,7 +3308,9 @@
     "sector": "public",
     "cityId": "quetta",
     "provinceId": "balochistan",
-    "aliases": ["SBKWU"],
+    "aliases": [
+      "SBKWU"
+    ],
     "branches": []
   },
   {
@@ -1639,7 +3320,9 @@
     "sector": "public",
     "cityId": "quetta",
     "provinceId": "balochistan",
-    "aliases": ["BUMHS"],
+    "aliases": [
+      "BUMHS"
+    ],
     "branches": []
   },
   {
@@ -1649,10 +3332,29 @@
     "sector": "private",
     "cityId": "quetta",
     "provinceId": "balochistan",
-    "aliases": ["AIU", "Al-Hamd"],
+    "aliases": [
+      "AIU",
+      "Al-Hamd"
+    ],
     "branches": [
-      { "id": "al-hamd-islamic-university-quetta", "name": "Quetta Main Campus", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["Al-Hamd Quetta"] },
-      { "id": "al-hamd-islamic-university-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Al-Hamd Islamabad"] }
+      {
+        "id": "al-hamd-islamic-university-quetta",
+        "name": "Quetta Main Campus",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "Al-Hamd Quetta"
+        ]
+      },
+      {
+        "id": "al-hamd-islamic-university-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Al-Hamd Islamabad"
+        ]
+      }
     ]
   },
   {
@@ -1662,7 +3364,10 @@
     "sector": "public",
     "cityId": "bela",
     "provinceId": "balochistan",
-    "aliases": ["LUAWMS", "Lasbela University"],
+    "aliases": [
+      "LUAWMS",
+      "Lasbela University"
+    ],
     "branches": []
   },
   {
@@ -1672,7 +3377,9 @@
     "sector": "public",
     "cityId": "turbat",
     "provinceId": "balochistan",
-    "aliases": ["UoT"],
+    "aliases": [
+      "UoT"
+    ],
     "branches": []
   },
   {
@@ -1682,7 +3389,9 @@
     "sector": "public",
     "cityId": "gwadar",
     "provinceId": "balochistan",
-    "aliases": ["UoG Gwadar"],
+    "aliases": [
+      "UoG Gwadar"
+    ],
     "branches": []
   },
   {
@@ -1692,7 +3401,9 @@
     "sector": "public",
     "cityId": "loralai",
     "provinceId": "balochistan",
-    "aliases": ["UoLi"],
+    "aliases": [
+      "UoLi"
+    ],
     "branches": []
   },
   {
@@ -1702,7 +3413,9 @@
     "sector": "public",
     "cityId": "khuzdar",
     "provinceId": "balochistan",
-    "aliases": ["BUETK"],
+    "aliases": [
+      "BUETK"
+    ],
     "branches": []
   },
   {
@@ -1712,7 +3425,9 @@
     "sector": "public",
     "cityId": "sibi",
     "provinceId": "balochistan",
-    "aliases": ["MCKRU"],
+    "aliases": [
+      "MCKRU"
+    ],
     "branches": []
   },
   {
@@ -1722,7 +3437,9 @@
     "sector": "public",
     "cityId": "panjgur",
     "provinceId": "balochistan",
-    "aliases": ["UoMP"],
+    "aliases": [
+      "UoMP"
+    ],
     "branches": []
   },
   {
@@ -1732,7 +3449,9 @@
     "sector": "public",
     "cityId": "muzaffarabad",
     "provinceId": "ajk",
-    "aliases": ["UAJK"],
+    "aliases": [
+      "UAJK"
+    ],
     "branches": []
   },
   {
@@ -1742,7 +3461,9 @@
     "sector": "public",
     "cityId": "mirpur",
     "provinceId": "ajk",
-    "aliases": ["MUST"],
+    "aliases": [
+      "MUST"
+    ],
     "branches": []
   },
   {
@@ -1752,7 +3473,9 @@
     "sector": "public",
     "cityId": "kotli",
     "provinceId": "ajk",
-    "aliases": ["UoK AJK"],
+    "aliases": [
+      "UoK AJK"
+    ],
     "branches": []
   },
   {
@@ -1762,7 +3485,9 @@
     "sector": "public",
     "cityId": "rawalakot",
     "provinceId": "ajk",
-    "aliases": ["UPR"],
+    "aliases": [
+      "UPR"
+    ],
     "branches": []
   },
   {
@@ -1772,7 +3497,9 @@
     "sector": "public",
     "cityId": "bagh",
     "provinceId": "ajk",
-    "aliases": ["WUAJK"],
+    "aliases": [
+      "WUAJK"
+    ],
     "branches": []
   },
   {
@@ -1782,12 +3509,46 @@
     "sector": "public",
     "cityId": "gilgit",
     "provinceId": "gilgit-baltistan",
-    "aliases": ["KIU"],
+    "aliases": [
+      "KIU"
+    ],
     "branches": [
-      { "id": "kiu-gilgit", "name": "Main Campus, Gilgit", "cityId": "gilgit", "provinceId": "gilgit-baltistan", "aliases": ["KIU Gilgit"] },
-      { "id": "kiu-hunza", "name": "Hunza Campus", "cityId": "karimabad-hunza", "provinceId": "gilgit-baltistan", "aliases": ["KIU Hunza"] },
-      { "id": "kiu-ghizer", "name": "Ghizer Campus", "cityId": "ghizer", "provinceId": "gilgit-baltistan", "aliases": ["KIU Ghizer"] },
-      { "id": "kiu-diamer", "name": "Diamer Campus, Chilas", "cityId": "chilas", "provinceId": "gilgit-baltistan", "aliases": ["KIU Chilas"] }
+      {
+        "id": "kiu-gilgit",
+        "name": "Main Campus, Gilgit",
+        "cityId": "gilgit",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "KIU Gilgit"
+        ]
+      },
+      {
+        "id": "kiu-hunza",
+        "name": "Hunza Campus",
+        "cityId": "karimabad-hunza",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "KIU Hunza"
+        ]
+      },
+      {
+        "id": "kiu-ghizer",
+        "name": "Ghizer Campus",
+        "cityId": "ghizer",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "KIU Ghizer"
+        ]
+      },
+      {
+        "id": "kiu-diamer",
+        "name": "Diamer Campus, Chilas",
+        "cityId": "chilas",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "KIU Chilas"
+        ]
+      }
     ]
   },
   {
@@ -1797,7 +3558,1585 @@
     "sector": "public",
     "cityId": "skardu",
     "provinceId": "gilgit-baltistan",
-    "aliases": ["UOBS"],
+    "aliases": [
+      "UOBS"
+    ],
+    "branches": []
+  },
+  {
+    "id": "dar-ul-madina-international-university",
+    "name": "Dar-ul-Madina International University, Islamabad",
+    "category": "university",
+    "sector": "private",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": [
+      "DMIU",
+      "Dar-ul-Madina University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "health-services-academy",
+    "name": "Health Services Academy, Islamabad",
+    "category": "university",
+    "sector": "public",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": [
+      "HSA",
+      "HSA Islamabad"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ibadat-international-university",
+    "name": "Ibadat International University, Islamabad",
+    "category": "university",
+    "sector": "private",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": [
+      "IIUI Ibadat",
+      "Ibadat University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "iuht-islamabad",
+    "name": "Islamabad University of Health Sciences and Emerging Technologies",
+    "category": "university",
+    "sector": "private",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": [
+      "IUHT",
+      "IUHT Islamabad"
+    ],
+    "branches": []
+  },
+  {
+    "id": "my-university-islamabad",
+    "name": "MY University, Islamabad",
+    "category": "university",
+    "sector": "private",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": [
+      "MYU",
+      "Muslim Youth University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "national-skills-university",
+    "name": "National Skills University, Islamabad",
+    "category": "university",
+    "sector": "public",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": [
+      "NSU",
+      "NSU Islamabad"
+    ],
+    "branches": []
+  },
+  {
+    "id": "national-university-of-pakistan",
+    "name": "National University of Pakistan",
+    "category": "university",
+    "sector": "public",
+    "cityId": "rawalpindi",
+    "provinceId": "punjab",
+    "aliases": [
+      "NUP"
+    ],
+    "branches": []
+  },
+  {
+    "id": "nutech",
+    "name": "National University of Technology, Islamabad",
+    "category": "university",
+    "sector": "public",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": [
+      "NUTECH"
+    ],
+    "branches": []
+  },
+  {
+    "id": "pakistan-global-institute",
+    "name": "Pakistan Global Institute, Rawat",
+    "category": "university",
+    "sector": "private",
+    "cityId": "rawalpindi",
+    "provinceId": "punjab",
+    "aliases": [
+      "PGI",
+      "PGI Rawat"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sir-syed-case-institute",
+    "name": "Sir Syed CASE Institute of Technology, Islamabad",
+    "category": "university",
+    "sector": "private",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": [
+      "SS-CASE-IT",
+      "CASE",
+      "CASE Islamabad"
+    ],
+    "branches": []
+  },
+  {
+    "id": "uhe",
+    "name": "University of Home Economics, Lahore",
+    "category": "university",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "UHE",
+      "University of Home Economics",
+      "Home Economics University",
+      "College of Home Economics Lahore"
+    ],
+    "branches": []
+  },
+  {
+    "id": "al-karam-international-institute",
+    "name": "Al-Karam International Institute, Bhera",
+    "category": "university",
+    "sector": "private",
+    "cityId": "sargodha",
+    "provinceId": "punjab",
+    "aliases": [
+      "AKII",
+      "Al-Karam Bhera"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ali-bin-usman-institute",
+    "name": "Ali Bin Usman Institute, Multan",
+    "category": "university",
+    "sector": "private",
+    "cityId": "multan",
+    "provinceId": "punjab",
+    "aliases": [
+      "ABUI"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ali-institute-of-education",
+    "name": "Ali Institute of Education",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "AIE",
+      "AIE Lahore"
+    ],
+    "branches": []
+  },
+  {
+    "id": "chenab-university-ryk",
+    "name": "Chenab University of Science & Technology, Rahim Yar Khan",
+    "category": "university",
+    "sector": "private",
+    "cityId": "rahim-yar-khan",
+    "provinceId": "punjab",
+    "aliases": [
+      "CUST RYK",
+      "Chenab University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "cuvas-bahawalpur",
+    "name": "Cholistan University of Veterinary and Animal Sciences, Bahawalpur",
+    "category": "university",
+    "sector": "public",
+    "cityId": "bahawalpur",
+    "provinceId": "punjab",
+    "aliases": [
+      "CUVAS",
+      "CUVAS Bahawalpur"
+    ],
+    "branches": []
+  },
+  {
+    "id": "emerson-university-multan",
+    "name": "Emerson University, Multan",
+    "category": "university",
+    "sector": "public",
+    "cityId": "multan",
+    "provinceId": "punjab",
+    "aliases": [
+      "EUM",
+      "Emerson University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "faisalabad-medical-university",
+    "name": "Faisalabad Medical University, Faisalabad",
+    "category": "university",
+    "sector": "public",
+    "cityId": "faisalabad",
+    "provinceId": "punjab",
+    "aliases": [
+      "FMU",
+      "FMU Faisalabad"
+    ],
+    "branches": []
+  },
+  {
+    "id": "gnies-dg-khan",
+    "name": "Ghazi National Institute of Engineering and Sciences, Dera Ghazi Khan",
+    "category": "university",
+    "sector": "private",
+    "cityId": "dera-ghazi-khan",
+    "provinceId": "punjab",
+    "aliases": [
+      "GNIES",
+      "GNIES DG Khan"
+    ],
+    "branches": []
+  },
+  {
+    "id": "grand-asian-university-sialkot",
+    "name": "Grand Asian University, Sialkot",
+    "category": "university",
+    "sector": "private",
+    "cityId": "sialkot",
+    "provinceId": "punjab",
+    "aliases": [
+      "GAUS",
+      "Grand Asian University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "hajvery-university",
+    "name": "Hajvery University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "HU Lahore",
+      "Hajvery"
+    ],
+    "branches": []
+  },
+  {
+    "id": "imperial-college-of-business-studies",
+    "name": "Imperial College of Business Studies",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "ICBS",
+      "ICBS Lahore"
+    ],
+    "branches": []
+  },
+  {
+    "id": "institute-for-art-and-culture",
+    "name": "Institute for Art and Culture",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "IAC",
+      "IAC Lahore"
+    ],
+    "branches": []
+  },
+  {
+    "id": "pak-aims",
+    "name": "Institute of Management Sciences (Pak-AIMS), Lahore",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "Pak-AIMS",
+      "IMS Lahore",
+      "Institute of Management Science"
+    ],
+    "branches": []
+  },
+  {
+    "id": "iisat-gujranwala",
+    "name": "International Institute of Science, Arts and Technology, Gujranwala",
+    "category": "university",
+    "sector": "private",
+    "cityId": "gujranwala",
+    "provinceId": "punjab",
+    "aliases": [
+      "IISAT",
+      "IISAT Gujranwala"
+    ],
+    "branches": []
+  },
+  {
+    "id": "kohsar-university-murree",
+    "name": "Kohsar University, Murree",
+    "category": "university",
+    "sector": "public",
+    "cityId": "murree",
+    "provinceId": "punjab",
+    "aliases": [
+      "KUM",
+      "Kohsar University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "lahore-garrison-university",
+    "name": "Lahore Garrison University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "LGU"
+    ],
+    "branches": []
+  },
+  {
+    "id": "lahore-leads-university",
+    "name": "Lahore Leads University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "LLU",
+      "Leads University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "mckrut-dg-khan",
+    "name": "Mir Chakar Khan Rind University of Technology, Dera Ghazi Khan",
+    "category": "university",
+    "sector": "public",
+    "cityId": "dera-ghazi-khan",
+    "provinceId": "punjab",
+    "aliases": [
+      "MCKRUT"
+    ],
+    "branches": []
+  },
+  {
+    "id": "mnsuet-multan",
+    "name": "Muhammad Nawaz Sharif University of Engineering & Technology, Multan",
+    "category": "university",
+    "sector": "public",
+    "cityId": "multan",
+    "provinceId": "punjab",
+    "aliases": [
+      "MNSUET",
+      "MNS-UET"
+    ],
+    "branches": []
+  },
+  {
+    "id": "mukabbir-university-gujrat",
+    "name": "Mukabbir University of Science & Technology, Gujrat",
+    "category": "university",
+    "sector": "private",
+    "cityId": "gujrat",
+    "provinceId": "punjab",
+    "aliases": [
+      "MUST Gujrat",
+      "Mukabbir University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "multan-university-of-science-and-technology",
+    "name": "Multan University of Science & Technology, Multan",
+    "category": "university",
+    "sector": "private",
+    "cityId": "multan",
+    "provinceId": "punjab",
+    "aliases": [
+      "MUST Multan"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ncbae",
+    "name": "National College of Business Administration & Economics",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "NCBA&E",
+      "NCBAE"
+    ],
+    "branches": [
+      {
+        "id": "ncbae-lahore",
+        "name": "Gulberg Main Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "NCBAE Lahore"
+        ]
+      },
+      {
+        "id": "ncbae-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "NCBAE Multan"
+        ]
+      },
+      {
+        "id": "ncbae-bahawalpur",
+        "name": "Bahawalpur Campus",
+        "cityId": "bahawalpur",
+        "provinceId": "punjab",
+        "aliases": [
+          "NCBAE Bahawalpur"
+        ]
+      },
+      {
+        "id": "ncbae-rahim-yar-khan",
+        "name": "Rahim Yar Khan Campus",
+        "cityId": "rahim-yar-khan",
+        "provinceId": "punjab",
+        "aliases": [
+          "NCBAE RYK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nei-rawalpindi",
+    "name": "National Excellence Institute, Rawalpindi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "rawalpindi",
+    "provinceId": "punjab",
+    "aliases": [
+      "NEI",
+      "NEI Rawalpindi"
+    ],
+    "branches": []
+  },
+  {
+    "id": "nit-lahore",
+    "name": "National Institute of Technology, Lahore",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "NIT Lahore"
+    ],
+    "branches": []
+  },
+  {
+    "id": "nippon-institute-sheikhupura",
+    "name": "Nippon Institute of Advanced Sciences, Sheikhupura",
+    "category": "university",
+    "sector": "private",
+    "cityId": "sheikhupura",
+    "provinceId": "punjab",
+    "aliases": [
+      "NIAS",
+      "Nippon Institute"
+    ],
+    "branches": []
+  },
+  {
+    "id": "nur-international-university",
+    "name": "Nur International University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "NIU",
+      "Nur University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ptut-lahore",
+    "name": "Punjab Tianjin University of Technology, Lahore",
+    "category": "university",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "PTUT"
+    ],
+    "branches": []
+  },
+  {
+    "id": "qarshi-university",
+    "name": "Qarshi University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "QU Lahore",
+      "Qarshi"
+    ],
+    "branches": []
+  },
+  {
+    "id": "qims-sargodha",
+    "name": "Quaid-e-Azam Institute of Management Sciences, Sargodha",
+    "category": "university",
+    "sector": "private",
+    "cityId": "sargodha",
+    "provinceId": "punjab",
+    "aliases": [
+      "QIMS Sargodha",
+      "Quaid e Azam Institute of Management Sciences Sargodha"
+    ],
+    "branches": []
+  },
+  {
+    "id": "rlku",
+    "name": "Rashid Latif Khan University, Lahore",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "RLKU"
+    ],
+    "branches": []
+  },
+  {
+    "id": "rawalpindi-women-university",
+    "name": "Rawalpindi Women University, Rawalpindi",
+    "category": "university",
+    "sector": "public",
+    "cityId": "rawalpindi",
+    "provinceId": "punjab",
+    "aliases": [
+      "RWU"
+    ],
+    "branches": []
+  },
+  {
+    "id": "spist-dg-khan",
+    "name": "South Punjab Institute of Science and Technology, Dera Ghazi Khan",
+    "category": "university",
+    "sector": "private",
+    "cityId": "dera-ghazi-khan",
+    "provinceId": "punjab",
+    "aliases": [
+      "SPIST"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ganj-shakar-university",
+    "name": "The Ganj Shakar University, Pakpattan",
+    "category": "university",
+    "sector": "private",
+    "cityId": "pakpattan",
+    "provinceId": "punjab",
+    "aliases": [
+      "GSU Pakpattan",
+      "Ganj Shakar University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "green-international-university",
+    "name": "The Green International University, Lahore",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "GIU",
+      "Green International University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "times-university-multan",
+    "name": "TIMES University, Multan",
+    "category": "university",
+    "sector": "private",
+    "cityId": "multan",
+    "provinceId": "punjab",
+    "aliases": [
+      "TIMES Institute",
+      "TIMES Multan"
+    ],
+    "branches": []
+  },
+  {
+    "id": "uchs-lahore",
+    "name": "University of Child Health Sciences, Lahore",
+    "category": "university",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "UCHS",
+      "Children's Hospital University Lahore"
+    ],
+    "branches": []
+  },
+  {
+    "id": "university-of-kamalia",
+    "name": "University of Kamalia",
+    "category": "university",
+    "sector": "public",
+    "cityId": "kamalia",
+    "provinceId": "punjab",
+    "aliases": [
+      "UOK Kamalia"
+    ],
+    "branches": []
+  },
+  {
+    "id": "university-of-rasul",
+    "name": "University of Rasul, Mandi Bahauddin",
+    "category": "university",
+    "sector": "public",
+    "cityId": "mandi-bahauddin",
+    "provinceId": "punjab",
+    "aliases": [
+      "UOR",
+      "University of Rasul-Mandi Bahauddin"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ust-lahore",
+    "name": "University of Science and Technology, Lahore",
+    "category": "university",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "UST Lahore"
+    ],
+    "branches": []
+  },
+  {
+    "id": "university-of-southern-punjab",
+    "name": "University of Southern Punjab",
+    "category": "university",
+    "sector": "private",
+    "cityId": "multan",
+    "provinceId": "punjab",
+    "aliases": [
+      "USP",
+      "ISP Multan",
+      "Institute of Southern Punjab"
+    ],
+    "branches": []
+  },
+  {
+    "id": "aisms-karachi",
+    "name": "Adam Institute of Social & Management Science, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "AISMS"
+    ],
+    "branches": []
+  },
+  {
+    "id": "al-ghazali-university",
+    "name": "Al-Ghazali University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "AGU",
+      "Al-Ghazali"
+    ],
+    "branches": []
+  },
+  {
+    "id": "al-kawthar-university",
+    "name": "Al-Kawthar University, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "AKU Al-Kawthar",
+      "Al-Kawthar"
+    ],
+    "branches": []
+  },
+  {
+    "id": "aror-university-sukkur",
+    "name": "Aror University of Art, Architecture, Design and Heritage, Sukkur",
+    "category": "university",
+    "sector": "public",
+    "cityId": "sukkur",
+    "provinceId": "sindh",
+    "aliases": [
+      "Aror University",
+      "AUADH"
+    ],
+    "branches": []
+  },
+  {
+    "id": "bbsutsd-khairpur",
+    "name": "Benazir Bhutto Shaheed University of Technology & Skill Development, Khairpur Mirs",
+    "category": "university",
+    "sector": "public",
+    "cityId": "khairpur",
+    "provinceId": "sindh",
+    "aliases": [
+      "BBSUTSD"
+    ],
+    "branches": []
+  },
+  {
+    "id": "commecs-institute",
+    "name": "Commecs Institute of Business & Emerging Sciences",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "CIBES",
+      "Commecs"
+    ],
+    "branches": []
+  },
+  {
+    "id": "dihe-karachi",
+    "name": "Dadabhoy Institute of Higher Education",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "DIHE",
+      "Dadabhoy"
+    ],
+    "branches": []
+  },
+  {
+    "id": "denning-institute",
+    "name": "Denning Institute of Technology and Entrepreneurship, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "DITE",
+      "Denning"
+    ],
+    "branches": []
+  },
+  {
+    "id": "emaan-institute-karachi",
+    "name": "Emaan Institute of Management & Sciences, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "EIMS",
+      "Emaan Institute"
+    ],
+    "branches": []
+  },
+  {
+    "id": "gims-gambat",
+    "name": "Gambat Institute of Medical Sciences",
+    "category": "university",
+    "sector": "public",
+    "cityId": "khairpur",
+    "provinceId": "sindh",
+    "aliases": [
+      "GIMS",
+      "PAQSJIMS"
+    ],
+    "branches": []
+  },
+  {
+    "id": "gcu-hyderabad",
+    "name": "Government College University, Hyderabad",
+    "category": "university",
+    "sector": "public",
+    "cityId": "hyderabad",
+    "provinceId": "sindh",
+    "aliases": [
+      "GCUH",
+      "GCU Hyderabad"
+    ],
+    "branches": []
+  },
+  {
+    "id": "hands-ids-karachi",
+    "name": "HANDS-Institute of Development Studies, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "HANDS-IDS",
+      "Hands-Institute of Development Studies"
+    ],
+    "branches": []
+  },
+  {
+    "id": "hitms-hyderabad",
+    "name": "Hyderabad Institute for Technology & Management Sciences",
+    "category": "university",
+    "sector": "public",
+    "cityId": "hyderabad",
+    "provinceId": "sindh",
+    "aliases": [
+      "HITMS"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ibn-e-sina-university",
+    "name": "Ibn-e-Sina University, Mirpurkhas",
+    "category": "university",
+    "sector": "private",
+    "cityId": "mirpur-khas",
+    "provinceId": "sindh",
+    "aliases": [
+      "ISU Mirpurkhas",
+      "Ibn-e-Sina University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "indus-university-karachi",
+    "name": "Indus University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "Indus University Karachi"
+    ],
+    "branches": []
+  },
+  {
+    "id": "kite-karachi",
+    "name": "Karachi Institute of Technology and Entrepreneurship, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "KITE",
+      "KITE Karachi"
+    ],
+    "branches": []
+  },
+  {
+    "id": "karachi-metropolitan-university",
+    "name": "Karachi Metropolitan University, Karachi",
+    "category": "university",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "KMU Karachi"
+    ],
+    "branches": []
+  },
+  {
+    "id": "kasbit",
+    "name": "KASB Institute of Technology",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "KASBIT"
+    ],
+    "branches": []
+  },
+  {
+    "id": "malir-university",
+    "name": "Malir University of Science & Technology, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "MUST Karachi",
+      "Malir University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "metropolitan-university-karachi",
+    "name": "Metropolitan University Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "MUK"
+    ],
+    "branches": []
+  },
+  {
+    "id": "mite-karachi",
+    "name": "Millennium Institute of Technology and Entrepreneurship, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "MiTE",
+      "MiTE Karachi"
+    ],
+    "branches": []
+  },
+  {
+    "id": "newports-institute",
+    "name": "Newports Institute of Communications & Economics",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "NICE",
+      "Newport Institute of Communications & Economics",
+      "Newports"
+    ],
+    "branches": []
+  },
+  {
+    "id": "paf-air-war-college",
+    "name": "PAF Air War College Institute, Karachi",
+    "category": "university",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "AWCI",
+      "PAF Air War College"
+    ],
+    "branches": []
+  },
+  {
+    "id": "pakistan-naval-academy",
+    "name": "Pakistan Naval Academy",
+    "category": "university",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "PNA",
+      "PNS Rahbar"
+    ],
+    "branches": []
+  },
+  {
+    "id": "pimsat-karachi",
+    "name": "Preston Institute of Management, Science & Technology",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "PIMSAT"
+    ],
+    "branches": []
+  },
+  {
+    "id": "preston-university-karachi",
+    "name": "Preston University, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "Preston Karachi"
+    ],
+    "branches": []
+  },
+  {
+    "id": "saifee-burhani-university",
+    "name": "Saifee Burhani University, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "SBU Karachi",
+      "Saifee Burhani"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sabs-jamshoro",
+    "name": "Shaheed Allah Buksh Soomro University of Arts, Design and Heritages, Jamshoro",
+    "category": "university",
+    "sector": "public",
+    "cityId": "jamshoro",
+    "provinceId": "sindh",
+    "aliases": [
+      "SABSU",
+      "SABS University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sbbcu-karachi",
+    "name": "Shaheed Benazir Bhutto City University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "SBBCU"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sbbdu-karachi",
+    "name": "Shaheed Benazir Bhutto Dewan University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "SBBDU",
+      "Dewan University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sbbuvas-sakrand",
+    "name": "Shaheed Benazir Bhutto University of Veterinary & Animal Sciences, Sakrand",
+    "category": "university",
+    "sector": "public",
+    "cityId": "nawabshah",
+    "provinceId": "sindh",
+    "aliases": [
+      "SBBUVAS"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sbbu-sba",
+    "name": "Shaheed Benazir Bhutto University, Shaheed Benazirabad",
+    "category": "university",
+    "sector": "public",
+    "cityId": "nawabshah",
+    "provinceId": "sindh",
+    "aliases": [
+      "SBBU SBA",
+      "SBBU Nawabshah"
+    ],
+    "branches": []
+  },
+  {
+    "id": "szabul-karachi",
+    "name": "Shaheed Zulfiqar Ali Bhutto University of Law",
+    "category": "university",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "SZABUL"
+    ],
+    "branches": []
+  },
+  {
+    "id": "simat-karachi",
+    "name": "Sindh Institute of Management & Technology",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "SIMAT"
+    ],
+    "branches": []
+  },
+  {
+    "id": "siut-karachi",
+    "name": "Sindh Institute of Medical Sciences",
+    "category": "university",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "SIMS Karachi",
+      "SIUT"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sohail-university",
+    "name": "Sohail University, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "SU Karachi",
+      "Sohail University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "textile-institute-of-pakistan",
+    "name": "Textile Institute of Pakistan",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "TIP",
+      "TIP Karachi"
+    ],
+    "branches": []
+  },
+  {
+    "id": "nazeer-hussain-university",
+    "name": "The Nazeer Hussain University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "NHU",
+      "Nazeer Hussain University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "shaikh-ayaz-university",
+    "name": "The Shaikh Ayaz University, Shikarpur",
+    "category": "university",
+    "sector": "public",
+    "cityId": "shikarpur",
+    "provinceId": "sindh",
+    "aliases": [
+      "SAUS",
+      "Shaikh Ayaz University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sipmr-karachi",
+    "name": "The Sindh Institute of Physical Medicine and Rehabilitation, Karachi",
+    "category": "university",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "SIPMR"
+    ],
+    "branches": []
+  },
+  {
+    "id": "university-of-larkano",
+    "name": "The University of Larkano",
+    "category": "university",
+    "sector": "public",
+    "cityId": "larkana",
+    "provinceId": "sindh",
+    "aliases": [
+      "UoL Larkano",
+      "University of Larkana"
+    ],
+    "branches": []
+  },
+  {
+    "id": "university-of-mirpurkhas",
+    "name": "The University of Mirpurkhas",
+    "category": "university",
+    "sector": "public",
+    "cityId": "mirpur-khas",
+    "provinceId": "sindh",
+    "aliases": [
+      "UoMPK",
+      "University of Mirpur Khas"
+    ],
+    "branches": []
+  },
+  {
+    "id": "uit-university",
+    "name": "UIT University, Karachi",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "UIT",
+      "UITU",
+      "Usman Institute of Technology"
+    ],
+    "branches": []
+  },
+  {
+    "id": "uac-jamshoro",
+    "name": "University of Art and Culture, Jamshoro",
+    "category": "university",
+    "sector": "public",
+    "cityId": "jamshoro",
+    "provinceId": "sindh",
+    "aliases": [
+      "UAC Jamshoro"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ums-tmk",
+    "name": "University of Modern Sciences, Tando Muhammad Khan",
+    "category": "university",
+    "sector": "private",
+    "provinceId": "sindh",
+    "aliases": [
+      "UMS TMK",
+      "Indus Medical College University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "usms-bhitshah",
+    "name": "University of Sufism and Modern Sciences, Bhitshah",
+    "category": "university",
+    "sector": "public",
+    "provinceId": "sindh",
+    "aliases": [
+      "USMS",
+      "USMS Bhitshah"
+    ],
+    "branches": []
+  },
+  {
+    "id": "brains-institute-peshawar",
+    "name": "Brains Institute Peshawar",
+    "category": "university",
+    "sector": "private",
+    "cityId": "peshawar",
+    "provinceId": "kpk",
+    "aliases": [
+      "BRAINS",
+      "Brains Institute"
+    ],
+    "branches": []
+  },
+  {
+    "id": "gandhara-university",
+    "name": "Gandhara University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "peshawar",
+    "provinceId": "kpk",
+    "aliases": [
+      "GU Peshawar",
+      "Gandhara"
+    ],
+    "branches": []
+  },
+  {
+    "id": "iqra-national-university",
+    "name": "Iqra National University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "peshawar",
+    "provinceId": "kpk",
+    "aliases": [
+      "INU",
+      "INU Peshawar"
+    ],
+    "branches": [
+      {
+        "id": "iqra-national-university-peshawar",
+        "name": "Main Campus (Hayatabad), Peshawar",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "INU Main"
+        ]
+      },
+      {
+        "id": "iqra-national-university-swat",
+        "name": "Swat Campus",
+        "cityId": "mingora",
+        "provinceId": "kpk",
+        "aliases": [
+          "INU Swat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kalam-bibi-women-institute",
+    "name": "Kalam Bibi International Women Institute, Bannu",
+    "category": "university",
+    "sector": "public",
+    "cityId": "bannu",
+    "provinceId": "kpk",
+    "aliases": [
+      "KBIWI",
+      "Kalam Bibi Institute"
+    ],
+    "branches": []
+  },
+  {
+    "id": "northern-university-nowshera",
+    "name": "Northern University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "nowshera",
+    "provinceId": "kpk",
+    "aliases": [
+      "NU Nowshera"
+    ],
+    "branches": []
+  },
+  {
+    "id": "pakistan-military-academy",
+    "name": "Pakistan Military Academy",
+    "category": "university",
+    "sector": "public",
+    "cityId": "abbottabad",
+    "provinceId": "kpk",
+    "aliases": [
+      "PMA",
+      "PMA Kakul"
+    ],
+    "branches": []
+  },
+  {
+    "id": "preston-university-kohat",
+    "name": "Preston University, Kohat",
+    "category": "university",
+    "sector": "private",
+    "cityId": "kohat",
+    "provinceId": "kpk",
+    "aliases": [
+      "Preston Kohat",
+      "Preston University"
+    ],
+    "branches": [
+      {
+        "id": "preston-university-kohat-main",
+        "name": "Main Campus, Kohat",
+        "cityId": "kohat",
+        "provinceId": "kpk",
+        "aliases": [
+          "Preston Kohat Main"
+        ]
+      },
+      {
+        "id": "preston-university-kohat-islamabad",
+        "name": "Islamabad Campus (H-8)",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Preston Islamabad"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sbbu-sheringal",
+    "name": "Shaheed Benazir Bhutto University, Sheringal",
+    "category": "university",
+    "sector": "public",
+    "provinceId": "kpk",
+    "aliases": [
+      "SBBU",
+      "SBBU Sheringal",
+      "Shaheed Benazir Bhutto University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sapsut-nowshera",
+    "name": "Shuhada-e-Army Public School University of Technology, Nowshera",
+    "category": "university",
+    "sector": "public",
+    "cityId": "nowshera",
+    "provinceId": "kpk",
+    "aliases": [
+      "UoT Nowshera",
+      "SAPSUT"
+    ],
+    "branches": []
+  },
+  {
+    "id": "uad-di-khan",
+    "name": "The University of Agriculture, Dera Ismail Khan",
+    "category": "university",
+    "sector": "public",
+    "cityId": "dera-ismail-khan",
+    "provinceId": "kpk",
+    "aliases": [
+      "UAD",
+      "The University of Agriculture, D. I. Khan"
+    ],
+    "branches": []
+  },
+  {
+    "id": "uas-swat",
+    "name": "The University of Agriculture, Swat",
+    "category": "university",
+    "sector": "public",
+    "cityId": "mingora",
+    "provinceId": "kpk",
+    "aliases": [
+      "UAS Swat",
+      "University of Agriculture Swat"
+    ],
+    "branches": []
+  },
+  {
+    "id": "uvas-swat",
+    "name": "The University of Veterinary & Animal Sciences, Swat",
+    "category": "university",
+    "sector": "public",
+    "cityId": "mingora",
+    "provinceId": "kpk",
+    "aliases": [
+      "UVAS Swat"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ueas-swat",
+    "name": "University of Engineering and Applied Sciences, Swat",
+    "category": "university",
+    "sector": "public",
+    "cityId": "mingora",
+    "provinceId": "kpk",
+    "aliases": [
+      "UEAS",
+      "UEAS Swat"
+    ],
+    "branches": []
+  },
+  {
+    "id": "university-of-shangla",
+    "name": "University of Shangla",
+    "category": "university",
+    "sector": "public",
+    "provinceId": "kpk",
+    "aliases": [
+      "UoSh"
+    ],
+    "branches": []
+  },
+  {
+    "id": "woman-university-swabi",
+    "name": "Woman University Swabi",
+    "category": "university",
+    "sector": "public",
+    "cityId": "swabi",
+    "provinceId": "kpk",
+    "aliases": [
+      "WUS",
+      "Women University Swabi"
+    ],
+    "branches": []
+  },
+  {
+    "id": "women-university-mardan",
+    "name": "Women University Mardan",
+    "category": "university",
+    "sector": "public",
+    "cityId": "mardan",
+    "provinceId": "kpk",
+    "aliases": [
+      "WUM Mardan"
+    ],
+    "branches": []
+  },
+  {
+    "id": "al-khair-university",
+    "name": "Al-Khair University",
+    "category": "university",
+    "sector": "private",
+    "cityId": "bhimber",
+    "provinceId": "ajk",
+    "aliases": [
+      "AKU AJK",
+      "Al-Khair"
+    ],
+    "branches": []
+  },
+  {
+    "id": "mohi-ud-din-islamic-university",
+    "name": "Mohi-ud-Din Islamic University",
+    "category": "university",
+    "sector": "private",
+    "provinceId": "ajk",
+    "aliases": [
+      "MIU",
+      "MIU Nerian Sharif"
+    ],
+    "branches": [
+      {
+        "id": "mohi-ud-din-islamic-university-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "MIU Islamabad"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ajk-university-of-bhimber",
+    "name": "The Azad Jammu & Kashmir University of Bhimber",
+    "category": "university",
+    "sector": "public",
+    "cityId": "bhimber",
+    "provinceId": "ajk",
+    "aliases": [
+      "AJKUB",
+      "University of Bhimber"
+    ],
+    "branches": []
+  },
+  {
+    "id": "university-of-haveli",
+    "name": "University of Haveli",
+    "category": "university",
+    "sector": "public",
+    "provinceId": "ajk",
+    "aliases": [
+      "UoH AJK",
+      "University of Haveli Kahuta"
+    ],
     "branches": []
   }
 ]

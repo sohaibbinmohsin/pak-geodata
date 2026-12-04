@@ -254,7 +254,7 @@ Under **Section 4.3 of the Open Database License (ODbL)**, displaying Pakistani 
 | `find_areas_by_postal_code(postal_code)` | `List[PakistanArea]` | Returns all areas sharing a postal code |
 | `haversine_distance_km(lat1, lng1, lat2, lng2)` | `float` | Spherical distance in kilometers |
 | `get_nearest_area(lat, lng, city_id=None, max_distance_km=None, province_id=None)` | `Optional[PakistanArea]` | Spatial nearest neighbor resolver |
-| `get_all_institutions()` | `List[PakistanInstitution]` | Returns all 288 verified Pakistani schools, colleges, and universities |
+| `get_all_institutions()` | `List[PakistanInstitution]` | Returns all 405 verified Pakistani schools, colleges, and universities |
 | `get_institution_by_id(id)` | `Optional[PakistanInstitution]` | Finds an institution by canonical slug |
 | `get_institutions_by_category(category)` | `List[PakistanInstitution]` | Filters institutions by `school`, `college`, or `university` |
 | `get_institutions_by_city(city_id)` | `List[PakistanInstitution]` | Returns institutions located in or operating a branch in `city_id` |
