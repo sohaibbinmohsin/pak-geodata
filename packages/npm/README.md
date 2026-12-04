@@ -128,7 +128,7 @@ import { karachiAreas } from 'pak-geodata/areas/karachi';
 
 ### 3b. Educational Institutions Subpath (`pak-geodata/institutions`)
 
-Import Pakistan's verified directory of 405 schools, colleges, and HEC-recognized universities (571 campuses/branches linked to verified `cityId` / `provinceId`) from a dedicated tree-shakeable subpath so geographic-only apps pay zero bundle cost:
+Import Pakistan's verified directory of 428 schools, colleges, and HEC-recognized universities (640 campuses/branches linked to verified `cityId` / `provinceId`) from a dedicated tree-shakeable subpath so geographic-only apps pay zero bundle cost:
 
 ```typescript
 import {
@@ -141,7 +141,7 @@ import {
   searchInstitutions
 } from 'pak-geodata/institutions';
 
-const universities = getInstitutionsByCategory('university'); // 276 universities
+const universities = getInstitutionsByCategory('university'); // 284 universities
 const tcsBranches = getBranchesByInstitution('the-city-school');
 const matches = searchInstitutions('SMIU'); // Sindh Madressatul Islam University
 const paf = searchInstitutions('PAF Chapter'); // The City School (PAF Campus, Karachi)

@@ -290,11 +290,11 @@ void main() {
   });
 
   group('Educational Institutions', () {
-    test('loads all 405 verified educational institutions across 3 categories', () {
-      expect(getAllInstitutions().length, equals(405));
-      expect(getInstitutionsByCategory('school').length, equals(61));
-      expect(getInstitutionsByCategory('college').length, equals(68));
-      expect(getInstitutionsByCategory('university').length, equals(276));
+    test('loads all 428 verified educational institutions across 3 categories', () {
+      expect(getAllInstitutions().length, equals(428));
+      expect(getInstitutionsByCategory('school').length, equals(69));
+      expect(getInstitutionsByCategory('college').length, equals(75));
+      expect(getInstitutionsByCategory('university').length, equals(284));
     });
 
     test('includes Issue #25 institutions and branch aliases', () {
@@ -336,6 +336,15 @@ void main() {
       expect(
         searchInstitutions('Lahore College of Women').first.id,
         equals('lcwu'),
+      );
+      expect(searchInstitutions('KSBL').first.id, equals('ksbl'));
+      expect(
+        searchInstitutions('ICMS DHA Rahbar').first.id,
+        equals('roots-ivy'),
+      );
+      expect(
+        searchInstitutions('KAPCO Chapter').first.id,
+        equals('the-city-school'),
       );
 
       final bcp = searchInstitutions(

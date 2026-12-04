@@ -4,43 +4,451 @@
     "name": "Beaconhouse School System",
     "category": "school",
     "sector": "private",
-    "aliases": ["BSS", "Beaconhouse"],
+    "aliases": [
+      "BSS",
+      "Beaconhouse"
+    ],
     "branches": [
-      { "id": "beaconhouse-school-system-lahore-defence", "name": "Defence Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BSS DHA Lahore", "Beaconhouse Defence"] },
-      { "id": "beaconhouse-school-system-lahore-gulberg", "name": "Gulberg Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BSS Gulberg"] },
-      { "id": "beaconhouse-school-system-lahore-garden-town", "name": "Garden Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BSS Garden Town"] },
-      { "id": "beaconhouse-school-system-lahore-johar-town", "name": "Johar Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BSS JT", "BSS Johar Town"] },
-      { "id": "beaconhouse-school-system-lahore-model-town", "name": "Model Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BSS Model Town"] },
-      { "id": "beaconhouse-school-system-lahore-canal-side", "name": "Canal Side Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BSS Canal Side"] },
-      { "id": "beaconhouse-school-system-lahore-valencia", "name": "Valencia Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BSS Valencia"] },
-      { "id": "beaconhouse-school-system-lahore-newlands", "name": "Beaconhouse Newlands, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Newlands", "BSS Newlands"] },
-      { "id": "beaconhouse-school-system-karachi-pechs", "name": "PECHS Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BSS PECHS"] },
-      { "id": "beaconhouse-school-system-karachi-clifton", "name": "Clifton Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BSS Clifton"] },
-      { "id": "beaconhouse-school-system-karachi-defence", "name": "Defence Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BSS DHA Karachi"] },
-      { "id": "beaconhouse-school-system-karachi-north-nazimabad", "name": "North Nazimabad Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BSS North Nazimabad"] },
-      { "id": "beaconhouse-school-system-karachi-gulshan", "name": "Gulshan Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BSS Gulshan"] },
-      { "id": "beaconhouse-school-system-karachi-jubilee", "name": "Jubilee Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BSS Jubilee"] },
-      { "id": "beaconhouse-school-system-islamabad-margalla", "name": "Margalla Campus (BMI), Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["BMI", "BSS H-8", "Beaconhouse Margalla"] },
-      { "id": "beaconhouse-school-system-islamabad-f11", "name": "F-11 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["BSS F-11"] },
-      { "id": "beaconhouse-school-system-islamabad-e11", "name": "E-11 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["BSS E-11"] },
-      { "id": "beaconhouse-school-system-rawalpindi-potohar", "name": "Potohar Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["BSS Potohar"] },
-      { "id": "beaconhouse-school-system-rawalpindi-bahria", "name": "Bahria Town Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["BSS Bahria Town"] },
-      { "id": "beaconhouse-school-system-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["BSS Faisalabad"] },
-      { "id": "beaconhouse-school-system-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["BSS Multan"] },
-      { "id": "beaconhouse-school-system-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["BSS Peshawar", "BSS Hayatabad"] },
-      { "id": "beaconhouse-school-system-quetta", "name": "Quetta Campus", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["BSS Quetta"] },
-      { "id": "beaconhouse-school-system-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["BSS Gujranwala"] },
-      { "id": "beaconhouse-school-system-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["BSS Sialkot"] },
-      { "id": "beaconhouse-school-system-hyderabad", "name": "Hyderabad Campus", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["BSS Hyderabad"] },
-      { "id": "beaconhouse-school-system-abbottabad", "name": "Abbottabad Campus", "cityId": "abbottabad", "provinceId": "kpk", "aliases": ["BSS Abbottabad"] },
-      { "id": "beaconhouse-school-system-bahawalpur", "name": "Bahawalpur Campus", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["BSS Bahawalpur"] },
-      { "id": "beaconhouse-school-system-wah-cantt", "name": "Wah Cantt Campus", "cityId": "wah-cantt", "provinceId": "punjab", "aliases": ["BSS Wah"] },
-      { "id": "beaconhouse-school-system-sargodha", "name": "Sargodha Campus", "cityId": "sargodha", "provinceId": "punjab", "aliases": ["BSS Sargodha"] },
-      { "id": "beaconhouse-school-system-rahim-yar-khan", "name": "Rahim Yar Khan Campus", "cityId": "rahim-yar-khan", "provinceId": "punjab", "aliases": ["BSS RYK"] },
-      { "id": "beaconhouse-school-system-gujrat", "name": "Gujrat Campus", "cityId": "gujrat", "provinceId": "punjab", "aliases": ["BSS Gujrat"] },
-      { "id": "beaconhouse-school-system-sahiwal", "name": "Sahiwal Campus", "cityId": "sahiwal", "provinceId": "punjab", "aliases": ["BSS Sahiwal"] },
-      { "id": "beaconhouse-school-system-okara", "name": "Okara Campus", "cityId": "okara", "provinceId": "punjab", "aliases": ["BSS Okara"] },
-      { "id": "beaconhouse-school-system-mirpur", "name": "Mirpur Campus", "cityId": "mirpur", "provinceId": "ajk", "aliases": ["BSS Mirpur"] }
+      {
+        "id": "beaconhouse-school-system-lahore-defence",
+        "name": "Defence Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS DHA Lahore",
+          "Beaconhouse Defence"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-gulberg",
+        "name": "Gulberg Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Gulberg"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-garden-town",
+        "name": "Garden Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Garden Town"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-johar-town",
+        "name": "Johar Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS JT",
+          "BSS Johar Town"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-model-town",
+        "name": "Model Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Model Town"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-canal-side",
+        "name": "Canal Side Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Canal Side"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-valencia",
+        "name": "Valencia Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Valencia"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-newlands",
+        "name": "Beaconhouse Newlands, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Newlands",
+          "BSS Newlands"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-karachi-pechs",
+        "name": "PECHS Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "BSS PECHS"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-karachi-clifton",
+        "name": "Clifton Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "BSS Clifton"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-karachi-defence",
+        "name": "Defence Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "BSS DHA Karachi"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-karachi-north-nazimabad",
+        "name": "North Nazimabad Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "BSS North Nazimabad"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-karachi-gulshan",
+        "name": "Gulshan Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "BSS Gulshan"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-karachi-jubilee",
+        "name": "Jubilee Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "BSS Jubilee"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-islamabad-margalla",
+        "name": "Margalla Campus (BMI), Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "BMI",
+          "BSS H-8",
+          "Beaconhouse Margalla"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-islamabad-f11",
+        "name": "F-11 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "BSS F-11"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-islamabad-e11",
+        "name": "E-11 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "BSS E-11"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-rawalpindi-potohar",
+        "name": "Potohar Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Potohar"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-rawalpindi-bahria",
+        "name": "Bahria Town Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Bahria Town"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Faisalabad"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Multan"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "BSS Peshawar",
+          "BSS Hayatabad"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-quetta",
+        "name": "Quetta Campus",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "BSS Quetta"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Gujranwala"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-sialkot",
+        "name": "Sialkot Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Sialkot"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-hyderabad",
+        "name": "Hyderabad Campus",
+        "cityId": "hyderabad",
+        "provinceId": "sindh",
+        "aliases": [
+          "BSS Hyderabad"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-abbottabad",
+        "name": "Abbottabad Campus",
+        "cityId": "abbottabad",
+        "provinceId": "kpk",
+        "aliases": [
+          "BSS Abbottabad"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-bahawalpur",
+        "name": "Bahawalpur Campus",
+        "cityId": "bahawalpur",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Bahawalpur"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-wah-cantt",
+        "name": "Wah Cantt Campus",
+        "cityId": "wah-cantt",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Wah"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-sargodha",
+        "name": "Sargodha Campus",
+        "cityId": "sargodha",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Sargodha"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-rahim-yar-khan",
+        "name": "Rahim Yar Khan Campus",
+        "cityId": "rahim-yar-khan",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS RYK"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-gujrat",
+        "name": "Gujrat Campus",
+        "cityId": "gujrat",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Gujrat"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-sahiwal",
+        "name": "Sahiwal Campus",
+        "cityId": "sahiwal",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Sahiwal"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-okara",
+        "name": "Okara Campus",
+        "cityId": "okara",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Okara"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-mirpur",
+        "name": "Mirpur Campus",
+        "cityId": "mirpur",
+        "provinceId": "ajk",
+        "aliases": [
+          "BSS Mirpur"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-liberty",
+        "name": "Liberty Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Liberty",
+          "Beaconhouse Liberty"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-gulberg-boys",
+        "name": "Gulberg Boys Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Gulberg Boys"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-gulberg-girls",
+        "name": "Gulberg Girls Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Gulberg Girls"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-defence-boys",
+        "name": "Defence Boys Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Defence Boys"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-defence-girls",
+        "name": "Defence Girls Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Defence Girls"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-cantt",
+        "name": "Cantt Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Cantt"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-allama-iqbal-town",
+        "name": "Allama Iqbal Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS AIT",
+          "BSS Allama Iqbal Town"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-lahore-wapda-town",
+        "name": "Wapda Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Wapda Town"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-jhelum",
+        "name": "Jhelum Campus",
+        "cityId": "jhelum",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Jhelum"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-sheikhupura",
+        "name": "Sheikhupura Campus",
+        "cityId": "sheikhupura",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Sheikhupura"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-kasur",
+        "name": "Kasur Campus",
+        "cityId": "kasur",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS Kasur"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-dera-ghazi-khan",
+        "name": "Dera Ghazi Khan Campus",
+        "cityId": "dera-ghazi-khan",
+        "provinceId": "punjab",
+        "aliases": [
+          "BSS DG Khan"
+        ]
+      },
+      {
+        "id": "beaconhouse-school-system-sukkur",
+        "name": "Sukkur Campus",
+        "cityId": "sukkur",
+        "provinceId": "sindh",
+        "aliases": [
+          "BSS Sukkur"
+        ]
+      }
     ]
   },
   {
@@ -48,36 +456,332 @@
     "name": "The City School",
     "category": "school",
     "sector": "private",
-    "aliases": ["TCS", "City School"],
+    "aliases": [
+      "TCS",
+      "City School"
+    ],
     "branches": [
-      { "id": "the-city-school-paf-campus", "name": "PAF Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["PAF Chapter", "TCS PAF", "PAF Chapter Karachi"] },
-      { "id": "the-city-school-karachi-dk", "name": "Darakhshan Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["TCS DK", "Darakhshan Campus"] },
-      { "id": "the-city-school-karachi-pechs", "name": "PECHS Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["TCS PECHS"] },
-      { "id": "the-city-school-karachi-gulshan", "name": "Gulshan Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["TCS Gulshan"] },
-      { "id": "the-city-school-karachi-north-nazimabad", "name": "North Nazimabad Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["TCS North Nazimabad"] },
-      { "id": "the-city-school-karachi-defence", "name": "Defence Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["TCS DHA Karachi"] },
-      { "id": "the-city-school-lahore-ravi", "name": "Ravi Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TCS Ravi"] },
-      { "id": "the-city-school-lahore-shalimar", "name": "Shalimar Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TCS Shalimar"] },
-      { "id": "the-city-school-lahore-model-town", "name": "Model Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TCS Model Town"] },
-      { "id": "the-city-school-lahore-gulberg", "name": "Gulberg Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TCS Gulberg"] },
-      { "id": "the-city-school-lahore-johar-town", "name": "Johar Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TCS Johar Town"] },
-      { "id": "the-city-school-lahore-paragon", "name": "Paragon Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TCS Paragon"] },
-      { "id": "the-city-school-islamabad-capital", "name": "Capital Campus (H-8), Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["TCS Capital Campus", "TCS H-8"] },
-      { "id": "the-city-school-islamabad-e11", "name": "E-11 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["TCS E-11"] },
-      { "id": "the-city-school-rawalpindi-chaklala", "name": "Chaklala Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["TCS Chaklala"] },
-      { "id": "the-city-school-rawalpindi-bahria", "name": "Bahria Town Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["TCS Bahria Town"] },
-      { "id": "the-city-school-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["TCS Faisalabad"] },
-      { "id": "the-city-school-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["TCS Multan"] },
-      { "id": "the-city-school-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["TCS Peshawar"] },
-      { "id": "the-city-school-quetta", "name": "Quetta Campus", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["TCS Quetta"] },
-      { "id": "the-city-school-hyderabad", "name": "Hyderabad Campus", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["TCS Hyderabad"] },
-      { "id": "the-city-school-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["TCS Gujranwala"] },
-      { "id": "the-city-school-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["TCS Sialkot"] },
-      { "id": "the-city-school-abbottabad", "name": "Abbottabad Campus", "cityId": "abbottabad", "provinceId": "kpk", "aliases": ["TCS Abbottabad"] },
-      { "id": "the-city-school-bahawalpur", "name": "Bahawalpur Campus", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["TCS Bahawalpur"] },
-      { "id": "the-city-school-sargodha", "name": "Sargodha Campus", "cityId": "sargodha", "provinceId": "punjab", "aliases": ["TCS Sargodha"] },
-      { "id": "the-city-school-rahim-yar-khan", "name": "Rahim Yar Khan Campus", "cityId": "rahim-yar-khan", "provinceId": "punjab", "aliases": ["TCS RYK"] },
-      { "id": "the-city-school-mirpur", "name": "Mirpur Campus", "cityId": "mirpur", "provinceId": "ajk", "aliases": ["TCS Mirpur"] }
+      {
+        "id": "the-city-school-paf-campus",
+        "name": "PAF Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "PAF Chapter",
+          "TCS PAF",
+          "PAF Chapter Karachi"
+        ]
+      },
+      {
+        "id": "the-city-school-karachi-dk",
+        "name": "Darakhshan Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "TCS DK",
+          "Darakhshan Campus"
+        ]
+      },
+      {
+        "id": "the-city-school-karachi-pechs",
+        "name": "PECHS Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "TCS PECHS"
+        ]
+      },
+      {
+        "id": "the-city-school-karachi-gulshan",
+        "name": "Gulshan Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "TCS Gulshan"
+        ]
+      },
+      {
+        "id": "the-city-school-karachi-north-nazimabad",
+        "name": "North Nazimabad Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "TCS North Nazimabad"
+        ]
+      },
+      {
+        "id": "the-city-school-karachi-defence",
+        "name": "Defence Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "TCS DHA Karachi"
+        ]
+      },
+      {
+        "id": "the-city-school-lahore-ravi",
+        "name": "Ravi Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Ravi"
+        ]
+      },
+      {
+        "id": "the-city-school-lahore-shalimar",
+        "name": "Shalimar Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Shalimar"
+        ]
+      },
+      {
+        "id": "the-city-school-lahore-model-town",
+        "name": "Model Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Model Town"
+        ]
+      },
+      {
+        "id": "the-city-school-lahore-gulberg",
+        "name": "Gulberg Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Gulberg"
+        ]
+      },
+      {
+        "id": "the-city-school-lahore-johar-town",
+        "name": "Johar Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Johar Town"
+        ]
+      },
+      {
+        "id": "the-city-school-lahore-paragon",
+        "name": "Paragon Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Paragon"
+        ]
+      },
+      {
+        "id": "the-city-school-islamabad-capital",
+        "name": "Capital Campus (H-8), Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "TCS Capital Campus",
+          "TCS H-8"
+        ]
+      },
+      {
+        "id": "the-city-school-islamabad-e11",
+        "name": "E-11 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "TCS E-11"
+        ]
+      },
+      {
+        "id": "the-city-school-rawalpindi-chaklala",
+        "name": "Chaklala Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Chaklala"
+        ]
+      },
+      {
+        "id": "the-city-school-rawalpindi-bahria",
+        "name": "Bahria Town Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Bahria Town"
+        ]
+      },
+      {
+        "id": "the-city-school-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Faisalabad"
+        ]
+      },
+      {
+        "id": "the-city-school-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Multan"
+        ]
+      },
+      {
+        "id": "the-city-school-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "TCS Peshawar"
+        ]
+      },
+      {
+        "id": "the-city-school-quetta",
+        "name": "Quetta Campus",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "TCS Quetta"
+        ]
+      },
+      {
+        "id": "the-city-school-hyderabad",
+        "name": "Hyderabad Campus",
+        "cityId": "hyderabad",
+        "provinceId": "sindh",
+        "aliases": [
+          "TCS Hyderabad"
+        ]
+      },
+      {
+        "id": "the-city-school-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Gujranwala"
+        ]
+      },
+      {
+        "id": "the-city-school-sialkot",
+        "name": "Sialkot Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Sialkot"
+        ]
+      },
+      {
+        "id": "the-city-school-abbottabad",
+        "name": "Abbottabad Campus",
+        "cityId": "abbottabad",
+        "provinceId": "kpk",
+        "aliases": [
+          "TCS Abbottabad"
+        ]
+      },
+      {
+        "id": "the-city-school-bahawalpur",
+        "name": "Bahawalpur Campus",
+        "cityId": "bahawalpur",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Bahawalpur"
+        ]
+      },
+      {
+        "id": "the-city-school-sargodha",
+        "name": "Sargodha Campus",
+        "cityId": "sargodha",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Sargodha"
+        ]
+      },
+      {
+        "id": "the-city-school-rahim-yar-khan",
+        "name": "Rahim Yar Khan Campus",
+        "cityId": "rahim-yar-khan",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS RYK"
+        ]
+      },
+      {
+        "id": "the-city-school-mirpur",
+        "name": "Mirpur Campus",
+        "cityId": "mirpur",
+        "provinceId": "ajk",
+        "aliases": [
+          "TCS Mirpur"
+        ]
+      },
+      {
+        "id": "the-city-school-lahore-dha-phase-6",
+        "name": "DHA Phase 6 Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS DHA Phase 6",
+          "DHA Phase 6"
+        ]
+      },
+      {
+        "id": "the-city-school-jhelum",
+        "name": "Jhelum Campus",
+        "cityId": "jhelum",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Jhelum"
+        ]
+      },
+      {
+        "id": "the-city-school-dera-ghazi-khan",
+        "name": "Dera Ghazi Khan Campus",
+        "cityId": "dera-ghazi-khan",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS DG Khan"
+        ]
+      },
+      {
+        "id": "the-city-school-okara",
+        "name": "Okara Campus",
+        "cityId": "okara",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Okara"
+        ]
+      },
+      {
+        "id": "the-city-school-khanewal",
+        "name": "Khanewal Campus",
+        "cityId": "khanewal",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Khanewal"
+        ]
+      },
+      {
+        "id": "the-city-school-kapco-chapter",
+        "name": "KAPCO Chapter, Kot Addu",
+        "cityId": "kot-addu",
+        "provinceId": "punjab",
+        "aliases": [
+          "KAPCO Chapter",
+          "TCS KAPCO"
+        ]
+      },
+      {
+        "id": "the-city-school-rawalpindi",
+        "name": "Rawalpindi Campus",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCS Rawalpindi"
+        ]
+      }
     ]
   },
   {
@@ -87,28 +791,270 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["LGS"],
+    "aliases": [
+      "LGS"
+    ],
     "branches": [
-      { "id": "lahore-grammar-school-1a1", "name": "1A1 Ghalib Market, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS 1A1", "1A1"] },
-      { "id": "lahore-grammar-school-55-main", "name": "55 Main Gulberg, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS 55 Main", "55 Main"] },
-      { "id": "lahore-grammar-school-jt", "name": "Johar Town (JT), Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS JT", "LGS Johar Town"] },
-      { "id": "lahore-grammar-school-defence-phase-1", "name": "Defence Phase 1, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS Defence", "LGS DHA Phase 1"] },
-      { "id": "lahore-grammar-school-defence-phase-5", "name": "Defence Phase 5, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS Phase 5", "LGS DHA Phase 5"] },
-      { "id": "lahore-grammar-school-paragon", "name": "Paragon City, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS Paragon"] },
-      { "id": "lahore-grammar-school-gulberg", "name": "Gulberg Senior, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS Gulberg"] },
-      { "id": "lahore-grammar-school-model-town", "name": "Model Town, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS Model Town"] },
-      { "id": "lahore-grammar-school-landmark", "name": "Landmark Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS Landmark"] },
-      { "id": "lahore-grammar-school-canal-side", "name": "Canal Side, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS Canal"] },
-      { "id": "lahore-grammar-school-wahdat", "name": "Wahdat Road, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LGS Wahdat"] },
-      { "id": "lahore-grammar-school-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["LGS Islamabad"] },
-      { "id": "lahore-grammar-school-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["LGS Gujranwala"] },
-      { "id": "lahore-grammar-school-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["LGS Faisalabad"] },
-      { "id": "lahore-grammar-school-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["LGS Multan"] },
-      { "id": "lahore-grammar-school-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["LGS Sialkot"] },
-      { "id": "lahore-grammar-school-quetta", "name": "Quetta Campus", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["LGS Quetta"] },
-      { "id": "lahore-grammar-school-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["LGS Peshawar"] },
-      { "id": "lahore-grammar-school-bahawalpur", "name": "Bahawalpur Campus", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["LGS Bahawalpur"] },
-      { "id": "lahore-grammar-school-gujrat", "name": "Gujrat Campus", "cityId": "gujrat", "provinceId": "punjab", "aliases": ["LGS Gujrat"] }
+      {
+        "id": "lahore-grammar-school-1a1",
+        "name": "1A1 Ghalib Market, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS 1A1",
+          "1A1"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-55-main",
+        "name": "55 Main Gulberg, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS 55 Main",
+          "55 Main"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-jt",
+        "name": "Johar Town (JT), Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS JT",
+          "LGS Johar Town"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-defence-phase-1",
+        "name": "Defence Phase 1, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Defence",
+          "LGS DHA Phase 1"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-defence-phase-5",
+        "name": "Defence Phase 5, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Phase 5",
+          "LGS DHA Phase 5"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-paragon",
+        "name": "Paragon City, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Paragon"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-gulberg",
+        "name": "Gulberg Senior, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Gulberg"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-model-town",
+        "name": "Model Town, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Model Town"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-landmark",
+        "name": "Landmark Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Landmark"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-canal-side",
+        "name": "Canal Side, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Canal"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-wahdat",
+        "name": "Wahdat Road, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Wahdat"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "LGS Islamabad"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Gujranwala"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Faisalabad"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Multan"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-sialkot",
+        "name": "Sialkot Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Sialkot"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-quetta",
+        "name": "Quetta Campus",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "LGS Quetta"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "LGS Peshawar"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-bahawalpur",
+        "name": "Bahawalpur Campus",
+        "cityId": "bahawalpur",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Bahawalpur"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-gujrat",
+        "name": "Gujrat Campus",
+        "cityId": "gujrat",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Gujrat"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-shahjamal",
+        "name": "Shahjamal Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Shahjamal",
+          "Shahjamal"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-jti",
+        "name": "Johar Town International (JTI), Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS JTI",
+          "JTI"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-rahim-yar-khan",
+        "name": "Rahim Yar Khan Campus",
+        "cityId": "rahim-yar-khan",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS RYK"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "LGS Karachi"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-sargodha",
+        "name": "Sargodha Campus",
+        "cityId": "sargodha",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Sargodha"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-sheikhupura",
+        "name": "Sheikhupura Campus",
+        "cityId": "sheikhupura",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Sheikhupura"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-wah-cantt",
+        "name": "Wah Cantt Campus",
+        "cityId": "wah-cantt",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS Wah Cantt",
+          "LGS Wah"
+        ]
+      },
+      {
+        "id": "lahore-grammar-school-dera-ghazi-khan",
+        "name": "Dera Ghazi Khan Campus",
+        "cityId": "dera-ghazi-khan",
+        "provinceId": "punjab",
+        "aliases": [
+          "LGS DG Khan"
+        ]
+      }
     ]
   },
   {
@@ -118,14 +1064,64 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["LACAS"],
+    "aliases": [
+      "LACAS"
+    ],
     "branches": [
-      { "id": "lacas-johar-town", "name": "Johar Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LACAS JT"] },
-      { "id": "lacas-gulberg", "name": "Gulberg Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LACAS Gulberg"] },
-      { "id": "lacas-burki", "name": "Burki Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LACAS Burki"] },
-      { "id": "lacas-canal-side", "name": "Canal Side Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LACAS Canal"] },
-      { "id": "lacas-milestone", "name": "Milestone Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["LACAS Milestone"] },
-      { "id": "lacas-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["LACAS Gujranwala"] }
+      {
+        "id": "lacas-johar-town",
+        "name": "Johar Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LACAS JT"
+        ]
+      },
+      {
+        "id": "lacas-gulberg",
+        "name": "Gulberg Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LACAS Gulberg"
+        ]
+      },
+      {
+        "id": "lacas-burki",
+        "name": "Burki Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LACAS Burki"
+        ]
+      },
+      {
+        "id": "lacas-canal-side",
+        "name": "Canal Side Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LACAS Canal"
+        ]
+      },
+      {
+        "id": "lacas-milestone",
+        "name": "Milestone Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "LACAS Milestone"
+        ]
+      },
+      {
+        "id": "lacas-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "LACAS Gujranwala"
+        ]
+      }
     ]
   },
   {
@@ -135,12 +1131,47 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["SICAS", "Kids Kampus"],
+    "aliases": [
+      "SICAS",
+      "Kids Kampus"
+    ],
     "branches": [
-      { "id": "sicas-gulberg", "name": "Gulberg Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["SICAS Gulberg"] },
-      { "id": "sicas-defence", "name": "Defence Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["SICAS DHA"] },
-      { "id": "sicas-liberty", "name": "Liberty Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["SICAS Liberty"] },
-      { "id": "sicas-johar-town", "name": "Johar Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["SICAS JT"] }
+      {
+        "id": "sicas-gulberg",
+        "name": "Gulberg Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "SICAS Gulberg"
+        ]
+      },
+      {
+        "id": "sicas-defence",
+        "name": "Defence Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "SICAS DHA"
+        ]
+      },
+      {
+        "id": "sicas-liberty",
+        "name": "Liberty Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "SICAS Liberty"
+        ]
+      },
+      {
+        "id": "sicas-johar-town",
+        "name": "Johar Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "SICAS JT"
+        ]
+      }
     ]
   },
   {
@@ -148,21 +1179,131 @@
     "name": "Roots School System",
     "category": "school",
     "sector": "private",
-    "aliases": ["Roots", "RSS", "Roots Millennium Schools", "RMS"],
+    "aliases": [
+      "Roots",
+      "RSS",
+      "Roots Millennium Schools",
+      "RMS"
+    ],
     "branches": [
-      { "id": "roots-school-system-rawalpindi-harley", "name": "Harley Street Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Roots Harley Street"] },
-      { "id": "roots-school-system-rawalpindi-dha", "name": "DHA Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Roots DHA Rawalpindi"] },
-      { "id": "roots-school-system-rawalpindi-bahria", "name": "Bahria Town Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Roots Bahria Town"] },
-      { "id": "roots-school-system-islamabad-f8", "name": "F-8 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Roots F-8"] },
-      { "id": "roots-school-system-islamabad-e11", "name": "E-11 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Roots E-11"] },
-      { "id": "roots-school-system-islamabad-millennium", "name": "Flagship Millennium Campus (I-9/3), Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["RMS Flagship", "Roots Millennium"] },
-      { "id": "roots-school-system-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Roots Lahore"] },
-      { "id": "roots-school-system-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Roots Karachi"] },
-      { "id": "roots-school-system-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["Roots Faisalabad"] },
-      { "id": "roots-school-system-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["Roots Multan"] },
-      { "id": "roots-school-system-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Roots Peshawar"] },
-      { "id": "roots-school-system-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["Roots Gujranwala"] },
-      { "id": "roots-school-system-wah-cantt", "name": "Wah Cantt Campus", "cityId": "wah-cantt", "provinceId": "punjab", "aliases": ["Roots Wah"] }
+      {
+        "id": "roots-school-system-rawalpindi-harley",
+        "name": "Harley Street Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Roots Harley Street"
+        ]
+      },
+      {
+        "id": "roots-school-system-rawalpindi-dha",
+        "name": "DHA Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Roots DHA Rawalpindi"
+        ]
+      },
+      {
+        "id": "roots-school-system-rawalpindi-bahria",
+        "name": "Bahria Town Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Roots Bahria Town"
+        ]
+      },
+      {
+        "id": "roots-school-system-islamabad-f8",
+        "name": "F-8 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Roots F-8"
+        ]
+      },
+      {
+        "id": "roots-school-system-islamabad-e11",
+        "name": "E-11 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Roots E-11"
+        ]
+      },
+      {
+        "id": "roots-school-system-islamabad-millennium",
+        "name": "Flagship Millennium Campus (I-9/3), Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "RMS Flagship",
+          "Roots Millennium"
+        ]
+      },
+      {
+        "id": "roots-school-system-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Roots Lahore"
+        ]
+      },
+      {
+        "id": "roots-school-system-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Roots Karachi"
+        ]
+      },
+      {
+        "id": "roots-school-system-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "Roots Faisalabad"
+        ]
+      },
+      {
+        "id": "roots-school-system-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "Roots Multan"
+        ]
+      },
+      {
+        "id": "roots-school-system-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "Roots Peshawar"
+        ]
+      },
+      {
+        "id": "roots-school-system-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "Roots Gujranwala"
+        ]
+      },
+      {
+        "id": "roots-school-system-wah-cantt",
+        "name": "Wah Cantt Campus",
+        "cityId": "wah-cantt",
+        "provinceId": "punjab",
+        "aliases": [
+          "Roots Wah"
+        ]
+      }
     ]
   },
   {
@@ -170,17 +1311,92 @@
     "name": "Roots International Schools",
     "category": "school",
     "sector": "private",
-    "aliases": ["RIS", "Roots International"],
+    "aliases": [
+      "RIS",
+      "Roots International"
+    ],
     "branches": [
-      { "id": "roots-international-schools-islamabad-wellington", "name": "Wellington Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["RIS Wellington"] },
-      { "id": "roots-international-schools-islamabad-richmond", "name": "Richmond Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["RIS Richmond"] },
-      { "id": "roots-international-schools-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["RIS Rawalpindi"] },
-      { "id": "roots-international-schools-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["RIS Lahore"] },
-      { "id": "roots-international-schools-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["RIS Karachi"] },
-      { "id": "roots-international-schools-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["RIS Peshawar"] },
-      { "id": "roots-international-schools-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["RIS Faisalabad"] },
-      { "id": "roots-international-schools-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["RIS Multan"] },
-      { "id": "roots-international-schools-abbottabad", "name": "Abbottabad Campus", "cityId": "abbottabad", "provinceId": "kpk", "aliases": ["RIS Abbottabad"] }
+      {
+        "id": "roots-international-schools-islamabad-wellington",
+        "name": "Wellington Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "RIS Wellington"
+        ]
+      },
+      {
+        "id": "roots-international-schools-islamabad-richmond",
+        "name": "Richmond Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "RIS Richmond"
+        ]
+      },
+      {
+        "id": "roots-international-schools-rawalpindi",
+        "name": "Rawalpindi Campus",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "RIS Rawalpindi"
+        ]
+      },
+      {
+        "id": "roots-international-schools-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "RIS Lahore"
+        ]
+      },
+      {
+        "id": "roots-international-schools-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "RIS Karachi"
+        ]
+      },
+      {
+        "id": "roots-international-schools-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "RIS Peshawar"
+        ]
+      },
+      {
+        "id": "roots-international-schools-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "RIS Faisalabad"
+        ]
+      },
+      {
+        "id": "roots-international-schools-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "RIS Multan"
+        ]
+      },
+      {
+        "id": "roots-international-schools-abbottabad",
+        "name": "Abbottabad Campus",
+        "cityId": "abbottabad",
+        "provinceId": "kpk",
+        "aliases": [
+          "RIS Abbottabad"
+        ]
+      }
     ]
   },
   {
@@ -190,13 +1406,57 @@
     "sector": "private",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["Froebels", "Froebel's", "FIS"],
+    "aliases": [
+      "Froebels",
+      "Froebel's",
+      "FIS"
+    ],
     "branches": [
-      { "id": "froebels-international-school-islamabad-f7", "name": "F-7/2 Main Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Froebels F-7"] },
-      { "id": "froebels-international-school-islamabad-lakeview", "name": "Lakeview Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Froebels Lakeview"] },
-      { "id": "froebels-international-school-rawalpindi", "name": "Bahria Town Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Froebels Rawalpindi"] },
-      { "id": "froebels-international-school-lahore-dha", "name": "DHA Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Froebels Lahore"] },
-      { "id": "froebels-international-school-wah-cantt", "name": "Wah Cantt Campus", "cityId": "wah-cantt", "provinceId": "punjab", "aliases": ["Froebels Wah"] }
+      {
+        "id": "froebels-international-school-islamabad-f7",
+        "name": "F-7/2 Main Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Froebels F-7"
+        ]
+      },
+      {
+        "id": "froebels-international-school-islamabad-lakeview",
+        "name": "Lakeview Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Froebels Lakeview"
+        ]
+      },
+      {
+        "id": "froebels-international-school-rawalpindi",
+        "name": "Bahria Town Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Froebels Rawalpindi"
+        ]
+      },
+      {
+        "id": "froebels-international-school-lahore-dha",
+        "name": "DHA Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Froebels Lahore"
+        ]
+      },
+      {
+        "id": "froebels-international-school-wah-cantt",
+        "name": "Wah Cantt Campus",
+        "cityId": "wah-cantt",
+        "provinceId": "punjab",
+        "aliases": [
+          "Froebels Wah"
+        ]
+      }
     ]
   },
   {
@@ -206,14 +1466,65 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["American Lyceum", "ALS"],
+    "aliases": [
+      "American Lyceum",
+      "ALS"
+    ],
     "branches": [
-      { "id": "the-american-lyceum-lahore-johar-town", "name": "Johar Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["American Lyceum JT"] },
-      { "id": "the-american-lyceum-lahore-dha", "name": "DHA Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["American Lyceum DHA"] },
-      { "id": "the-american-lyceum-lahore-gulberg", "name": "Gulberg Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["American Lyceum Gulberg"] },
-      { "id": "the-american-lyceum-lahore-model-town", "name": "Model Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["American Lyceum Model Town"] },
-      { "id": "the-american-lyceum-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["American Lyceum Sialkot"] },
-      { "id": "the-american-lyceum-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["American Lyceum Gujranwala"] }
+      {
+        "id": "the-american-lyceum-lahore-johar-town",
+        "name": "Johar Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "American Lyceum JT"
+        ]
+      },
+      {
+        "id": "the-american-lyceum-lahore-dha",
+        "name": "DHA Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "American Lyceum DHA"
+        ]
+      },
+      {
+        "id": "the-american-lyceum-lahore-gulberg",
+        "name": "Gulberg Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "American Lyceum Gulberg"
+        ]
+      },
+      {
+        "id": "the-american-lyceum-lahore-model-town",
+        "name": "Model Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "American Lyceum Model Town"
+        ]
+      },
+      {
+        "id": "the-american-lyceum-sialkot",
+        "name": "Sialkot Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "American Lyceum Sialkot"
+        ]
+      },
+      {
+        "id": "the-american-lyceum-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "American Lyceum Gujranwala"
+        ]
+      }
     ]
   },
   {
@@ -223,12 +1534,47 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["LA", "Learning Alliance International"],
+    "aliases": [
+      "LA",
+      "Learning Alliance International"
+    ],
     "branches": [
-      { "id": "learning-alliance-lahore-dha", "name": "DHA Phase 8 Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Learning Alliance DHA"] },
-      { "id": "learning-alliance-lahore-gulberg", "name": "Aziz Avenue Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Learning Alliance Gulberg"] },
-      { "id": "learning-alliance-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["Learning Alliance Faisalabad"] },
-      { "id": "learning-alliance-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["Learning Alliance Sialkot"] }
+      {
+        "id": "learning-alliance-lahore-dha",
+        "name": "DHA Phase 8 Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Learning Alliance DHA"
+        ]
+      },
+      {
+        "id": "learning-alliance-lahore-gulberg",
+        "name": "Aziz Avenue Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Learning Alliance Gulberg"
+        ]
+      },
+      {
+        "id": "learning-alliance-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "Learning Alliance Faisalabad"
+        ]
+      },
+      {
+        "id": "learning-alliance-sialkot",
+        "name": "Sialkot Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "Learning Alliance Sialkot"
+        ]
+      }
     ]
   },
   {
@@ -238,10 +1584,28 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["ISL"],
+    "aliases": [
+      "ISL"
+    ],
     "branches": [
-      { "id": "international-school-of-lahore-ring-road", "name": "Ring Road Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["ISL Ring Road"] },
-      { "id": "international-school-of-lahore-pine-avenue", "name": "Pine Avenue Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["ISL Pine Avenue"] }
+      {
+        "id": "international-school-of-lahore-ring-road",
+        "name": "Ring Road Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "ISL Ring Road"
+        ]
+      },
+      {
+        "id": "international-school-of-lahore-pine-avenue",
+        "name": "Pine Avenue Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "ISL Pine Avenue"
+        ]
+      }
     ]
   },
   {
@@ -251,11 +1615,37 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["KGS"],
+    "aliases": [
+      "KGS"
+    ],
     "branches": [
-      { "id": "karachi-grammar-school-college", "name": "College Section (Clifton), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["KGS College"] },
-      { "id": "karachi-grammar-school-middle", "name": "Middle Section (Saddar), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["KGS Middle"] },
-      { "id": "karachi-grammar-school-kindergarten", "name": "Kindergarten & Junior Section (Clifton), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["KGS Junior"] }
+      {
+        "id": "karachi-grammar-school-college",
+        "name": "College Section (Clifton), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "KGS College"
+        ]
+      },
+      {
+        "id": "karachi-grammar-school-middle",
+        "name": "Middle Section (Saddar), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "KGS Middle"
+        ]
+      },
+      {
+        "id": "karachi-grammar-school-kindergarten",
+        "name": "Kindergarten & Junior Section (Clifton), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "KGS Junior"
+        ]
+      }
     ]
   },
   {
@@ -265,7 +1655,10 @@
     "sector": "public",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["Aitchison", "AC Lahore"],
+    "aliases": [
+      "Aitchison",
+      "AC Lahore"
+    ],
     "branches": []
   },
   {
@@ -275,7 +1668,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["The Lyceum", "Lyceum Karachi"],
+    "aliases": [
+      "The Lyceum",
+      "Lyceum Karachi"
+    ],
     "branches": []
   },
   {
@@ -285,7 +1681,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["BVA", "Bay View"],
+    "aliases": [
+      "BVA",
+      "Bay View"
+    ],
     "branches": []
   },
   {
@@ -295,10 +1694,29 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["Generations School", "Generation's"],
+    "aliases": [
+      "Generations School",
+      "Generation's"
+    ],
     "branches": [
-      { "id": "generations-school-north", "name": "North Campus (North Nazimabad), Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Generations North"] },
-      { "id": "generations-school-south", "name": "South Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Generations South"] }
+      {
+        "id": "generations-school-north",
+        "name": "North Campus (North Nazimabad), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Generations North"
+        ]
+      },
+      {
+        "id": "generations-school-south",
+        "name": "South Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Generations South"
+        ]
+      }
     ]
   },
   {
@@ -308,7 +1726,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["Mama Parsi", "MPGSS"],
+    "aliases": [
+      "Mama Parsi",
+      "MPGSS"
+    ],
     "branches": []
   },
   {
@@ -318,7 +1739,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["St Patricks", "SPHS"],
+    "aliases": [
+      "St Patricks",
+      "SPHS"
+    ],
     "branches": []
   },
   {
@@ -328,7 +1752,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["St Josephs", "SJCS"],
+    "aliases": [
+      "St Josephs",
+      "SJCS"
+    ],
     "branches": []
   },
   {
@@ -338,7 +1765,9 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["HPS"],
+    "aliases": [
+      "HPS"
+    ],
     "branches": []
   },
   {
@@ -348,7 +1777,10 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["BVS", "BVS Parsi High School"],
+    "aliases": [
+      "BVS",
+      "BVS Parsi High School"
+    ],
     "branches": []
   },
   {
@@ -358,7 +1790,11 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["CAS", "CAS School", "Center of Advanced Studies"],
+    "aliases": [
+      "CAS",
+      "CAS School",
+      "Center of Advanced Studies"
+    ],
     "branches": []
   },
   {
@@ -368,12 +1804,46 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["FPS"],
+    "aliases": [
+      "FPS"
+    ],
     "branches": [
-      { "id": "foundation-public-school-karachi-defence", "name": "Defence Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["FPS DHA"] },
-      { "id": "foundation-public-school-karachi-pechs", "name": "PECHS Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["FPS PECHS"] },
-      { "id": "foundation-public-school-karachi-north", "name": "North Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["FPS North"] },
-      { "id": "foundation-public-school-hyderabad", "name": "Hyderabad Campus", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["FPS Hyderabad"] }
+      {
+        "id": "foundation-public-school-karachi-defence",
+        "name": "Defence Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "FPS DHA"
+        ]
+      },
+      {
+        "id": "foundation-public-school-karachi-pechs",
+        "name": "PECHS Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "FPS PECHS"
+        ]
+      },
+      {
+        "id": "foundation-public-school-karachi-north",
+        "name": "North Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "FPS North"
+        ]
+      },
+      {
+        "id": "foundation-public-school-hyderabad",
+        "name": "Hyderabad Campus",
+        "cityId": "hyderabad",
+        "provinceId": "sindh",
+        "aliases": [
+          "FPS Hyderabad"
+        ]
+      }
     ]
   },
   {
@@ -381,13 +1851,56 @@
     "name": "Convent of Jesus and Mary",
     "category": "school",
     "sector": "private",
-    "aliases": ["CJM", "Convent"],
+    "aliases": [
+      "CJM",
+      "Convent"
+    ],
     "branches": [
-      { "id": "convent-of-jesus-and-mary-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["CJM Lahore"] },
-      { "id": "convent-of-jesus-and-mary-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["CJM Karachi"] },
-      { "id": "convent-of-jesus-and-mary-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["CJM Islamabad"] },
-      { "id": "convent-of-jesus-and-mary-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["CJM Sialkot"] },
-      { "id": "convent-of-jesus-and-mary-murree", "name": "Murree Campus", "cityId": "murree", "provinceId": "punjab", "aliases": ["CJM Murree"] }
+      {
+        "id": "convent-of-jesus-and-mary-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "CJM Lahore"
+        ]
+      },
+      {
+        "id": "convent-of-jesus-and-mary-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "CJM Karachi"
+        ]
+      },
+      {
+        "id": "convent-of-jesus-and-mary-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "CJM Islamabad"
+        ]
+      },
+      {
+        "id": "convent-of-jesus-and-mary-sialkot",
+        "name": "Sialkot Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "CJM Sialkot"
+        ]
+      },
+      {
+        "id": "convent-of-jesus-and-mary-murree",
+        "name": "Murree Campus",
+        "cityId": "murree",
+        "provinceId": "punjab",
+        "aliases": [
+          "CJM Murree"
+        ]
+      }
     ]
   },
   {
@@ -397,10 +1910,29 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["St Anthonys", "St Anthony's Lahore"],
+    "aliases": [
+      "St Anthonys",
+      "St Anthony's Lahore"
+    ],
     "branches": [
-      { "id": "st-anthonys-high-school-lawrence", "name": "Lawrence Road Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["St Anthonys Lawrence Road"] },
-      { "id": "st-anthonys-high-school-faisal-town", "name": "Faisal Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["St Anthonys Faisal Town"] }
+      {
+        "id": "st-anthonys-high-school-lawrence",
+        "name": "Lawrence Road Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "St Anthonys Lawrence Road"
+        ]
+      },
+      {
+        "id": "st-anthonys-high-school-faisal-town",
+        "name": "Faisal Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "St Anthonys Faisal Town"
+        ]
+      }
     ]
   },
   {
@@ -410,10 +1942,28 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["Cathedral High School"],
+    "aliases": [
+      "Cathedral High School"
+    ],
     "branches": [
-      { "id": "cathedral-school-hall-road", "name": "Hall Road Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Cathedral Hall Road"] },
-      { "id": "cathedral-school-model-town", "name": "Model Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Cathedral Model Town"] }
+      {
+        "id": "cathedral-school-hall-road",
+        "name": "Hall Road Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Cathedral Hall Road"
+        ]
+      },
+      {
+        "id": "cathedral-school-model-town",
+        "name": "Model Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Cathedral Model Town"
+        ]
+      }
     ]
   },
   {
@@ -423,7 +1973,10 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["Crescent Model", "CMHSS"],
+    "aliases": [
+      "Crescent Model",
+      "CMHSS"
+    ],
     "branches": []
   },
   {
@@ -433,7 +1986,10 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["Scarsdale", "SIS"],
+    "aliases": [
+      "Scarsdale",
+      "SIS"
+    ],
     "branches": []
   },
   {
@@ -443,10 +1999,29 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["TNS", "The New School"],
+    "aliases": [
+      "TNS",
+      "The New School"
+    ],
     "branches": [
-      { "id": "tns-beaconhouse-dha", "name": "DHA Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TNS DHA"] },
-      { "id": "tns-beaconhouse-gulberg", "name": "Gulberg Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TNS Gulberg"] }
+      {
+        "id": "tns-beaconhouse-dha",
+        "name": "DHA Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TNS DHA"
+        ]
+      },
+      {
+        "id": "tns-beaconhouse-gulberg",
+        "name": "Gulberg Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TNS Gulberg"
+        ]
+      }
     ]
   },
   {
@@ -454,17 +2029,92 @@
     "name": "Bloomfield Hall School",
     "category": "school",
     "sector": "private",
-    "aliases": ["Bloomfield", "BHS"],
+    "aliases": [
+      "Bloomfield",
+      "BHS"
+    ],
     "branches": [
-      { "id": "bloomfield-hall-school-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Bloomfield Lahore"] },
-      { "id": "bloomfield-hall-school-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["Bloomfield Multan"] },
-      { "id": "bloomfield-hall-school-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Bloomfield Rawalpindi"] },
-      { "id": "bloomfield-hall-school-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["Bloomfield Faisalabad"] },
-      { "id": "bloomfield-hall-school-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Bloomfield Peshawar"] },
-      { "id": "bloomfield-hall-school-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["Bloomfield Gujranwala"] },
-      { "id": "bloomfield-hall-school-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["Bloomfield Sialkot"] },
-      { "id": "bloomfield-hall-school-sargodha", "name": "Sargodha Campus", "cityId": "sargodha", "provinceId": "punjab", "aliases": ["Bloomfield Sargodha"] },
-      { "id": "bloomfield-hall-school-bahawalpur", "name": "Bahawalpur Campus", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["Bloomfield Bahawalpur"] }
+      {
+        "id": "bloomfield-hall-school-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bloomfield Lahore"
+        ]
+      },
+      {
+        "id": "bloomfield-hall-school-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bloomfield Multan"
+        ]
+      },
+      {
+        "id": "bloomfield-hall-school-rawalpindi",
+        "name": "Rawalpindi Campus",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bloomfield Rawalpindi"
+        ]
+      },
+      {
+        "id": "bloomfield-hall-school-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bloomfield Faisalabad"
+        ]
+      },
+      {
+        "id": "bloomfield-hall-school-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "Bloomfield Peshawar"
+        ]
+      },
+      {
+        "id": "bloomfield-hall-school-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bloomfield Gujranwala"
+        ]
+      },
+      {
+        "id": "bloomfield-hall-school-sialkot",
+        "name": "Sialkot Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bloomfield Sialkot"
+        ]
+      },
+      {
+        "id": "bloomfield-hall-school-sargodha",
+        "name": "Sargodha Campus",
+        "cityId": "sargodha",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bloomfield Sargodha"
+        ]
+      },
+      {
+        "id": "bloomfield-hall-school-bahawalpur",
+        "name": "Bahawalpur Campus",
+        "cityId": "bahawalpur",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bloomfield Bahawalpur"
+        ]
+      }
     ]
   },
   {
@@ -472,29 +2122,201 @@
     "name": "Army Public Schools & Colleges System",
     "category": "school",
     "sector": "public",
-    "aliases": ["APS", "APSACS", "Army Public School"],
+    "aliases": [
+      "APS",
+      "APSACS",
+      "Army Public School"
+    ],
     "branches": [
-      { "id": "apsacs-rawalpindi-fort-road", "name": "Fort Road Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["APS Fort Road"] },
-      { "id": "apsacs-rawalpindi-westridge", "name": "Westridge Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["APS Westridge"] },
-      { "id": "apsacs-rawalpindi-humayun", "name": "Humayun Road Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["APS Humayun Road"] },
-      { "id": "apsacs-islamabad-e9", "name": "Sector E-9 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["APS Islamabad"] },
-      { "id": "apsacs-lahore-sarwar-road", "name": "Sarwar Road Cantt Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["APS Lahore Cantt"] },
-      { "id": "apsacs-lahore-azam-garrison", "name": "Azam Garrison Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["APS Azam Garrison"] },
-      { "id": "apsacs-karachi-cod", "name": "COD Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["APS COD Karachi"] },
-      { "id": "apsacs-karachi-malir", "name": "Malir Cantt Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["APS Malir Cantt"] },
-      { "id": "apsacs-peshawar", "name": "Warsak Road Campus, Peshawar", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["APS Peshawar"] },
-      { "id": "apsacs-quetta", "name": "Quetta Cantt Campus", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["APS Quetta"] },
-      { "id": "apsacs-multan", "name": "Multan Cantt Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["APS Multan"] },
-      { "id": "apsacs-gujranwala", "name": "Gujranwala Cantt Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["APS Gujranwala"] },
-      { "id": "apsacs-sialkot", "name": "Sialkot Cantt Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["APS Sialkot"] },
-      { "id": "apsacs-bahawalpur", "name": "Bahawalpur Cantt Campus", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["APS Bahawalpur"] },
-      { "id": "apsacs-abbottabad", "name": "Abbottabad Campus", "cityId": "abbottabad", "provinceId": "kpk", "aliases": ["APS Abbottabad Cantt"] },
-      { "id": "apsacs-hyderabad", "name": "Hyderabad Cantt Campus", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["APS Hyderabad"] },
-      { "id": "apsacs-kharian", "name": "Kharian Cantt Campus", "cityId": "kharian", "provinceId": "punjab", "aliases": ["APS Kharian"] },
-      { "id": "apsacs-kamra", "name": "Kamra Campus", "cityId": "kamra", "provinceId": "punjab", "aliases": ["APS Kamra"] },
-      { "id": "apsacs-wah-cantt", "name": "Wah Cantt Campus", "cityId": "wah-cantt", "provinceId": "punjab", "aliases": ["APS Wah"] },
-      { "id": "apsacs-gilgit", "name": "Gilgit Campus", "cityId": "gilgit", "provinceId": "gilgit-baltistan", "aliases": ["APS Gilgit"] },
-      { "id": "apsacs-muzaffarabad", "name": "Muzaffarabad Campus", "cityId": "muzaffarabad", "provinceId": "ajk", "aliases": ["APS Muzaffarabad"] }
+      {
+        "id": "apsacs-rawalpindi-fort-road",
+        "name": "Fort Road Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Fort Road"
+        ]
+      },
+      {
+        "id": "apsacs-rawalpindi-westridge",
+        "name": "Westridge Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Westridge"
+        ]
+      },
+      {
+        "id": "apsacs-rawalpindi-humayun",
+        "name": "Humayun Road Campus, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Humayun Road"
+        ]
+      },
+      {
+        "id": "apsacs-islamabad-e9",
+        "name": "Sector E-9 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "APS Islamabad"
+        ]
+      },
+      {
+        "id": "apsacs-lahore-sarwar-road",
+        "name": "Sarwar Road Cantt Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Lahore Cantt"
+        ]
+      },
+      {
+        "id": "apsacs-lahore-azam-garrison",
+        "name": "Azam Garrison Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Azam Garrison"
+        ]
+      },
+      {
+        "id": "apsacs-karachi-cod",
+        "name": "COD Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "APS COD Karachi"
+        ]
+      },
+      {
+        "id": "apsacs-karachi-malir",
+        "name": "Malir Cantt Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "APS Malir Cantt"
+        ]
+      },
+      {
+        "id": "apsacs-peshawar",
+        "name": "Warsak Road Campus, Peshawar",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "APS Peshawar"
+        ]
+      },
+      {
+        "id": "apsacs-quetta",
+        "name": "Quetta Cantt Campus",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "APS Quetta"
+        ]
+      },
+      {
+        "id": "apsacs-multan",
+        "name": "Multan Cantt Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Multan"
+        ]
+      },
+      {
+        "id": "apsacs-gujranwala",
+        "name": "Gujranwala Cantt Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Gujranwala"
+        ]
+      },
+      {
+        "id": "apsacs-sialkot",
+        "name": "Sialkot Cantt Campus",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Sialkot"
+        ]
+      },
+      {
+        "id": "apsacs-bahawalpur",
+        "name": "Bahawalpur Cantt Campus",
+        "cityId": "bahawalpur",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Bahawalpur"
+        ]
+      },
+      {
+        "id": "apsacs-abbottabad",
+        "name": "Abbottabad Campus",
+        "cityId": "abbottabad",
+        "provinceId": "kpk",
+        "aliases": [
+          "APS Abbottabad Cantt"
+        ]
+      },
+      {
+        "id": "apsacs-hyderabad",
+        "name": "Hyderabad Cantt Campus",
+        "cityId": "hyderabad",
+        "provinceId": "sindh",
+        "aliases": [
+          "APS Hyderabad"
+        ]
+      },
+      {
+        "id": "apsacs-kharian",
+        "name": "Kharian Cantt Campus",
+        "cityId": "kharian",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Kharian"
+        ]
+      },
+      {
+        "id": "apsacs-kamra",
+        "name": "Kamra Campus",
+        "cityId": "kamra",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Kamra"
+        ]
+      },
+      {
+        "id": "apsacs-wah-cantt",
+        "name": "Wah Cantt Campus",
+        "cityId": "wah-cantt",
+        "provinceId": "punjab",
+        "aliases": [
+          "APS Wah"
+        ]
+      },
+      {
+        "id": "apsacs-gilgit",
+        "name": "Gilgit Campus",
+        "cityId": "gilgit",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "APS Gilgit"
+        ]
+      },
+      {
+        "id": "apsacs-muzaffarabad",
+        "name": "Muzaffarabad Campus",
+        "cityId": "muzaffarabad",
+        "provinceId": "ajk",
+        "aliases": [
+          "APS Muzaffarabad"
+        ]
+      }
     ]
   },
   {
@@ -502,18 +2324,104 @@
     "name": "Fazaia Schools and Colleges",
     "category": "school",
     "sector": "public",
-    "aliases": ["Fazaia", "PAF School", "Fazaia Inter College"],
+    "aliases": [
+      "Fazaia",
+      "PAF School",
+      "Fazaia Inter College"
+    ],
     "branches": [
-      { "id": "fazaia-schools-and-colleges-islamabad", "name": "Fazaia Education System School (E-9), Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["FESS E-9", "Fazaia Islamabad"] },
-      { "id": "fazaia-schools-and-colleges-karachi-faisal", "name": "Fazaia Degree College Faisal, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["FDC Faisal", "Fazaia Faisal"] },
-      { "id": "fazaia-schools-and-colleges-karachi-malir", "name": "Fazaia Inter College Malir, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["FIC Malir"] },
-      { "id": "fazaia-schools-and-colleges-lahore", "name": "Fazaia Inter College, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Fazaia Lahore"] },
-      { "id": "fazaia-schools-and-colleges-rawalpindi", "name": "Fazaia Inter College Nur Khan, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["FIC Nur Khan"] },
-      { "id": "fazaia-schools-and-colleges-peshawar", "name": "Fazaia Degree College, Peshawar", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Fazaia Peshawar"] },
-      { "id": "fazaia-schools-and-colleges-kamra", "name": "Fazaia Degree College ARF, Kamra", "cityId": "kamra", "provinceId": "punjab", "aliases": ["Fazaia Kamra"] },
-      { "id": "fazaia-schools-and-colleges-sargodha", "name": "Fazaia Inter College Mushaf, Sargodha", "cityId": "sargodha", "provinceId": "punjab", "aliases": ["Fazaia Sargodha"] },
-      { "id": "fazaia-schools-and-colleges-mianwali", "name": "Fazaia Inter College, Mianwali", "cityId": "mianwali", "provinceId": "punjab", "aliases": ["Fazaia Mianwali"] },
-      { "id": "fazaia-schools-and-colleges-quetta", "name": "Fazaia Inter College Samungli, Quetta", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["Fazaia Quetta"] }
+      {
+        "id": "fazaia-schools-and-colleges-islamabad",
+        "name": "Fazaia Education System School (E-9), Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "FESS E-9",
+          "Fazaia Islamabad"
+        ]
+      },
+      {
+        "id": "fazaia-schools-and-colleges-karachi-faisal",
+        "name": "Fazaia Degree College Faisal, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "FDC Faisal",
+          "Fazaia Faisal"
+        ]
+      },
+      {
+        "id": "fazaia-schools-and-colleges-karachi-malir",
+        "name": "Fazaia Inter College Malir, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "FIC Malir"
+        ]
+      },
+      {
+        "id": "fazaia-schools-and-colleges-lahore",
+        "name": "Fazaia Inter College, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Fazaia Lahore"
+        ]
+      },
+      {
+        "id": "fazaia-schools-and-colleges-rawalpindi",
+        "name": "Fazaia Inter College Nur Khan, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "FIC Nur Khan"
+        ]
+      },
+      {
+        "id": "fazaia-schools-and-colleges-peshawar",
+        "name": "Fazaia Degree College, Peshawar",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "Fazaia Peshawar"
+        ]
+      },
+      {
+        "id": "fazaia-schools-and-colleges-kamra",
+        "name": "Fazaia Degree College ARF, Kamra",
+        "cityId": "kamra",
+        "provinceId": "punjab",
+        "aliases": [
+          "Fazaia Kamra"
+        ]
+      },
+      {
+        "id": "fazaia-schools-and-colleges-sargodha",
+        "name": "Fazaia Inter College Mushaf, Sargodha",
+        "cityId": "sargodha",
+        "provinceId": "punjab",
+        "aliases": [
+          "Fazaia Sargodha"
+        ]
+      },
+      {
+        "id": "fazaia-schools-and-colleges-mianwali",
+        "name": "Fazaia Inter College, Mianwali",
+        "cityId": "mianwali",
+        "provinceId": "punjab",
+        "aliases": [
+          "Fazaia Mianwali"
+        ]
+      },
+      {
+        "id": "fazaia-schools-and-colleges-quetta",
+        "name": "Fazaia Inter College Samungli, Quetta",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "Fazaia Quetta"
+        ]
+      }
     ]
   },
   {
@@ -521,13 +2429,56 @@
     "name": "Bahria Foundation Schools & Colleges",
     "category": "school",
     "sector": "public",
-    "aliases": ["Bahria College", "Bahria School"],
+    "aliases": [
+      "Bahria College",
+      "Bahria School"
+    ],
     "branches": [
-      { "id": "bahria-foundation-schools-karachi-karsaz", "name": "Bahria College Karsaz, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Bahria College Karsaz"] },
-      { "id": "bahria-foundation-schools-karachi-nore1", "name": "Bahria College NORE-1, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Bahria College NORE-1"] },
-      { "id": "bahria-foundation-schools-islamabad", "name": "Bahria College E-8, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Bahria College E-8"] },
-      { "id": "bahria-foundation-schools-lahore", "name": "Bahria Town School & College, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Bahria School Lahore"] },
-      { "id": "bahria-foundation-schools-rawalpindi", "name": "Bahria Foundation College, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Bahria College Rawalpindi"] }
+      {
+        "id": "bahria-foundation-schools-karachi-karsaz",
+        "name": "Bahria College Karsaz, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Bahria College Karsaz"
+        ]
+      },
+      {
+        "id": "bahria-foundation-schools-karachi-nore1",
+        "name": "Bahria College NORE-1, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Bahria College NORE-1"
+        ]
+      },
+      {
+        "id": "bahria-foundation-schools-islamabad",
+        "name": "Bahria College E-8, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Bahria College E-8"
+        ]
+      },
+      {
+        "id": "bahria-foundation-schools-lahore",
+        "name": "Bahria Town School & College, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bahria School Lahore"
+        ]
+      },
+      {
+        "id": "bahria-foundation-schools-rawalpindi",
+        "name": "Bahria Foundation College, Rawalpindi",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Bahria College Rawalpindi"
+        ]
+      }
     ]
   },
   {
@@ -535,20 +2486,119 @@
     "name": "The Educators",
     "category": "school",
     "sector": "private",
-    "aliases": ["Educators", "The Educators School"],
+    "aliases": [
+      "Educators",
+      "The Educators School"
+    ],
     "branches": [
-      { "id": "the-educators-lahore", "name": "Lahore Campuses", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Educators Lahore"] },
-      { "id": "the-educators-karachi", "name": "Karachi Campuses", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Educators Karachi"] },
-      { "id": "the-educators-islamabad", "name": "Islamabad Campuses", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Educators Islamabad"] },
-      { "id": "the-educators-rawalpindi", "name": "Rawalpindi Campuses", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Educators Rawalpindi"] },
-      { "id": "the-educators-faisalabad", "name": "Faisalabad Campuses", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["Educators Faisalabad"] },
-      { "id": "the-educators-multan", "name": "Multan Campuses", "cityId": "multan", "provinceId": "punjab", "aliases": ["Educators Multan"] },
-      { "id": "the-educators-gujranwala", "name": "Gujranwala Campuses", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["Educators Gujranwala"] },
-      { "id": "the-educators-peshawar", "name": "Peshawar Campuses", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Educators Peshawar"] },
-      { "id": "the-educators-quetta", "name": "Quetta Campuses", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["Educators Quetta"] },
-      { "id": "the-educators-hyderabad", "name": "Hyderabad Campuses", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["Educators Hyderabad"] },
-      { "id": "the-educators-sialkot", "name": "Sialkot Campuses", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["Educators Sialkot"] },
-      { "id": "the-educators-bahawalpur", "name": "Bahawalpur Campuses", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["Educators Bahawalpur"] }
+      {
+        "id": "the-educators-lahore",
+        "name": "Lahore Campuses",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Educators Lahore"
+        ]
+      },
+      {
+        "id": "the-educators-karachi",
+        "name": "Karachi Campuses",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Educators Karachi"
+        ]
+      },
+      {
+        "id": "the-educators-islamabad",
+        "name": "Islamabad Campuses",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Educators Islamabad"
+        ]
+      },
+      {
+        "id": "the-educators-rawalpindi",
+        "name": "Rawalpindi Campuses",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Educators Rawalpindi"
+        ]
+      },
+      {
+        "id": "the-educators-faisalabad",
+        "name": "Faisalabad Campuses",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "Educators Faisalabad"
+        ]
+      },
+      {
+        "id": "the-educators-multan",
+        "name": "Multan Campuses",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "Educators Multan"
+        ]
+      },
+      {
+        "id": "the-educators-gujranwala",
+        "name": "Gujranwala Campuses",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "Educators Gujranwala"
+        ]
+      },
+      {
+        "id": "the-educators-peshawar",
+        "name": "Peshawar Campuses",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "Educators Peshawar"
+        ]
+      },
+      {
+        "id": "the-educators-quetta",
+        "name": "Quetta Campuses",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "Educators Quetta"
+        ]
+      },
+      {
+        "id": "the-educators-hyderabad",
+        "name": "Hyderabad Campuses",
+        "cityId": "hyderabad",
+        "provinceId": "sindh",
+        "aliases": [
+          "Educators Hyderabad"
+        ]
+      },
+      {
+        "id": "the-educators-sialkot",
+        "name": "Sialkot Campuses",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "Educators Sialkot"
+        ]
+      },
+      {
+        "id": "the-educators-bahawalpur",
+        "name": "Bahawalpur Campuses",
+        "cityId": "bahawalpur",
+        "provinceId": "punjab",
+        "aliases": [
+          "Educators Bahawalpur"
+        ]
+      }
     ]
   },
   {
@@ -556,18 +2606,100 @@
     "name": "Allied Schools",
     "category": "school",
     "sector": "private",
-    "aliases": ["Allied School"],
+    "aliases": [
+      "Allied School"
+    ],
     "branches": [
-      { "id": "allied-schools-lahore", "name": "Lahore Campuses", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Allied Lahore"] },
-      { "id": "allied-schools-karachi", "name": "Karachi Campuses", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Allied Karachi"] },
-      { "id": "allied-schools-islamabad", "name": "Islamabad Campuses", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Allied Islamabad"] },
-      { "id": "allied-schools-rawalpindi", "name": "Rawalpindi Campuses", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Allied Rawalpindi"] },
-      { "id": "allied-schools-faisalabad", "name": "Faisalabad Campuses", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["Allied Faisalabad"] },
-      { "id": "allied-schools-multan", "name": "Multan Campuses", "cityId": "multan", "provinceId": "punjab", "aliases": ["Allied Multan"] },
-      { "id": "allied-schools-gujranwala", "name": "Gujranwala Campuses", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["Allied Gujranwala"] },
-      { "id": "allied-schools-peshawar", "name": "Peshawar Campuses", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Allied Peshawar"] },
-      { "id": "allied-schools-sialkot", "name": "Sialkot Campuses", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["Allied Sialkot"] },
-      { "id": "allied-schools-narowal", "name": "Narowal Campus", "cityId": "narowal", "provinceId": "punjab", "aliases": ["Allied Narowal"] }
+      {
+        "id": "allied-schools-lahore",
+        "name": "Lahore Campuses",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Allied Lahore"
+        ]
+      },
+      {
+        "id": "allied-schools-karachi",
+        "name": "Karachi Campuses",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Allied Karachi"
+        ]
+      },
+      {
+        "id": "allied-schools-islamabad",
+        "name": "Islamabad Campuses",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Allied Islamabad"
+        ]
+      },
+      {
+        "id": "allied-schools-rawalpindi",
+        "name": "Rawalpindi Campuses",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Allied Rawalpindi"
+        ]
+      },
+      {
+        "id": "allied-schools-faisalabad",
+        "name": "Faisalabad Campuses",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "Allied Faisalabad"
+        ]
+      },
+      {
+        "id": "allied-schools-multan",
+        "name": "Multan Campuses",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "Allied Multan"
+        ]
+      },
+      {
+        "id": "allied-schools-gujranwala",
+        "name": "Gujranwala Campuses",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "Allied Gujranwala"
+        ]
+      },
+      {
+        "id": "allied-schools-peshawar",
+        "name": "Peshawar Campuses",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "Allied Peshawar"
+        ]
+      },
+      {
+        "id": "allied-schools-sialkot",
+        "name": "Sialkot Campuses",
+        "cityId": "sialkot",
+        "provinceId": "punjab",
+        "aliases": [
+          "Allied Sialkot"
+        ]
+      },
+      {
+        "id": "allied-schools-narowal",
+        "name": "Narowal Campus",
+        "cityId": "narowal",
+        "provinceId": "punjab",
+        "aliases": [
+          "Allied Narowal"
+        ]
+      }
     ]
   },
   {
@@ -575,16 +2707,67 @@
     "name": "Dar-e-Arqam Schools",
     "category": "school",
     "sector": "private",
-    "aliases": ["Dar-e-Arqam", "DAS"],
+    "aliases": [
+      "Dar-e-Arqam",
+      "DAS"
+    ],
     "branches": [
-      { "id": "dar-e-arqam-schools-lahore", "name": "Lahore Campuses", "cityId": "lahore", "provinceId": "punjab", "aliases": [] },
-      { "id": "dar-e-arqam-schools-rawalpindi", "name": "Rawalpindi Campuses", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": [] },
-      { "id": "dar-e-arqam-schools-islamabad", "name": "Islamabad Campuses", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": [] },
-      { "id": "dar-e-arqam-schools-faisalabad", "name": "Faisalabad Campuses", "cityId": "faisalabad", "provinceId": "punjab", "aliases": [] },
-      { "id": "dar-e-arqam-schools-multan", "name": "Multan Campuses", "cityId": "multan", "provinceId": "punjab", "aliases": [] },
-      { "id": "dar-e-arqam-schools-gujranwala", "name": "Gujranwala Campuses", "cityId": "gujranwala", "provinceId": "punjab", "aliases": [] },
-      { "id": "dar-e-arqam-schools-peshawar", "name": "Peshawar Campuses", "cityId": "peshawar", "provinceId": "kpk", "aliases": [] },
-      { "id": "dar-e-arqam-schools-karachi", "name": "Karachi Campuses", "cityId": "karachi", "provinceId": "sindh", "aliases": [] }
+      {
+        "id": "dar-e-arqam-schools-lahore",
+        "name": "Lahore Campuses",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "dar-e-arqam-schools-rawalpindi",
+        "name": "Rawalpindi Campuses",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "dar-e-arqam-schools-islamabad",
+        "name": "Islamabad Campuses",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": []
+      },
+      {
+        "id": "dar-e-arqam-schools-faisalabad",
+        "name": "Faisalabad Campuses",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "dar-e-arqam-schools-multan",
+        "name": "Multan Campuses",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "dar-e-arqam-schools-gujranwala",
+        "name": "Gujranwala Campuses",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "dar-e-arqam-schools-peshawar",
+        "name": "Peshawar Campuses",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": []
+      },
+      {
+        "id": "dar-e-arqam-schools-karachi",
+        "name": "Karachi Campuses",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": []
+      }
     ]
   },
   {
@@ -592,15 +2775,60 @@
     "name": "The Smart School",
     "category": "school",
     "sector": "private",
-    "aliases": ["Smart School", "TSS"],
+    "aliases": [
+      "Smart School",
+      "TSS"
+    ],
     "branches": [
-      { "id": "the-smart-school-lahore", "name": "Lahore Campuses", "cityId": "lahore", "provinceId": "punjab", "aliases": [] },
-      { "id": "the-smart-school-karachi", "name": "Karachi Campuses", "cityId": "karachi", "provinceId": "sindh", "aliases": [] },
-      { "id": "the-smart-school-islamabad", "name": "Islamabad Campuses", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": [] },
-      { "id": "the-smart-school-rawalpindi", "name": "Rawalpindi Campuses", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": [] },
-      { "id": "the-smart-school-faisalabad", "name": "Faisalabad Campuses", "cityId": "faisalabad", "provinceId": "punjab", "aliases": [] },
-      { "id": "the-smart-school-multan", "name": "Multan Campuses", "cityId": "multan", "provinceId": "punjab", "aliases": [] },
-      { "id": "the-smart-school-peshawar", "name": "Peshawar Campuses", "cityId": "peshawar", "provinceId": "kpk", "aliases": [] }
+      {
+        "id": "the-smart-school-lahore",
+        "name": "Lahore Campuses",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "the-smart-school-karachi",
+        "name": "Karachi Campuses",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": []
+      },
+      {
+        "id": "the-smart-school-islamabad",
+        "name": "Islamabad Campuses",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": []
+      },
+      {
+        "id": "the-smart-school-rawalpindi",
+        "name": "Rawalpindi Campuses",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "the-smart-school-faisalabad",
+        "name": "Faisalabad Campuses",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "the-smart-school-multan",
+        "name": "Multan Campuses",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "the-smart-school-peshawar",
+        "name": "Peshawar Campuses",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": []
+      }
     ]
   },
   {
@@ -608,19 +2836,110 @@
     "name": "The Citizens Foundation",
     "category": "school",
     "sector": "private",
-    "aliases": ["TCF", "TCF Schools"],
+    "aliases": [
+      "TCF",
+      "TCF Schools"
+    ],
     "branches": [
-      { "id": "the-citizens-foundation-karachi", "name": "Karachi Network", "cityId": "karachi", "provinceId": "sindh", "aliases": ["TCF Karachi"] },
-      { "id": "the-citizens-foundation-lahore", "name": "Lahore Network", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TCF Lahore"] },
-      { "id": "the-citizens-foundation-islamabad", "name": "Islamabad Network", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["TCF Islamabad"] },
-      { "id": "the-citizens-foundation-rawalpindi", "name": "Rawalpindi Network", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["TCF Rawalpindi"] },
-      { "id": "the-citizens-foundation-multan", "name": "Multan Network", "cityId": "multan", "provinceId": "punjab", "aliases": ["TCF Multan"] },
-      { "id": "the-citizens-foundation-faisalabad", "name": "Faisalabad Network", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["TCF Faisalabad"] },
-      { "id": "the-citizens-foundation-peshawar", "name": "Peshawar Network", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["TCF Peshawar"] },
-      { "id": "the-citizens-foundation-quetta", "name": "Quetta Network", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["TCF Quetta"] },
-      { "id": "the-citizens-foundation-hyderabad", "name": "Hyderabad Network", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["TCF Hyderabad"] },
-      { "id": "the-citizens-foundation-muzaffarabad", "name": "Muzaffarabad Network", "cityId": "muzaffarabad", "provinceId": "ajk", "aliases": ["TCF Muzaffarabad"] },
-      { "id": "the-citizens-foundation-gilgit", "name": "Gilgit Network", "cityId": "gilgit", "provinceId": "gilgit-baltistan", "aliases": ["TCF Gilgit"] }
+      {
+        "id": "the-citizens-foundation-karachi",
+        "name": "Karachi Network",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "TCF Karachi"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-lahore",
+        "name": "Lahore Network",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCF Lahore"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-islamabad",
+        "name": "Islamabad Network",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "TCF Islamabad"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-rawalpindi",
+        "name": "Rawalpindi Network",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCF Rawalpindi"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-multan",
+        "name": "Multan Network",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCF Multan"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-faisalabad",
+        "name": "Faisalabad Network",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "TCF Faisalabad"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-peshawar",
+        "name": "Peshawar Network",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "TCF Peshawar"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-quetta",
+        "name": "Quetta Network",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "TCF Quetta"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-hyderabad",
+        "name": "Hyderabad Network",
+        "cityId": "hyderabad",
+        "provinceId": "sindh",
+        "aliases": [
+          "TCF Hyderabad"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-muzaffarabad",
+        "name": "Muzaffarabad Network",
+        "cityId": "muzaffarabad",
+        "provinceId": "ajk",
+        "aliases": [
+          "TCF Muzaffarabad"
+        ]
+      },
+      {
+        "id": "the-citizens-foundation-gilgit",
+        "name": "Gilgit Network",
+        "cityId": "gilgit",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "TCF Gilgit"
+        ]
+      }
     ]
   },
   {
@@ -628,18 +2947,102 @@
     "name": "Pak-Turk Maarif International Schools & Colleges",
     "category": "school",
     "sector": "private",
-    "aliases": ["Pak-Turk", "Maarif", "PakTurk"],
+    "aliases": [
+      "Pak-Turk",
+      "Maarif",
+      "PakTurk"
+    ],
     "branches": [
-      { "id": "pak-turk-maarif-islamabad-chak-shahzad", "name": "Chak Shahzad Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Pak-Turk Islamabad"] },
-      { "id": "pak-turk-maarif-islamabad-h8", "name": "H-8 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Pak-Turk H-8"] },
-      { "id": "pak-turk-maarif-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Pak-Turk Lahore"] },
-      { "id": "pak-turk-maarif-karachi-clifton", "name": "Clifton Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Pak-Turk Karachi"] },
-      { "id": "pak-turk-maarif-karachi-gulshan", "name": "Gulshan Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Pak-Turk Gulshan"] },
-      { "id": "pak-turk-maarif-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Pak-Turk Peshawar"] },
-      { "id": "pak-turk-maarif-quetta", "name": "Quetta Campus", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["Pak-Turk Quetta"] },
-      { "id": "pak-turk-maarif-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["Pak-Turk Multan"] },
-      { "id": "pak-turk-maarif-jamshoro", "name": "Jamshoro Campus", "cityId": "jamshoro", "provinceId": "sindh", "aliases": ["Pak-Turk Jamshoro"] },
-      { "id": "pak-turk-maarif-khairpur", "name": "Khairpur Campus", "cityId": "khairpur", "provinceId": "sindh", "aliases": ["Pak-Turk Khairpur"] }
+      {
+        "id": "pak-turk-maarif-islamabad-chak-shahzad",
+        "name": "Chak Shahzad Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Pak-Turk Islamabad"
+        ]
+      },
+      {
+        "id": "pak-turk-maarif-islamabad-h8",
+        "name": "H-8 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Pak-Turk H-8"
+        ]
+      },
+      {
+        "id": "pak-turk-maarif-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Pak-Turk Lahore"
+        ]
+      },
+      {
+        "id": "pak-turk-maarif-karachi-clifton",
+        "name": "Clifton Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Pak-Turk Karachi"
+        ]
+      },
+      {
+        "id": "pak-turk-maarif-karachi-gulshan",
+        "name": "Gulshan Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "Pak-Turk Gulshan"
+        ]
+      },
+      {
+        "id": "pak-turk-maarif-peshawar",
+        "name": "Peshawar Campus",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "Pak-Turk Peshawar"
+        ]
+      },
+      {
+        "id": "pak-turk-maarif-quetta",
+        "name": "Quetta Campus",
+        "cityId": "quetta",
+        "provinceId": "balochistan",
+        "aliases": [
+          "Pak-Turk Quetta"
+        ]
+      },
+      {
+        "id": "pak-turk-maarif-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "Pak-Turk Multan"
+        ]
+      },
+      {
+        "id": "pak-turk-maarif-jamshoro",
+        "name": "Jamshoro Campus",
+        "cityId": "jamshoro",
+        "provinceId": "sindh",
+        "aliases": [
+          "Pak-Turk Jamshoro"
+        ]
+      },
+      {
+        "id": "pak-turk-maarif-khairpur",
+        "name": "Khairpur Campus",
+        "cityId": "khairpur",
+        "provinceId": "sindh",
+        "aliases": [
+          "Pak-Turk Khairpur"
+        ]
+      }
     ]
   },
   {
@@ -647,14 +3050,66 @@
     "name": "Aga Khan Higher Secondary School",
     "category": "school",
     "sector": "private",
-    "aliases": ["AKHSS", "AKESP", "Aga Khan School"],
+    "aliases": [
+      "AKHSS",
+      "AKESP",
+      "Aga Khan School"
+    ],
     "branches": [
-      { "id": "aga-khan-higher-secondary-school-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["AKHSS Karachi"] },
-      { "id": "aga-khan-higher-secondary-school-gilgit", "name": "Gilgit Campus", "cityId": "gilgit", "provinceId": "gilgit-baltistan", "aliases": ["AKHSS Gilgit"] },
-      { "id": "aga-khan-higher-secondary-school-hunza", "name": "Hunza Campus", "cityId": "karimabad-hunza", "provinceId": "gilgit-baltistan", "aliases": ["AKHSS Hunza"] },
-      { "id": "aga-khan-higher-secondary-school-chitral", "name": "Chitral Campus", "cityId": "chitral", "provinceId": "kpk", "aliases": ["AKHSS Chitral"] },
-      { "id": "aga-khan-higher-secondary-school-ghizer", "name": "Gahkuch / Ghizer Campus", "cityId": "ghizer", "provinceId": "gilgit-baltistan", "aliases": ["AKHSS Ghizer"] },
-      { "id": "aga-khan-higher-secondary-school-skardu", "name": "Skardu Campus", "cityId": "skardu", "provinceId": "gilgit-baltistan", "aliases": ["AKHSS Skardu"] }
+      {
+        "id": "aga-khan-higher-secondary-school-karachi",
+        "name": "Karachi Campus",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "AKHSS Karachi"
+        ]
+      },
+      {
+        "id": "aga-khan-higher-secondary-school-gilgit",
+        "name": "Gilgit Campus",
+        "cityId": "gilgit",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "AKHSS Gilgit"
+        ]
+      },
+      {
+        "id": "aga-khan-higher-secondary-school-hunza",
+        "name": "Hunza Campus",
+        "cityId": "karimabad-hunza",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "AKHSS Hunza"
+        ]
+      },
+      {
+        "id": "aga-khan-higher-secondary-school-chitral",
+        "name": "Chitral Campus",
+        "cityId": "chitral",
+        "provinceId": "kpk",
+        "aliases": [
+          "AKHSS Chitral"
+        ]
+      },
+      {
+        "id": "aga-khan-higher-secondary-school-ghizer",
+        "name": "Gahkuch / Ghizer Campus",
+        "cityId": "ghizer",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "AKHSS Ghizer"
+        ]
+      },
+      {
+        "id": "aga-khan-higher-secondary-school-skardu",
+        "name": "Skardu Campus",
+        "cityId": "skardu",
+        "provinceId": "gilgit-baltistan",
+        "aliases": [
+          "AKHSS Skardu"
+        ]
+      }
     ]
   },
   {
@@ -662,16 +3117,83 @@
     "name": "Divisional Public School",
     "category": "school",
     "sector": "public",
-    "aliases": ["DPS"],
+    "aliases": [
+      "DPS"
+    ],
     "branches": [
-      { "id": "divisional-public-school-lahore-model-town", "name": "Model Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["DPS Lahore", "DPS Model Town"] },
-      { "id": "divisional-public-school-lahore-township", "name": "Township Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["DPS Township"] },
-      { "id": "divisional-public-school-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["DPS Faisalabad"] },
-      { "id": "divisional-public-school-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["DPS Rawalpindi"] },
-      { "id": "divisional-public-school-sahiwal", "name": "Sahiwal Campus", "cityId": "sahiwal", "provinceId": "punjab", "aliases": ["DPS Sahiwal"] },
-      { "id": "divisional-public-school-sargodha", "name": "Sargodha Campus", "cityId": "sargodha", "provinceId": "punjab", "aliases": ["DPS Sargodha"] },
-      { "id": "divisional-public-school-okara", "name": "Okara Campus", "cityId": "okara", "provinceId": "punjab", "aliases": ["DPS Okara"] },
-      { "id": "divisional-public-school-kasur", "name": "Kasur Campus", "cityId": "kasur", "provinceId": "punjab", "aliases": ["DPS Kasur"] }
+      {
+        "id": "divisional-public-school-lahore-model-town",
+        "name": "Model Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "DPS Lahore",
+          "DPS Model Town"
+        ]
+      },
+      {
+        "id": "divisional-public-school-lahore-township",
+        "name": "Township Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "DPS Township"
+        ]
+      },
+      {
+        "id": "divisional-public-school-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "DPS Faisalabad"
+        ]
+      },
+      {
+        "id": "divisional-public-school-rawalpindi",
+        "name": "Rawalpindi Campus",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "DPS Rawalpindi"
+        ]
+      },
+      {
+        "id": "divisional-public-school-sahiwal",
+        "name": "Sahiwal Campus",
+        "cityId": "sahiwal",
+        "provinceId": "punjab",
+        "aliases": [
+          "DPS Sahiwal"
+        ]
+      },
+      {
+        "id": "divisional-public-school-sargodha",
+        "name": "Sargodha Campus",
+        "cityId": "sargodha",
+        "provinceId": "punjab",
+        "aliases": [
+          "DPS Sargodha"
+        ]
+      },
+      {
+        "id": "divisional-public-school-okara",
+        "name": "Okara Campus",
+        "cityId": "okara",
+        "provinceId": "punjab",
+        "aliases": [
+          "DPS Okara"
+        ]
+      },
+      {
+        "id": "divisional-public-school-kasur",
+        "name": "Kasur Campus",
+        "cityId": "kasur",
+        "provinceId": "punjab",
+        "aliases": [
+          "DPS Kasur"
+        ]
+      }
     ]
   },
   {
@@ -681,7 +3203,10 @@
     "sector": "public",
     "cityId": "attock",
     "provinceId": "punjab",
-    "aliases": ["CCH", "Hasan Abdal"],
+    "aliases": [
+      "CCH",
+      "Hasan Abdal"
+    ],
     "branches": []
   },
   {
@@ -691,7 +3216,10 @@
     "sector": "public",
     "cityId": "murree",
     "provinceId": "punjab",
-    "aliases": ["Lawrence College", "LCGG"],
+    "aliases": [
+      "Lawrence College",
+      "LCGG"
+    ],
     "branches": []
   },
   {
@@ -701,7 +3229,10 @@
     "sector": "public",
     "cityId": "abbottabad",
     "provinceId": "kpk",
-    "aliases": ["Burn Hall", "ABHC"],
+    "aliases": [
+      "Burn Hall",
+      "ABHC"
+    ],
     "branches": []
   },
   {
@@ -711,7 +3242,9 @@
     "sector": "public",
     "cityId": "abbottabad",
     "provinceId": "kpk",
-    "aliases": ["APS Abbottabad"],
+    "aliases": [
+      "APS Abbottabad"
+    ],
     "branches": []
   },
   {
@@ -721,7 +3254,10 @@
     "sector": "public",
     "cityId": "jamshoro",
     "provinceId": "sindh",
-    "aliases": ["CCP", "Petaro"],
+    "aliases": [
+      "CCP",
+      "Petaro"
+    ],
     "branches": []
   },
   {
@@ -731,7 +3267,10 @@
     "sector": "public",
     "cityId": "bahawalpur",
     "provinceId": "punjab",
-    "aliases": ["SPS", "Sadiq Public"],
+    "aliases": [
+      "SPS",
+      "Sadiq Public"
+    ],
     "branches": []
   },
   {
@@ -741,7 +3280,10 @@
     "sector": "public",
     "cityId": "jhelum",
     "provinceId": "punjab",
-    "aliases": ["MCJ", "Sarai Alamgir"],
+    "aliases": [
+      "MCJ",
+      "Sarai Alamgir"
+    ],
     "branches": []
   },
   {
@@ -751,7 +3293,9 @@
     "sector": "public",
     "cityId": "murree",
     "provinceId": "punjab",
-    "aliases": ["MCM"],
+    "aliases": [
+      "MCM"
+    ],
     "branches": []
   },
   {
@@ -761,7 +3305,9 @@
     "sector": "public",
     "cityId": "kohat",
     "provinceId": "kpk",
-    "aliases": ["CCK"],
+    "aliases": [
+      "CCK"
+    ],
     "branches": []
   },
   {
@@ -771,7 +3317,9 @@
     "sector": "public",
     "cityId": "mastung",
     "provinceId": "balochistan",
-    "aliases": ["CCM"],
+    "aliases": [
+      "CCM"
+    ],
     "branches": []
   },
   {
@@ -781,7 +3329,9 @@
     "sector": "public",
     "cityId": "larkana",
     "provinceId": "sindh",
-    "aliases": ["CCL"],
+    "aliases": [
+      "CCL"
+    ],
     "branches": []
   },
   {
@@ -791,7 +3341,9 @@
     "sector": "public",
     "cityId": "pallandri",
     "provinceId": "ajk",
-    "aliases": ["CCP AJK"],
+    "aliases": [
+      "CCP AJK"
+    ],
     "branches": []
   },
   {
@@ -801,12 +3353,46 @@
     "sector": "private",
     "cityId": "peshawar",
     "provinceId": "kpk",
-    "aliases": ["PMS"],
+    "aliases": [
+      "PMS"
+    ],
     "branches": [
-      { "id": "peshawar-model-school-peshawar", "name": "Warsak Road Campus, Peshawar", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["PMS Peshawar"] },
-      { "id": "peshawar-model-school-mardan", "name": "Mardan Campus", "cityId": "mardan", "provinceId": "kpk", "aliases": ["PMS Mardan"] },
-      { "id": "peshawar-model-school-charsadda", "name": "Charsadda Campus", "cityId": "charsadda", "provinceId": "kpk", "aliases": ["PMS Charsadda"] },
-      { "id": "peshawar-model-school-haripur", "name": "Haripur Campus", "cityId": "haripur", "provinceId": "kpk", "aliases": ["PMS Haripur"] }
+      {
+        "id": "peshawar-model-school-peshawar",
+        "name": "Warsak Road Campus, Peshawar",
+        "cityId": "peshawar",
+        "provinceId": "kpk",
+        "aliases": [
+          "PMS Peshawar"
+        ]
+      },
+      {
+        "id": "peshawar-model-school-mardan",
+        "name": "Mardan Campus",
+        "cityId": "mardan",
+        "provinceId": "kpk",
+        "aliases": [
+          "PMS Mardan"
+        ]
+      },
+      {
+        "id": "peshawar-model-school-charsadda",
+        "name": "Charsadda Campus",
+        "cityId": "charsadda",
+        "provinceId": "kpk",
+        "aliases": [
+          "PMS Charsadda"
+        ]
+      },
+      {
+        "id": "peshawar-model-school-haripur",
+        "name": "Haripur Campus",
+        "cityId": "haripur",
+        "provinceId": "kpk",
+        "aliases": [
+          "PMS Haripur"
+        ]
+      }
     ]
   },
   {
@@ -816,13 +3402,57 @@
     "sector": "public",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["IMCB", "IMCG", "FDE Schools"],
+    "aliases": [
+      "IMCB",
+      "IMCG",
+      "FDE Schools"
+    ],
     "branches": [
-      { "id": "islamabad-model-colleges-f7-3", "name": "IMCB F-7/3, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["IMCB F-7/3"] },
-      { "id": "islamabad-model-colleges-f8-4", "name": "IMCB F-8/4, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["IMCB F-8/4"] },
-      { "id": "islamabad-model-colleges-f10-4", "name": "IMCB F-10/4, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["IMCB F-10/4"] },
-      { "id": "islamabad-model-colleges-f7-4", "name": "IMCG F-7/4, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["IMCG F-7/4"] },
-      { "id": "islamabad-model-colleges-f6-2", "name": "IMCG F-6/2, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["IMCG F-6/2"] }
+      {
+        "id": "islamabad-model-colleges-f7-3",
+        "name": "IMCB F-7/3, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "IMCB F-7/3"
+        ]
+      },
+      {
+        "id": "islamabad-model-colleges-f8-4",
+        "name": "IMCB F-8/4, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "IMCB F-8/4"
+        ]
+      },
+      {
+        "id": "islamabad-model-colleges-f10-4",
+        "name": "IMCB F-10/4, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "IMCB F-10/4"
+        ]
+      },
+      {
+        "id": "islamabad-model-colleges-f7-4",
+        "name": "IMCG F-7/4, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "IMCG F-7/4"
+        ]
+      },
+      {
+        "id": "islamabad-model-colleges-f6-2",
+        "name": "IMCG F-6/2, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "IMCG F-6/2"
+        ]
+      }
     ]
   },
   {
@@ -832,7 +3462,9 @@
     "sector": "private",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["ISOI"],
+    "aliases": [
+      "ISOI"
+    ],
     "branches": []
   },
   {
@@ -842,7 +3474,9 @@
     "sector": "private",
     "cityId": "karachi",
     "provinceId": "sindh",
-    "aliases": ["KAS"],
+    "aliases": [
+      "KAS"
+    ],
     "branches": []
   },
   {
@@ -852,7 +3486,9 @@
     "sector": "private",
     "cityId": "lahore",
     "provinceId": "punjab",
-    "aliases": ["LAS"],
+    "aliases": [
+      "LAS"
+    ],
     "branches": []
   },
   {
@@ -862,10 +3498,28 @@
     "sector": "private",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["Supernova"],
+    "aliases": [
+      "Supernova"
+    ],
     "branches": [
-      { "id": "supernova-school-f8", "name": "F-8 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Supernova F-8"] },
-      { "id": "supernova-school-kuri", "name": "Kuri Road Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Supernova Kuri"] }
+      {
+        "id": "supernova-school-f8",
+        "name": "F-8 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Supernova F-8"
+        ]
+      },
+      {
+        "id": "supernova-school-kuri",
+        "name": "Kuri Road Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Supernova Kuri"
+        ]
+      }
     ]
   },
   {
@@ -875,11 +3529,37 @@
     "sector": "private",
     "cityId": "islamabad",
     "provinceId": "islamabad-ict",
-    "aliases": ["Headstart"],
+    "aliases": [
+      "Headstart"
+    ],
     "branches": [
-      { "id": "headstart-school-f6", "name": "F-6 Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Headstart F-6"] },
-      { "id": "headstart-school-kuri", "name": "Kuri Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Headstart Kuri"] },
-      { "id": "headstart-school-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Headstart Rawalpindi"] }
+      {
+        "id": "headstart-school-f6",
+        "name": "F-6 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Headstart F-6"
+        ]
+      },
+      {
+        "id": "headstart-school-kuri",
+        "name": "Kuri Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "Headstart Kuri"
+        ]
+      },
+      {
+        "id": "headstart-school-rawalpindi",
+        "name": "Rawalpindi Campus",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": [
+          "Headstart Rawalpindi"
+        ]
+      }
     ]
   },
   {
@@ -887,11 +3567,287 @@
     "name": "Westminster Academy",
     "category": "school",
     "sector": "private",
-    "aliases": ["Westminster"],
+    "aliases": [
+      "Westminster"
+    ],
     "branches": [
-      { "id": "westminster-academy-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": [] },
-      { "id": "westminster-academy-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": [] },
-      { "id": "westminster-academy-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": [] }
+      {
+        "id": "westminster-academy-islamabad",
+        "name": "Islamabad Campus",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": []
+      },
+      {
+        "id": "westminster-academy-rawalpindi",
+        "name": "Rawalpindi Campus",
+        "cityId": "rawalpindi",
+        "provinceId": "punjab",
+        "aliases": []
+      },
+      {
+        "id": "westminster-academy-lahore",
+        "name": "Lahore Campus",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": []
+      }
     ]
+  },
+  {
+    "id": "american-lycetuff",
+    "name": "American Lycetuff",
+    "category": "school",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "Lycetuff",
+      "American Lycetuff School System",
+      "ALSS"
+    ],
+    "branches": [
+      {
+        "id": "american-lycetuff-lahore-johar-town",
+        "name": "Johar Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Lycetuff JT"
+        ]
+      },
+      {
+        "id": "american-lycetuff-lahore-dha",
+        "name": "DHA Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Lycetuff DHA"
+        ]
+      },
+      {
+        "id": "american-lycetuff-lahore-gulberg",
+        "name": "Gulberg Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "Lycetuff Gulberg"
+        ]
+      },
+      {
+        "id": "american-lycetuff-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "Lycetuff Faisalabad"
+        ]
+      },
+      {
+        "id": "american-lycetuff-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "Lycetuff Gujranwala"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "icas",
+    "name": "International Campus for Advanced Studies",
+    "category": "school",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "ICAS",
+      "Salamat ICAS",
+      "Islamabad College of Arts and Sciences"
+    ],
+    "branches": [
+      {
+        "id": "icas-lahore-gulberg",
+        "name": "Gulberg Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "ICAS Gulberg",
+          "ICAS Girls"
+        ]
+      },
+      {
+        "id": "icas-lahore-dha",
+        "name": "DHA Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "ICAS DHA"
+        ]
+      },
+      {
+        "id": "icas-islamabad-g11",
+        "name": "G-11/3 Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "ICAS Islamabad"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lords-international-school",
+    "name": "Lords International School",
+    "category": "school",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "The Lords International School System",
+      "Lords School",
+      "LISS"
+    ],
+    "branches": []
+  },
+  {
+    "id": "message-grammar-school",
+    "name": "Message Grammar School",
+    "category": "school",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "MGS"
+    ],
+    "branches": []
+  },
+  {
+    "id": "national-grammar-school",
+    "name": "National Grammar School",
+    "category": "school",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "NGS",
+      "NGS Lahore"
+    ],
+    "branches": [
+      {
+        "id": "national-grammar-school-lahore-liberty",
+        "name": "Liberty Campus (Gulberg III), Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "NGS Liberty"
+        ]
+      },
+      {
+        "id": "national-grammar-school-lahore-johar-town",
+        "name": "Johar Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "NGS Johar Town"
+        ]
+      },
+      {
+        "id": "national-grammar-school-lahore-valencia",
+        "name": "Valencia Town Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "NGS Valencia"
+        ]
+      },
+      {
+        "id": "national-grammar-school-gujranwala",
+        "name": "Gujranwala Campus",
+        "cityId": "gujranwala",
+        "provinceId": "punjab",
+        "aliases": [
+          "NGS Gujranwala"
+        ]
+      },
+      {
+        "id": "national-grammar-school-faisalabad",
+        "name": "Faisalabad Campus",
+        "cityId": "faisalabad",
+        "provinceId": "punjab",
+        "aliases": [
+          "NGS Faisalabad"
+        ]
+      },
+      {
+        "id": "national-grammar-school-multan",
+        "name": "Multan Campus",
+        "cityId": "multan",
+        "provinceId": "punjab",
+        "aliases": [
+          "NGS Multan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "newlands-grammar-school",
+    "name": "Newlands Grammar School",
+    "category": "school",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "NGS Newlands",
+      "Newlands School"
+    ],
+    "branches": []
+  },
+  {
+    "id": "sage-school",
+    "name": "SAGE — School of Advanced and Global Education",
+    "category": "school",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "SAGE",
+      "SAGE School",
+      "School of Advanced and Global Education"
+    ],
+    "branches": [
+      {
+        "id": "sage-school-lahore-ring-road",
+        "name": "Ring Road DHA Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "SAGE Ring Road"
+        ]
+      },
+      {
+        "id": "sage-school-lahore-pine-avenue",
+        "name": "Pine Avenue Campus, Lahore",
+        "cityId": "lahore",
+        "provinceId": "punjab",
+        "aliases": [
+          "SAGE Pine Avenue"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trinity-school",
+    "name": "Trinity School",
+    "category": "school",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": [
+      "Trinity School Lahore",
+      "Trinity"
+    ],
+    "branches": []
   }
 ]

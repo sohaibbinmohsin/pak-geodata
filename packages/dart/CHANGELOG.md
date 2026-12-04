@@ -1,3 +1,9 @@
+## 0.12.1
+
+- Expanded educational institutions dataset from 405 to 428 verified institutions (69 schools, 75 colleges, 284 universities) and 640 campuses/branches across Pakistan.
+- Added 8 schools (American Lycetuff, ICAS, Lords International School, Message Grammar School, National Grammar School, Newlands Grammar School, SAGE, Trinity School), 7 colleges (Beaconhouse International College, Beaconhouse iQuest Programme, GIMES, Hadaf Group of Colleges, KIMS, Swedish College, Ziauddin College of Physical Therapy), and 8 universities (BNBWU, FATA University, GCWUF, GSCWU, KSBL, NFC-IET, SZABMU, University of Chenab).
+- Added 69 notable campuses/branches across Beaconhouse School System & BCP (including Liberty Campus Lahore & regional/boys/girls campuses), Roots IVY (ICMS DHA Rahbar Campus), The City School (DHA Phase 6, Jhelum, DG Khan, Okara, Khanewal, KAPCO Chapter, Rawalpindi), LGS (Shahjamal, JTI, RYK, Karachi, Sargodha, Sheikhupura, Wah Cantt, DG Khan), Bahria University (Health Sciences Islamabad/Karachi & IPP Karachi), and NUST (Military College of Engineering).
+
 ## 0.12.0
 
 - Expanded verified Pakistani cities & tehsils coverage from 79 to 136 across all 7 provinces and territories, plus 15 new colloquial city aliases (`ryk`, `dg khan`, `di khan`, `swat`, `wah`, `shaheed benazirabad`, etc.).

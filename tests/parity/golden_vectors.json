@@ -6,7 +6,7 @@
     "provinces": 7,
     "cities": 136,
     "areas": 3953,
-    "institutions": 405
+    "institutions": 428
   },
   "postalCodeLookups": [
     {
@@ -188,6 +188,26 @@
     {
       "query": "NUTECH",
       "expectedInstitutionId": "nutech"
+    },
+    {
+      "query": "KSBL",
+      "expectedInstitutionId": "ksbl"
+    },
+    {
+      "query": "SZABMU",
+      "expectedInstitutionId": "szabmu"
+    },
+    {
+      "query": "University of Chenab",
+      "expectedInstitutionId": "university-of-chenab"
+    },
+    {
+      "query": "ICMS DHA Rahbar",
+      "expectedInstitutionId": "roots-ivy"
+    },
+    {
+      "query": "KAPCO Chapter",
+      "expectedInstitutionId": "the-city-school"
     }
   ]
 }

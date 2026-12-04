@@ -86,7 +86,7 @@ area = find_area_by_postal_code(54000)
 - `PakistanInstitution`: `{ id, name, category: 'school' | 'college' | 'university', sector?: 'public' | 'private', cityId?, provinceId?, aliases, branches: InstitutionBranch[] }`
 
 ## Educational Institutions Subpath (`pak-geodata/institutions`)
-Tree-shakeable subpath (zero bundle cost when not imported) covering 405 verified Pakistani schools, colleges, and HEC-recognized universities with 571 branches/campuses linked to verified `cityId` / `provinceId`:
+Tree-shakeable subpath (zero bundle cost when not imported) covering 428 verified Pakistani schools, colleges, and HEC-recognized universities with 640 branches/campuses linked to verified `cityId` / `provinceId`:
 - TypeScript: `import { getAllInstitutions, getInstitutionById, getInstitutionsByCategory, getInstitutionsByCity, getInstitutionsByProvince, getBranchesByInstitution, searchInstitutions } from 'pak-geodata/institutions';`
 - Python: `from pak_geodata import get_all_institutions, get_institution_by_id, get_institutions_by_category, get_institutions_by_city, get_institutions_by_province, get_branches_by_institution, search_institutions`
 
