@@ -10,7 +10,7 @@ Explore the [Live Interactive Demo](https://geodata.themohsinproject.org/) to te
 
 `pak-geodata` is an open-source, production-grade TypeScript and JavaScript client library providing offline access to verified geographic data for Pakistan.
 
-It covers all administrative provinces, all 79 major and secondary cities (100% national urban coverage), and 3,953 foundational metropolitan and regional areas across all 79 cities.
+It covers all 7 administrative provinces & territories, 136 verified cities & tehsils across Pakistan, and 3,953 foundational metropolitan and regional areas across 79 major & secondary cities.
 
 Designed with **zero runtime dependencies**, strict geofencing, sub-millisecond lookups, and modular tree-shakeable subpath exports.
 

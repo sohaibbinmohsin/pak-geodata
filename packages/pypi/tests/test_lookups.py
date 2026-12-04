@@ -75,7 +75,7 @@ class TestPakGeodata(unittest.TestCase):
     # 2. Cities Tests
     def test_get_all_cities(self):
         cities = get_all_cities()
-        self.assertEqual(len(cities), 79)
+        self.assertEqual(len(cities), 136)
         for c in cities:
             self.assertIsInstance(c, PakistanCity)
             self.assertTrue(len(c.id) > 0)
@@ -89,15 +89,19 @@ class TestPakGeodata(unittest.TestCase):
 
     def test_get_cities_by_province(self):
         punjab_cities = get_cities_by_province("punjab")
-        self.assertEqual(len(punjab_cities), 37)
+        self.assertEqual(len(punjab_cities), 58)
         city_ids = {c.id for c in punjab_cities}
         self.assertIn("lahore", city_ids)
         self.assertIn("rawalpindi", city_ids)
         self.assertIn("faisalabad", city_ids)
+        self.assertIn("murree", city_ids)
+        self.assertIn("narowal", city_ids)
 
         sindh_cities = get_cities_by_province("sindh")
-        self.assertEqual(len(sindh_cities), 8)
-        self.assertIn("karachi", {c.id for c in sindh_cities})
+        self.assertEqual(len(sindh_cities), 19)
+        sindh_ids = {c.id for c in sindh_cities}
+        self.assertIn("karachi", sindh_ids)
+        self.assertIn("jamshoro", sindh_ids)
 
         # Non-existent province returns empty list
         self.assertEqual(get_cities_by_province("mars"), [])

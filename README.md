@@ -90,15 +90,15 @@ composer require sohaibbinmohsin/pak-geodata
 | Administrative Level | Count | Coverage | Key Details |
 | :--- | :--- | :--- | :--- |
 | **Provinces & Territories** | **7** | 100% of Pakistan | Punjab, Sindh, KPK, Balochistan, Islamabad (ICT), Azad Jammu & Kashmir (AJK), Gilgit-Baltistan |
-| **Verified Cities** | **79** | 100% Coverage (All 79 Cities with Areas) | District centroids, bounding boxes, administrative divisions, 5-digit postal code ranges |
-| **Foundational & Metro Urban Areas** | **3,953** | 100% of Cities (All 79 Cities Across All 7 Territories) | Foundational & verified areas spanning all metropolitan centers, regional economic hubs, and secondary cities |
+| **Verified Cities** | **136** | National City & Tehsil Coverage | District centroids, bounding boxes, administrative divisions, 5-digit postal code ranges |
+| **Foundational & Metro Urban Areas** | **3,953** | 79 Major & Secondary Cities Across All 7 Territories | Foundational & verified areas spanning metropolitan centers, regional economic hubs, and secondary cities |
 
 ---
 
-## The 79 Verified Cities
+## The 136 Verified Cities
 
 ### What does a "verified city" mean?
-Every one of the 79 cities in `pak-geodata` has undergone municipal boundary verification. Each entry provides:
+Every one of the 136 cities in `pak-geodata` has undergone municipal boundary verification. Each entry provides:
 1. **Centroid Coordinates**: Accurate GPS coordinates for the city center.
 2. **District Bounding Box (`bounds`)**: Strict geofencing limits (`minLat`, `maxLat`, `minLng`, `maxLng`) representing the greater urban municipal district.
 3. **Administrative Division**: Official provincial division mapping (e.g. Lahore Division, Karachi Division, Hazara Division).
@@ -106,9 +106,9 @@ Every one of the 79 cities in `pak-geodata` has undergone municipal boundary ver
 
 This enables developers to immediately geofence incoming coordinates, filter areas with `cityId`, and validate shipping addresses offline.
 
-### Complete List of the 79 Verified Cities
+### Complete List of the 136 Verified Cities
 
-- **Punjab (37 cities)**:
+- **Punjab (58 cities)**:
   - Lahore (`lahore`)
   - Rawalpindi (`rawalpindi`)
   - Faisalabad (`faisalabad`)
@@ -146,7 +146,28 @@ This enables developers to immediately geofence incoming coordinates, filter are
   - Vehari (`vehari`)
   - Wah Cantt (`wah-cantt`)
   - Wazirabad (`wazirabad`)
-- **Sindh (8 cities)**:
+  - Murree (`murree`)
+  - Narowal (`narowal`)
+  - Kharian (`kharian`)
+  - Sadiqabad (`sadiqabad`)
+  - Kamra (`kamra`)
+  - Mianwali (`mianwali`)
+  - Pakpattan (`pakpattan`)
+  - Toba Tek Singh (`toba-tek-singh`)
+  - Layyah (`layyah`)
+  - Lodhran (`lodhran`)
+  - Bhakkar (`bhakkar`)
+  - Rajanpur (`rajanpur`)
+  - Khushab (`khushab`)
+  - Nankana Sahib (`nankana-sahib`)
+  - Burewala (`burewala`)
+  - Kamoke (`kamoke`)
+  - Arifwala (`arifwala`)
+  - Pattoki (`pattoki`)
+  - Chichawatni (`chichawatni`)
+  - Hasilpur (`hasilpur`)
+  - Mian Channu (`mian-channu`)
+- **Sindh (19 cities)**:
   - Karachi (`karachi`)
   - Hyderabad (`hyderabad`)
   - Sukkur (`sukkur`)
@@ -155,7 +176,18 @@ This enables developers to immediately geofence incoming coordinates, filter are
   - Mirpur Khas (`mirpur-khas`)
   - Jacobabad (`jacobabad`)
   - Shikarpur (`shikarpur`)
-- **Khyber Pakhtunkhwa (9 cities)**:
+  - Dadu (`dadu`)
+  - Khairpur (`khairpur`)
+  - Jamshoro (`jamshoro`)
+  - Kotri (`kotri`)
+  - Badin (`badin`)
+  - Thatta (`thatta`)
+  - Sanghar (`sanghar`)
+  - Tando Adam (`tando-adam`)
+  - Tando Allahyar (`tando-allahyar`)
+  - Ghotki (`ghotki`)
+  - Umerkot (`umerkot`)
+- **Khyber Pakhtunkhwa (20 cities)**:
   - Peshawar (`peshawar`)
   - Abbottabad (`abbottabad`)
   - Mardan (`mardan`)
@@ -165,7 +197,18 @@ This enables developers to immediately geofence incoming coordinates, filter are
   - Nowshera (`nowshera`)
   - Swabi (`swabi`)
   - Mansehra (`mansehra`)
-- **Balochistan (10 cities)**:
+  - Bannu (`bannu`)
+  - Charsadda (`charsadda`)
+  - Haripur (`haripur`)
+  - Chitral (`chitral`)
+  - Topi (`topi`)
+  - Timergara (`timergara`)
+  - Karak (`karak`)
+  - Lakki Marwat (`lakki-marwat`)
+  - Tank (`tank`)
+  - Buner (`buner`)
+  - Battagram (`battagram`)
+- **Balochistan (18 cities)**:
   - Quetta (`quetta`)
   - Gwadar (`gwadar`)
   - Turbat (`turbat`)
@@ -176,9 +219,17 @@ This enables developers to immediately geofence incoming coordinates, filter are
   - Zhob (`zhob`)
   - Loralai (`loralai`)
   - Dera Murad Jamali (`dera-murad-jamali`)
+  - Pishin (`pishin`)
+  - Mastung (`mastung`)
+  - Kalat (`kalat`)
+  - Panjgur (`panjgur`)
+  - Dera Allah Yar (`dera-allah-yar`)
+  - Usta Mohammad (`usta-mohammad`)
+  - Bela (`bela`)
+  - Pasni (`pasni`)
 - **Islamabad Capital Territory (1 city)**:
   - Islamabad (`islamabad`)
-- **Azad Jammu & Kashmir (7 cities)**:
+- **Azad Jammu & Kashmir (9 cities)**:
   - Muzaffarabad (`muzaffarabad`)
   - Mirpur (`mirpur`)
   - Rawalakot (`rawalakot`)
@@ -186,7 +237,9 @@ This enables developers to immediately geofence incoming coordinates, filter are
   - Bhimber (`bhimber`)
   - Bagh (`bagh`)
   - Pallandri (`pallandri`)
-- **Gilgit-Baltistan (7 cities)**:
+  - Dadyal (`dadyal`)
+  - Athmuqam (`athmuqam`)
+- **Gilgit-Baltistan (11 cities)**:
   - Gilgit (`gilgit`)
   - Skardu (`skardu`)
   - Karimabad / Hunza (`karimabad-hunza`)
@@ -194,12 +247,16 @@ This enables developers to immediately geofence incoming coordinates, filter are
   - Aliabad / Hunza (`aliabad-hunza`)
   - Gahkuch (`gahkuch`)
   - Khaplu (`khaplu`)
+  - Astore (`astore`)
+  - Shigar (`shigar`)
+  - Nagar (`nagar`)
+  - Ghizer (`ghizer`)
 
 ---
 
-## Verified Areas & Urban Hubs (3,953 Areas Across All 79 Cities)
+## Verified Areas & Urban Hubs (3,953 Areas Across 79 Cities)
 
-Coverage encompasses **3,953 triangulated golden areas across 100% of Pakistan's 79 cities**, spanning all sectors, housing societies, commercial markets, industrial estates, working-class settlements, and historic quarters across all 7 provinces and administrative territories:
+Coverage encompasses **3,953 triangulated golden areas across 79 major and secondary cities**, spanning all sectors, housing societies, commercial markets, industrial estates, working-class settlements, and historic quarters across all 7 provinces and administrative territories:
 
 ### Top 10 Metropolitan Hubs (2,883 Areas):
 - **Karachi** (`606 areas`): Clifton (Blocks 1-9), DHA (Phases 1-8), Gulshan-e-Iqbal, North Nazimabad, PECHS, Federal B Area, Gulistan-e-Johar, North Karachi, Nazimabad, Saddar, SITE, Lyari, Ranchore Line, Sohrab Goth, Numaish, Kharadar, Golimar, Malir City, Landhi, Orangi Town, Mehmoodabad, Drigh Road, Qasba Colony, Banaras Chowk, Baldia Town, Keamari, Chakiwara, Metroville, Sharafi Goth, etc.
@@ -685,7 +742,7 @@ The project is structured as an automated monorepo with integrated code generati
 ```
 ├── data/                         # Root of truth: Master JSON datasets
 │   ├── provinces.json
-│   ├── cities/                   # 79 cities by province
+│   ├── cities/                   # 136 cities by province
 │   └── areas/                    # 3,953 verified areas by province & city
 ├── packages/
 │   ├── npm/                      # TypeScript / JavaScript client library
@@ -732,7 +789,7 @@ The project is structured as an automated monorepo with integrated code generati
                           ┌───────────────────────────┐
                           │   data/ (Master Datasets) │
                           │  (Sole Source of Truth)   │
-                          │   7 Prov / 79 City / 3953 │
+                          │  7 Prov / 136 City / 3953 │
                           └─────────────┬─────────────┘
                                         │
            ┌────────────────────────────┼───────────────────────────┬──────────────────────┐
@@ -765,7 +822,7 @@ The project is structured as an automated monorepo with integrated code generati
 4. **Pre-compiled OPcache Arrays (PHP)**:
    - **PHP**: `scripts/codegen/php.ts` compiles master JSON into native PHP array return files (`src/Data/Provinces.php`, `src/Data/Cities.php`, `src/Data/Areas.php`). In production with OPcache enabled, the full dataset is loaded directly into shared memory (`SHM`), achieving zero filesystem I/O and sub-millisecond in-memory lookups.
 5. **Zero Runtime External Dependencies**: None of the client libraries depend on third-party runtime dependencies. All spatial calculations (spherical Haversine formula with radius $R = 6371.0088\text{ km}$), Urdu normalization, and search indexing are implemented purely using each runtime's standard library.
-6. **Multi-Package Parity Gate**: Automatically validated on every build via `scripts/verify.ts` and `tests/parity/golden_vectors.test.ts`, asserting identical counts (7 provinces, 79 cities, 3,953 areas) and matching search/geocoding behaviors across all 6 targets (Master JSON, TypeScript, Python, Go, Dart, PHP).
+6. **Multi-Package Parity Gate**: Automatically validated on every build via `scripts/verify.ts` and `tests/parity/golden_vectors.test.ts`, asserting identical counts (7 provinces, 136 cities, 3,953 areas) and matching search/geocoding behaviors across all 6 targets (Master JSON, TypeScript, Python, Go, Dart, PHP).
 
 ### Build & Test Commands
 

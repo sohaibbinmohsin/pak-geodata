@@ -20,7 +20,7 @@ async function main() {
   const dartLibDir = resolve(rootDir, 'packages/dart/lib');
 
   console.log('=== Step 1: Validating all repository geodata ===');
-  const verifyResult = await verifyAllData();
+  const verifyResult = await verifyAllData({ checkPackages: false });
   if (!verifyResult.success) {
     console.error('Data verification failed. Aborting build.');
     process.exit(1);
@@ -108,7 +108,9 @@ async function main() {
     }
     throw new Error('Dataset count parity gate failed across multi-language targets');
   }
-  console.log('✔ Exact dataset count parity verified across 6 targets (7 provinces, 79 cities, 3953 areas)');
+  console.log(
+    `✔ Exact dataset count parity verified across 6 targets (${verifyResult.stats.provinces} provinces, ${verifyResult.stats.cities} cities, ${verifyResult.stats.areas} areas)`
+  );
 
   const citySlugs = Object.keys(cityAreaCounts).sort();
 

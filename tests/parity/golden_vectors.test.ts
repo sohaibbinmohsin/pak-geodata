@@ -71,7 +71,7 @@ function runPython<T = unknown>(code: string): T {
 
 describe('Cross-Language Golden Vectors Parity Suite (TypeScript & Python)', () => {
   describe('Dataset Count Parity Gate', () => {
-    test('TypeScript package holds exact entity counts (7 provinces, 79 cities, 3953 areas)', () => {
+    test('TypeScript package holds exact entity counts (7 provinces, 136 cities, 3953 areas)', () => {
       const provinces = getAllProvinces();
       const cities = getAllCities();
       const areas = getAllAreas();
@@ -81,7 +81,7 @@ describe('Cross-Language Golden Vectors Parity Suite (TypeScript & Python)', () 
       assert.equal(areas.length, vectors.datasetCounts.areas);
     });
 
-    test('Python package holds exact entity counts (7 provinces, 79 cities, 3953 areas)', () => {
+    test('Python package holds exact entity counts (7 provinces, 136 cities, 3953 areas)', () => {
       const counts = runPython<{ provinces: number; cities: number; areas: number }>(`
 import json, pak_geodata as pg
 print(json.dumps({
@@ -121,7 +121,7 @@ print(json.dumps({
       walkJson(resolve(rootDir, 'data/areas'));
 
       assert.equal(masterProvinces, 7);
-      assert.equal(masterCities, 79);
+      assert.equal(masterCities, 136);
       assert.equal(masterAreas, 3953);
 
       // 2. PyPI Data
@@ -149,7 +149,7 @@ print(json.dumps({
       walkPypi(resolve(rootDir, 'packages/pypi/pak_geodata/data/areas'));
 
       assert.equal(pypiProvinces, 7);
-      assert.equal(pypiCities, 79);
+      assert.equal(pypiCities, 136);
       assert.equal(pypiAreas, 3953);
 
       // 3. Go Data
@@ -177,7 +177,7 @@ print(json.dumps({
       walkGo(resolve(rootDir, 'packages/go/data/areas'));
 
       assert.equal(goProvinces, 7);
-      assert.equal(goCities, 79);
+      assert.equal(goCities, 136);
       assert.equal(goAreas, 3953);
 
       // 4. Dart Data (Typed Const Collections)
@@ -200,7 +200,7 @@ print(json.dumps({
       const dartAreasCount = (dartAreasText.match(/\bPakistanArea\(/g) || []).length;
 
       assert.equal(dartProvincesCount, 7);
-      assert.equal(dartCitiesCount, 79);
+      assert.equal(dartCitiesCount, 136);
       assert.equal(dartAreasCount, 3953);
 
       // 5. PHP Data (OPcache array files)
@@ -223,7 +223,7 @@ print(json.dumps({
       const phpAreasCount = (phpAreasText.match(/'id'\s*=>\s*'/g) || []).length;
 
       assert.equal(phpProvincesCount, 7);
-      assert.equal(phpCitiesCount, 79);
+      assert.equal(phpCitiesCount, 136);
       assert.equal(phpAreasCount, 3953);
     });
   });

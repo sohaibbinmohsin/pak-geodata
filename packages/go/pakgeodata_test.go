@@ -64,8 +64,8 @@ func TestProvinces(t *testing.T) {
 
 func TestCities(t *testing.T) {
 	cities := GetAllCities()
-	if len(cities) != 79 {
-		t.Fatalf("expected 79 cities, got %d", len(cities))
+	if len(cities) != 136 {
+		t.Fatalf("expected 136 cities, got %d", len(cities))
 	}
 
 	for _, c := range cities {
@@ -97,13 +97,13 @@ func TestCities(t *testing.T) {
 
 	// Cities by province
 	punjabCities := GetCitiesByProvince("punjab")
-	if len(punjabCities) != 37 {
-		t.Errorf("expected 37 cities in Punjab, got %d", len(punjabCities))
+	if len(punjabCities) != 58 {
+		t.Errorf("expected 58 cities in Punjab, got %d", len(punjabCities))
 	}
 
 	sindhCities := GetCitiesByProvince("sindh")
-	if len(sindhCities) != 8 {
-		t.Errorf("expected 8 cities in Sindh, got %d", len(sindhCities))
+	if len(sindhCities) != 19 {
+		t.Errorf("expected 19 cities in Sindh, got %d", len(sindhCities))
 	}
 
 	// Non-existent province returns empty slice

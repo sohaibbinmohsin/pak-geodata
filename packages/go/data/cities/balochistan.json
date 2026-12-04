@@ -218,5 +218,181 @@
       "minLng": 68.18,
       "maxLng": 68.27
     }
+  },
+  {
+    "id": "pishin",
+    "name": "Pishin",
+    "urduName": "پشین",
+    "provinceId": "balochistan",
+    "division": "Quetta Division",
+    "district": "Pishin",
+    "coordinates": {
+      "lat": 30.5818,
+      "lng": 66.9941
+    },
+    "postalCodeRange": [
+      "86700",
+      "86799"
+    ],
+    "bounds": {
+      "minLat": 30.53,
+      "maxLat": 30.63,
+      "minLng": 66.94,
+      "maxLng": 67.05
+    }
+  },
+  {
+    "id": "mastung",
+    "name": "Mastung",
+    "urduName": "مستونگ",
+    "provinceId": "balochistan",
+    "division": "Kalat Division",
+    "district": "Mastung",
+    "coordinates": {
+      "lat": 29.7997,
+      "lng": 66.8455
+    },
+    "postalCodeRange": [
+      "88200",
+      "88299"
+    ],
+    "bounds": {
+      "minLat": 29.75,
+      "maxLat": 29.85,
+      "minLng": 66.79,
+      "maxLng": 66.9
+    }
+  },
+  {
+    "id": "kalat",
+    "name": "Kalat",
+    "urduName": "قلات",
+    "provinceId": "balochistan",
+    "division": "Kalat Division",
+    "district": "Kalat",
+    "coordinates": {
+      "lat": 29.0266,
+      "lng": 66.5936
+    },
+    "postalCodeRange": [
+      "88300",
+      "88399"
+    ],
+    "bounds": {
+      "minLat": 28.97,
+      "maxLat": 29.08,
+      "minLng": 66.54,
+      "maxLng": 66.65
+    }
+  },
+  {
+    "id": "panjgur",
+    "name": "Panjgur",
+    "urduName": "پنجگور",
+    "provinceId": "balochistan",
+    "division": "Makran Division",
+    "district": "Panjgur",
+    "coordinates": {
+      "lat": 26.9719,
+      "lng": 64.0946
+    },
+    "postalCodeRange": [
+      "93000",
+      "93099"
+    ],
+    "bounds": {
+      "minLat": 26.92,
+      "maxLat": 27.03,
+      "minLng": 64.04,
+      "maxLng": 64.15
+    }
+  },
+  {
+    "id": "dera-allah-yar",
+    "name": "Dera Allah Yar",
+    "urduName": "ڈیرہ اللہ یار",
+    "provinceId": "balochistan",
+    "division": "Nasirabad Division",
+    "district": "Jaffarabad",
+    "coordinates": {
+      "lat": 28.3735,
+      "lng": 68.3508
+    },
+    "postalCodeRange": [
+      "80500",
+      "80550"
+    ],
+    "bounds": {
+      "minLat": 28.32,
+      "maxLat": 28.43,
+      "minLng": 68.3,
+      "maxLng": 68.4
+    }
+  },
+  {
+    "id": "usta-mohammad",
+    "name": "Usta Mohammad",
+    "urduName": "اوستہ محمد",
+    "provinceId": "balochistan",
+    "division": "Nasirabad Division",
+    "district": "Usta Muhammad",
+    "coordinates": {
+      "lat": 28.1772,
+      "lng": 68.0437
+    },
+    "postalCodeRange": [
+      "80300",
+      "80350"
+    ],
+    "bounds": {
+      "minLat": 28.12,
+      "maxLat": 28.23,
+      "minLng": 67.99,
+      "maxLng": 68.1
+    }
+  },
+  {
+    "id": "bela",
+    "name": "Bela",
+    "urduName": "بیلہ",
+    "provinceId": "balochistan",
+    "division": "Kalat Division",
+    "district": "Lasbela",
+    "coordinates": {
+      "lat": 26.2271,
+      "lng": 66.3111
+    },
+    "postalCodeRange": [
+      "90050",
+      "90099"
+    ],
+    "bounds": {
+      "minLat": 26.17,
+      "maxLat": 26.28,
+      "minLng": 66.26,
+      "maxLng": 66.37
+    }
+  },
+  {
+    "id": "pasni",
+    "name": "Pasni",
+    "urduName": "پسنی",
+    "provinceId": "balochistan",
+    "division": "Makran Division",
+    "district": "Gwadar",
+    "coordinates": {
+      "lat": 25.2631,
+      "lng": 63.471
+    },
+    "postalCodeRange": [
+      "91300",
+      "91350"
+    ],
+    "bounds": {
+      "minLat": 25.21,
+      "maxLat": 25.32,
+      "minLng": 63.42,
+      "maxLng": 63.53
+    }
   }
 ]

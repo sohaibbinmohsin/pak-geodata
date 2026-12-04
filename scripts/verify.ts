@@ -453,7 +453,7 @@ export async function verifyAllData(
       console.log(`  Areas:     ${areas.length}`);
       if (shouldCheckPackages) {
         console.log(
-          '✔ Multi-package parity gate PASSED across master, NPM, PyPI, Go, Dart, and PHP (7 provinces, 79 cities, 3953 areas).'
+          `✔ Multi-package parity gate PASSED across master, NPM, PyPI, Go, Dart, and PHP (${provinces.length} provinces, ${cities.length} cities, ${areas.length} areas).`
         );
       }
     } else {
@@ -584,7 +584,7 @@ export function verifyMultiPackageParity(
 
   const EXPECTED: EntityCounts = {
     provinces: 7,
-    cities: 79,
+    cities: 136,
     areas: 3953
   };
 

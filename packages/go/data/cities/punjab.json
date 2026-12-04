@@ -812,5 +812,467 @@
       "minLng": 74.07,
       "maxLng": 74.17
     }
+  },
+  {
+    "id": "murree",
+    "name": "Murree",
+    "urduName": "مری",
+    "provinceId": "punjab",
+    "division": "Rawalpindi Division",
+    "district": "Murree",
+    "coordinates": {
+      "lat": 33.907,
+      "lng": 73.3943
+    },
+    "postalCodeRange": [
+      "47150",
+      "47249"
+    ],
+    "bounds": {
+      "minLat": 33.86,
+      "maxLat": 33.96,
+      "minLng": 73.34,
+      "maxLng": 73.45
+    }
+  },
+  {
+    "id": "narowal",
+    "name": "Narowal",
+    "urduName": "نارووال",
+    "provinceId": "punjab",
+    "division": "Gujranwala Division",
+    "district": "Narowal",
+    "coordinates": {
+      "lat": 32.1014,
+      "lng": 74.873
+    },
+    "postalCodeRange": [
+      "51600",
+      "51799"
+    ],
+    "bounds": {
+      "minLat": 32.05,
+      "maxLat": 32.15,
+      "minLng": 74.82,
+      "maxLng": 74.93
+    }
+  },
+  {
+    "id": "kharian",
+    "name": "Kharian",
+    "urduName": "کھاریاں",
+    "provinceId": "punjab",
+    "division": "Gujranwala Division",
+    "district": "Gujrat",
+    "coordinates": {
+      "lat": 32.811,
+      "lng": 73.865
+    },
+    "postalCodeRange": [
+      "50090",
+      "50149"
+    ],
+    "bounds": {
+      "minLat": 32.76,
+      "maxLat": 32.86,
+      "minLng": 73.81,
+      "maxLng": 73.92
+    }
+  },
+  {
+    "id": "sadiqabad",
+    "name": "Sadiqabad",
+    "urduName": "صادق آباد",
+    "provinceId": "punjab",
+    "division": "Bahawalpur Division",
+    "district": "Rahim Yar Khan",
+    "coordinates": {
+      "lat": 28.3062,
+      "lng": 70.1307
+    },
+    "postalCodeRange": [
+      "64350",
+      "64399"
+    ],
+    "bounds": {
+      "minLat": 28.25,
+      "maxLat": 28.36,
+      "minLng": 70.08,
+      "maxLng": 70.19
+    }
+  },
+  {
+    "id": "kamra",
+    "name": "Kamra",
+    "urduName": "کامرہ",
+    "provinceId": "punjab",
+    "division": "Rawalpindi Division",
+    "district": "Attock",
+    "coordinates": {
+      "lat": 33.8669,
+      "lng": 72.4008
+    },
+    "postalCodeRange": [
+      "43570",
+      "43599"
+    ],
+    "bounds": {
+      "minLat": 33.82,
+      "maxLat": 33.92,
+      "minLng": 72.35,
+      "maxLng": 72.46
+    }
+  },
+  {
+    "id": "mianwali",
+    "name": "Mianwali",
+    "urduName": "میانوالی",
+    "provinceId": "punjab",
+    "division": "Sargodha Division",
+    "district": "Mianwali",
+    "coordinates": {
+      "lat": 32.5839,
+      "lng": 71.537
+    },
+    "postalCodeRange": [
+      "42200",
+      "42299"
+    ],
+    "bounds": {
+      "minLat": 32.53,
+      "maxLat": 32.64,
+      "minLng": 71.48,
+      "maxLng": 71.59
+    }
+  },
+  {
+    "id": "pakpattan",
+    "name": "Pakpattan",
+    "urduName": "پاکپتن",
+    "provinceId": "punjab",
+    "division": "Sahiwal Division",
+    "district": "Pakpattan",
+    "coordinates": {
+      "lat": 30.3431,
+      "lng": 73.3894
+    },
+    "postalCodeRange": [
+      "57400",
+      "57449"
+    ],
+    "bounds": {
+      "minLat": 30.29,
+      "maxLat": 30.4,
+      "minLng": 73.33,
+      "maxLng": 73.44
+    }
+  },
+  {
+    "id": "toba-tek-singh",
+    "name": "Toba Tek Singh",
+    "urduName": "ٹوبہ ٹیک سنگھ",
+    "provinceId": "punjab",
+    "division": "Faisalabad Division",
+    "district": "Toba Tek Singh",
+    "coordinates": {
+      "lat": 30.9709,
+      "lng": 72.4826
+    },
+    "postalCodeRange": [
+      "36050",
+      "36099"
+    ],
+    "bounds": {
+      "minLat": 30.92,
+      "maxLat": 31.02,
+      "minLng": 72.43,
+      "maxLng": 72.54
+    }
+  },
+  {
+    "id": "layyah",
+    "name": "Layyah",
+    "urduName": "لیہ",
+    "provinceId": "punjab",
+    "division": "Dera Ghazi Khan Division",
+    "district": "Layyah",
+    "coordinates": {
+      "lat": 30.9613,
+      "lng": 70.9428
+    },
+    "postalCodeRange": [
+      "31200",
+      "31299"
+    ],
+    "bounds": {
+      "minLat": 30.91,
+      "maxLat": 31.01,
+      "minLng": 70.89,
+      "maxLng": 71.0
+    }
+  },
+  {
+    "id": "lodhran",
+    "name": "Lodhran",
+    "urduName": "لودھراں",
+    "provinceId": "punjab",
+    "division": "Multan Division",
+    "district": "Lodhran",
+    "coordinates": {
+      "lat": 29.5339,
+      "lng": 71.6324
+    },
+    "postalCodeRange": [
+      "59320",
+      "59399"
+    ],
+    "bounds": {
+      "minLat": 29.48,
+      "maxLat": 29.59,
+      "minLng": 71.58,
+      "maxLng": 71.69
+    }
+  },
+  {
+    "id": "bhakkar",
+    "name": "Bhakkar",
+    "urduName": "بھکر",
+    "provinceId": "punjab",
+    "division": "Sargodha Division",
+    "district": "Bhakkar",
+    "coordinates": {
+      "lat": 31.6253,
+      "lng": 71.0657
+    },
+    "postalCodeRange": [
+      "30000",
+      "30099"
+    ],
+    "bounds": {
+      "minLat": 31.57,
+      "maxLat": 31.68,
+      "minLng": 71.01,
+      "maxLng": 71.12
+    }
+  },
+  {
+    "id": "rajanpur",
+    "name": "Rajanpur",
+    "urduName": "راجن پور",
+    "provinceId": "punjab",
+    "division": "Dera Ghazi Khan Division",
+    "district": "Rajanpur",
+    "coordinates": {
+      "lat": 29.1041,
+      "lng": 70.3297
+    },
+    "postalCodeRange": [
+      "33500",
+      "33599"
+    ],
+    "bounds": {
+      "minLat": 29.05,
+      "maxLat": 29.16,
+      "minLng": 70.27,
+      "maxLng": 70.38
+    }
+  },
+  {
+    "id": "khushab",
+    "name": "Khushab",
+    "urduName": "خوشاب",
+    "provinceId": "punjab",
+    "division": "Sargodha Division",
+    "district": "Khushab",
+    "coordinates": {
+      "lat": 32.2967,
+      "lng": 72.3525
+    },
+    "postalCodeRange": [
+      "41000",
+      "41099"
+    ],
+    "bounds": {
+      "minLat": 32.24,
+      "maxLat": 32.35,
+      "minLng": 72.3,
+      "maxLng": 72.41
+    }
+  },
+  {
+    "id": "nankana-sahib",
+    "name": "Nankana Sahib",
+    "urduName": "ننکانہ صاحب",
+    "provinceId": "punjab",
+    "division": "Lahore Division",
+    "district": "Nankana Sahib",
+    "coordinates": {
+      "lat": 31.4492,
+      "lng": 73.7065
+    },
+    "postalCodeRange": [
+      "39100",
+      "39199"
+    ],
+    "bounds": {
+      "minLat": 31.4,
+      "maxLat": 31.5,
+      "minLng": 73.65,
+      "maxLng": 73.76
+    }
+  },
+  {
+    "id": "burewala",
+    "name": "Burewala",
+    "urduName": "بورے والا",
+    "provinceId": "punjab",
+    "division": "Multan Division",
+    "district": "Vehari",
+    "coordinates": {
+      "lat": 30.1667,
+      "lng": 72.65
+    },
+    "postalCodeRange": [
+      "61010",
+      "61049"
+    ],
+    "bounds": {
+      "minLat": 30.11,
+      "maxLat": 30.22,
+      "minLng": 72.6,
+      "maxLng": 72.71
+    }
+  },
+  {
+    "id": "kamoke",
+    "name": "Kamoke",
+    "urduName": "کامونکی",
+    "provinceId": "punjab",
+    "division": "Gujranwala Division",
+    "district": "Gujranwala",
+    "coordinates": {
+      "lat": 31.9765,
+      "lng": 74.222
+    },
+    "postalCodeRange": [
+      "52470",
+      "52499"
+    ],
+    "bounds": {
+      "minLat": 31.92,
+      "maxLat": 32.03,
+      "minLng": 74.17,
+      "maxLng": 74.28
+    }
+  },
+  {
+    "id": "arifwala",
+    "name": "Arifwala",
+    "urduName": "عارف والا",
+    "provinceId": "punjab",
+    "division": "Sahiwal Division",
+    "district": "Pakpattan",
+    "coordinates": {
+      "lat": 30.2906,
+      "lng": 73.0658
+    },
+    "postalCodeRange": [
+      "57450",
+      "57499"
+    ],
+    "bounds": {
+      "minLat": 30.24,
+      "maxLat": 30.34,
+      "minLng": 73.01,
+      "maxLng": 73.12
+    }
+  },
+  {
+    "id": "pattoki",
+    "name": "Pattoki",
+    "urduName": "پتوکی",
+    "provinceId": "punjab",
+    "division": "Lahore Division",
+    "district": "Kasur",
+    "coordinates": {
+      "lat": 31.0214,
+      "lng": 73.8528
+    },
+    "postalCodeRange": [
+      "55300",
+      "55349"
+    ],
+    "bounds": {
+      "minLat": 30.97,
+      "maxLat": 31.07,
+      "minLng": 73.8,
+      "maxLng": 73.91
+    }
+  },
+  {
+    "id": "chichawatni",
+    "name": "Chichawatni",
+    "urduName": "چیچہ وطنی",
+    "provinceId": "punjab",
+    "division": "Sahiwal Division",
+    "district": "Sahiwal",
+    "coordinates": {
+      "lat": 30.5333,
+      "lng": 72.6917
+    },
+    "postalCodeRange": [
+      "57200",
+      "57249"
+    ],
+    "bounds": {
+      "minLat": 30.48,
+      "maxLat": 30.59,
+      "minLng": 72.64,
+      "maxLng": 72.75
+    }
+  },
+  {
+    "id": "hasilpur",
+    "name": "Hasilpur",
+    "urduName": "حاصل پور",
+    "provinceId": "punjab",
+    "division": "Bahawalpur Division",
+    "district": "Bahawalpur",
+    "coordinates": {
+      "lat": 29.6967,
+      "lng": 72.5542
+    },
+    "postalCodeRange": [
+      "63000",
+      "63049"
+    ],
+    "bounds": {
+      "minLat": 29.64,
+      "maxLat": 29.75,
+      "minLng": 72.5,
+      "maxLng": 72.61
+    }
+  },
+  {
+    "id": "mian-channu",
+    "name": "Mian Channu",
+    "urduName": "میاں چنوں",
+    "provinceId": "punjab",
+    "division": "Multan Division",
+    "district": "Khanewal",
+    "coordinates": {
+      "lat": 30.4407,
+      "lng": 72.3568
+    },
+    "postalCodeRange": [
+      "58000",
+      "58049"
+    ],
+    "bounds": {
+      "minLat": 30.39,
+      "maxLat": 30.49,
+      "minLng": 72.3,
+      "maxLng": 72.41
+    }
   }
 ]

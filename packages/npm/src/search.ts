@@ -64,6 +64,21 @@ export const CITY_COLLOQUIAL_ALIASES: Record<string, string[]> = {
   gilgit: ['gil'],
   muzaffarabad: ['mzd'],
   mirpur: ['mpr'],
+  'rahim-yar-khan': ['ryk'],
+  'dera-ghazi-khan': ['dg khan', 'dgk'],
+  'dera-ismail-khan': ['di khan', 'dik'],
+  mingora: ['swat', 'mingora swat'],
+  'wah-cantt': ['wah', 'wah cantonment'],
+  nawabshah: ['shaheed benazirabad', 'sba'],
+  'toba-tek-singh': ['tts', 'toba'],
+  'mandi-bahauddin': ['mbdin'],
+  'mirpur-khas': ['mpk'],
+  sheikhupura: ['skp'],
+  'dera-murad-jamali': ['dmj'],
+  'dera-allah-yar': ['day'],
+  murree: ['malka-e-kohsar', 'queen of hills'],
+  topi: ['topi swabi', 'giki'],
+  'karimabad-hunza': ['hunza'],
 };
 
 function createNormalizedCandidate(area: PakistanArea): NormalizedCandidate {

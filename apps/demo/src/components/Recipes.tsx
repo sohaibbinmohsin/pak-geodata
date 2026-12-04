@@ -326,7 +326,7 @@ export function buildOrderPayload(areaItem: PakLocationItem) {
       },
     ],
     benchmark: '< 5 KB bundle',
-    codeSnippet: `// Subpath import: Loads ONLY 7 provinces and 79 cities (< 5 KB gzipped)
+    codeSnippet: `// Subpath import: Loads ONLY 7 provinces and 136 cities (< 5 KB gzipped)
 // Does NOT bundle 812 area boundary datasets into client initial entry point
 import {
   getProvincesAsLocationItems,
@@ -347,7 +347,7 @@ async function loadCityAreas(citySlug: string) {
     renderCode: () => (
       <>
         <div className="text-neutral-500 italic">
-          // Subpath import: Loads ONLY 7 provinces and 79 cities (&lt; 5 KB gzipped)
+          // Subpath import: Loads ONLY 7 provinces and 136 cities (&lt; 5 KB gzipped)
         </div>
         <div className="text-neutral-500 italic">
           // Does NOT bundle 812 area boundary datasets into client initial entry point

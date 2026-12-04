@@ -196,5 +196,247 @@
       "minLng": 73.15,
       "maxLng": 73.26
     }
+  },
+  {
+    "id": "bannu",
+    "name": "Bannu",
+    "urduName": "بنوں",
+    "provinceId": "kpk",
+    "division": "Bannu Division",
+    "district": "Bannu",
+    "coordinates": {
+      "lat": 32.9861,
+      "lng": 70.6042
+    },
+    "postalCodeRange": [
+      "28100",
+      "28199"
+    ],
+    "bounds": {
+      "minLat": 32.93,
+      "maxLat": 33.04,
+      "minLng": 70.55,
+      "maxLng": 70.66
+    }
+  },
+  {
+    "id": "charsadda",
+    "name": "Charsadda",
+    "urduName": "چارسدہ",
+    "provinceId": "kpk",
+    "division": "Peshawar Division",
+    "district": "Charsadda",
+    "coordinates": {
+      "lat": 34.1495,
+      "lng": 71.7428
+    },
+    "postalCodeRange": [
+      "24420",
+      "24499"
+    ],
+    "bounds": {
+      "minLat": 34.1,
+      "maxLat": 34.2,
+      "minLng": 71.69,
+      "maxLng": 71.8
+    }
+  },
+  {
+    "id": "haripur",
+    "name": "Haripur",
+    "urduName": "ہری پور",
+    "provinceId": "kpk",
+    "division": "Hazara Division",
+    "district": "Haripur",
+    "coordinates": {
+      "lat": 33.9946,
+      "lng": 72.9341
+    },
+    "postalCodeRange": [
+      "22620",
+      "22699"
+    ],
+    "bounds": {
+      "minLat": 33.94,
+      "maxLat": 34.05,
+      "minLng": 72.88,
+      "maxLng": 72.99
+    }
+  },
+  {
+    "id": "chitral",
+    "name": "Chitral",
+    "urduName": "چترال",
+    "provinceId": "kpk",
+    "division": "Malakand Division",
+    "district": "Lower Chitral",
+    "coordinates": {
+      "lat": 35.8518,
+      "lng": 71.7864
+    },
+    "postalCodeRange": [
+      "17200",
+      "17299"
+    ],
+    "bounds": {
+      "minLat": 35.8,
+      "maxLat": 35.91,
+      "minLng": 71.73,
+      "maxLng": 71.84
+    }
+  },
+  {
+    "id": "topi",
+    "name": "Topi",
+    "urduName": "ٹوپی",
+    "provinceId": "kpk",
+    "division": "Mardan Division",
+    "district": "Swabi",
+    "coordinates": {
+      "lat": 34.0704,
+      "lng": 72.6236
+    },
+    "postalCodeRange": [
+      "23460",
+      "23479"
+    ],
+    "bounds": {
+      "minLat": 34.02,
+      "maxLat": 34.12,
+      "minLng": 72.57,
+      "maxLng": 72.68
+    }
+  },
+  {
+    "id": "timergara",
+    "name": "Timergara",
+    "urduName": "تیمرگرہ",
+    "provinceId": "kpk",
+    "division": "Malakand Division",
+    "district": "Lower Dir",
+    "coordinates": {
+      "lat": 34.8281,
+      "lng": 71.8408
+    },
+    "postalCodeRange": [
+      "18300",
+      "18399"
+    ],
+    "bounds": {
+      "minLat": 34.78,
+      "maxLat": 34.88,
+      "minLng": 71.79,
+      "maxLng": 71.9
+    }
+  },
+  {
+    "id": "karak",
+    "name": "Karak",
+    "urduName": "کرک",
+    "provinceId": "kpk",
+    "division": "Kohat Division",
+    "district": "Karak",
+    "coordinates": {
+      "lat": 33.1163,
+      "lng": 71.0935
+    },
+    "postalCodeRange": [
+      "27200",
+      "27299"
+    ],
+    "bounds": {
+      "minLat": 33.06,
+      "maxLat": 33.17,
+      "minLng": 71.04,
+      "maxLng": 71.15
+    }
+  },
+  {
+    "id": "lakki-marwat",
+    "name": "Lakki Marwat",
+    "urduName": "لکی مروت",
+    "provinceId": "kpk",
+    "division": "Bannu Division",
+    "district": "Lakki Marwat",
+    "coordinates": {
+      "lat": 32.6079,
+      "lng": 70.9114
+    },
+    "postalCodeRange": [
+      "28420",
+      "28519"
+    ],
+    "bounds": {
+      "minLat": 32.56,
+      "maxLat": 32.66,
+      "minLng": 70.86,
+      "maxLng": 70.97
+    }
+  },
+  {
+    "id": "tank",
+    "name": "Tank",
+    "urduName": "ٹانک",
+    "provinceId": "kpk",
+    "division": "Dera Ismail Khan Division",
+    "district": "Tank",
+    "coordinates": {
+      "lat": 32.217,
+      "lng": 70.3832
+    },
+    "postalCodeRange": [
+      "29400",
+      "29449"
+    ],
+    "bounds": {
+      "minLat": 32.16,
+      "maxLat": 32.27,
+      "minLng": 70.33,
+      "maxLng": 70.44
+    }
+  },
+  {
+    "id": "buner",
+    "name": "Buner",
+    "urduName": "بونیر",
+    "provinceId": "kpk",
+    "division": "Malakand Division",
+    "district": "Buner",
+    "coordinates": {
+      "lat": 34.5117,
+      "lng": 72.4847
+    },
+    "postalCodeRange": [
+      "19290",
+      "19350"
+    ],
+    "bounds": {
+      "minLat": 34.46,
+      "maxLat": 34.57,
+      "minLng": 72.43,
+      "maxLng": 72.54
+    }
+  },
+  {
+    "id": "battagram",
+    "name": "Battagram",
+    "urduName": "بٹگرام",
+    "provinceId": "kpk",
+    "division": "Hazara Division",
+    "district": "Battagram",
+    "coordinates": {
+      "lat": 34.6772,
+      "lng": 73.0233
+    },
+    "postalCodeRange": [
+      "21040",
+      "21099"
+    ],
+    "bounds": {
+      "minLat": 34.63,
+      "maxLat": 34.73,
+      "minLng": 72.97,
+      "maxLng": 73.08
+    }
   }
 ]

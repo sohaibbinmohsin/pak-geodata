@@ -16,7 +16,7 @@ Explore the [Interactive Live Demo](https://geodata.themohsinproject.org/) to te
 ## Features
 
 - ⚡ **Zero Runtime Dependencies**: Pure PHP standard library implementation (requires only PHP 8.1+ and `ext-mbstring`). No external Composer runtime dependencies.
-- 🚀 **OPcache Architecture**: 7 provinces, 79 cities, and 3,953 areas pre-compiled into native PHP return arrays (`Data/Provinces.php`, `Data/Cities.php`, `Data/Areas.php`). When OPcache is enabled (default in production PHP-FPM / Octane / Swoole), datasets reside directly in shared memory (`SHM`) with zero filesystem I/O and zero JSON parsing overhead.
+- 🚀 **OPcache Architecture**: 7 provinces, 136 cities, and 3,953 areas pre-compiled into native PHP return arrays (`Data/Provinces.php`, `Data/Cities.php`, `Data/Areas.php`). When OPcache is enabled (default in production PHP-FPM / Octane / Swoole), datasets reside directly in shared memory (`SHM`) with zero filesystem I/O and zero JSON parsing overhead.
 - 📦 **100% Offline & Instant Cold-Start**: Perform spatial radius checks, multi-script searches, and postal code lookups in microseconds with zero network calls.
 - 🎯 **Strict Geofencing**: All coordinates strictly verified within Pakistan's geographical bounding box (`23.5 <= lat <= 37.1`, `60.8 <= lng <= 77.8`) and verified city district boundaries.
 - 🏷️ **Canonical Slugs**: Standardized `<city-slug>-<area-slug>` identifiers (e.g. `lahore-dha-phase-5`, `karachi-clifton-block-2`).
@@ -31,8 +31,8 @@ Explore the [Interactive Live Demo](https://geodata.themohsinproject.org/) to te
 | Level | Count | Coverage | Key Details |
 | :--- | :--- | :--- | :--- |
 | **Provinces & Territories** | **7** | 100% of Pakistan | Punjab, Sindh, KPK, Balochistan, Islamabad (ICT), AJK, Gilgit-Baltistan |
-| **Verified Cities** | **79** | 100% Coverage | Centroids, bounding boxes, administrative divisions, postal code ranges |
-| **Verified Areas** | **3,953** | All 79 Cities | Neighborhoods, sectors, housing schemes, commercial centers |
+| **Verified Cities** | **136** | National Coverage | Centroids, bounding boxes, administrative divisions, postal code ranges |
+| **Verified Areas** | **3,953** | 79 Major Cities | Neighborhoods, sectors, housing schemes, commercial centers |
 
 ---
 
@@ -303,7 +303,7 @@ All methods are static on `PakGeoData\PakGeoData`:
 | :--- | :--- | :--- |
 | `getAllProvinces()` | `array<Province>` | Returns all 7 verified provinces and administrative territories |
 | `getProvinceById(string $id)` | `?Province` | Finds province by unique slug (case-insensitive) |
-| `getAllCities()` | `array<City>` | Returns all 79 verified cities |
+| `getAllCities()` | `array<City>` | Returns all 136 verified cities |
 | `getCityById(string $id)` | `?City` | Finds city by unique slug (case-insensitive) |
 | `getCitiesByProvince(string $provinceId)` | `array<City>` | Returns all cities within a province |
 | `getAllAreas()` | `array<Area>` | Returns all 3,953 verified areas across Pakistan |
@@ -325,7 +325,7 @@ In traditional PHP applications, reading large JSON files on every request incur
 2. `json_decode()` consumes CPU cycles and transient memory allocation.
 
 `pak-geodata` solves this through code-generated native PHP return arrays (`src/Data/Provinces.php`, `src/Data/Cities.php`, `src/Data/Areas.php`). When OPcache is enabled:
-- The compiled PHP bytecode of all 3,953 areas, 79 cities, and 7 provinces is loaded once into shared memory (`SHM`).
+- The compiled PHP bytecode of all 3,953 areas, 136 cities, and 7 provinces is loaded once into shared memory (`SHM`).
 - Successive web requests share the pre-allocated memory structures with zero re-parsing.
 - Static lookup dictionaries are constructed lazily on first access and cached statically for the lifetime of worker processes in long-running runtimes (Laravel Octane, Swoole, RoadRunner, FrankenPHP).
 

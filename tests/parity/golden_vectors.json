@@ -4,7 +4,7 @@
   "description": "Cross-language golden test vectors for pak-geodata parity verification across TypeScript, Python, Go, and Dart.",
   "datasetCounts": {
     "provinces": 7,
-    "cities": 79,
+    "cities": 136,
     "areas": 3953
   },
   "postalCodeLookups": [
@@ -101,6 +101,30 @@
     {
       "alias": "pindi",
       "expectedCityId": "rawalpindi"
+    },
+    {
+      "alias": "ryk",
+      "expectedCityId": "rahim-yar-khan"
+    },
+    {
+      "alias": "dg khan",
+      "expectedCityId": "dera-ghazi-khan"
+    },
+    {
+      "alias": "di khan",
+      "expectedCityId": "dera-ismail-khan"
+    },
+    {
+      "alias": "swat",
+      "expectedCityId": "mingora"
+    },
+    {
+      "alias": "wah",
+      "expectedCityId": "wah-cantt"
+    },
+    {
+      "alias": "shaheed benazirabad",
+      "expectedCityId": "nawabshah"
     }
   ]
 }

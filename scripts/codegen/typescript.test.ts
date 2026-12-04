@@ -11,7 +11,7 @@ test('generateTypeScriptData emits provinces, cities, and city area files', asyn
 
   const result = await generateTypeScriptData(dataDir, tempOutDir, {});
   assert.equal(result.provincesCount, 7);
-  assert.equal(result.citiesCount, 79);
+  assert.equal(result.citiesCount, 136);
   assert.equal(result.areasCount, 3953);
 
   assert.ok(existsSync(resolve(tempOutDir, 'data/provinces.ts')));
