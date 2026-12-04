@@ -7121,6 +7121,15 @@ export const institutions: readonly PakistanInstitution[] = [
         "aliases": [
           "Riphah Faisalabad"
         ]
+      },
+      {
+        "id": "riphah-sahiwal",
+        "name": "Sahiwal Campus",
+        "cityId": "sahiwal",
+        "provinceId": "punjab",
+        "aliases": [
+          "Riphah Sahiwal"
+        ]
       }
     ]
   },

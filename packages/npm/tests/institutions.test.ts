@@ -270,5 +270,33 @@ test('includes all 23 v0.12.1 institutions and expanded branches', () => {
   assert.ok(
     getBranchesByInstitution('nust').some((b) => b.id === 'nust-nowshera-mce')
   );
+  assert.ok(
+    getBranchesByInstitution('riphah').some(
+      (b) => b.id === 'riphah-sahiwal' && b.cityId === 'sahiwal' && b.provinceId === 'punjab'
+    )
+  );
+});
+
+test('searchInstitutions Tier 10 token-level fuzzy fallback handles multi-word typos and rejects gibberish', () => {
+  assert.equal(searchInstitutions('sindh madarsatui islam university')[0]?.id, 'smiu');
+  assert.equal(searchInstitutions('lahor gramar')[0]?.id, 'lahore-grammar-school');
+  assert.equal(searchInstitutions('beconhouse defense')[0]?.id, 'beaconhouse-school-system');
+  assert.equal(searchInstitutions('riphah sahiwal')[0]?.id, 'riphah');
+  assert.equal(searchInstitutions('riphah sahiwl')[0]?.id, 'riphah');
+  assert.equal(searchInstitutions('bcp defnse')[0]?.id, 'beaconhouse-college-programme');
+
+  const beconhouseGulberg = searchInstitutions('beconhouse gulberg');
+  assert.ok(beconhouseGulberg.some((i) => i.id === 'beaconhouse-school-system'));
+  assert.ok(beconhouseGulberg.some((i) => i.id === 'beaconhouse-college-programme'));
+
+  // Category filter composes with Tier 10
+  const bssGulberg = searchInstitutions('beconhouse gulberg', { category: 'school' });
+  assert.equal(bssGulberg[0]?.id, 'beaconhouse-school-system');
+
+  // Gibberish guardrails: must return empty
+  assert.deepEqual(searchInstitutions('foo bar baz'), []);
+  assert.deepEqual(searchInstitutions('fghjk qwert'), []);
+  assert.deepEqual(searchInstitutions('lahore xxxxxxxx'), []);
+  assert.deepEqual(searchInstitutions('qx zzzzzz'), []);
 });
 

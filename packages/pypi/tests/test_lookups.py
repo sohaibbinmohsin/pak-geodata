@@ -520,6 +520,30 @@ class TestPakGeodata(unittest.TestCase):
         self.assertTrue(any(i.id == "kiu" for i in get_institutions_by_province("gilgit-baltistan")))
         self.assertEqual(search_institutions(""), [])
 
+        # Riphah Sahiwal Campus & Tier 10 token-level fuzzy multi-word typos
+        riphah_branches = get_branches_by_institution("riphah")
+        self.assertTrue(
+            any(b.id == "riphah-sahiwal" and b.city_id == "sahiwal" for b in riphah_branches)
+        )
+        self.assertEqual(
+            search_institutions("sindh madarsatui islam university")[0].id, "smiu"
+        )
+        self.assertEqual(
+            search_institutions("lahor gramar")[0].id, "lahore-grammar-school"
+        )
+        self.assertEqual(
+            search_institutions("beconhouse defense")[0].id, "beaconhouse-school-system"
+        )
+        self.assertEqual(search_institutions("riphah sahiwl")[0].id, "riphah")
+        self.assertTrue(
+            any(
+                i.id == "beaconhouse-school-system"
+                for i in search_institutions("beconhouse gulberg")
+            )
+        )
+        self.assertEqual(search_institutions("foo bar baz"), [])
+        self.assertEqual(search_institutions("lahore xxxxxxxx"), [])
+
 
 if __name__ == "__main__":
     unittest.main()

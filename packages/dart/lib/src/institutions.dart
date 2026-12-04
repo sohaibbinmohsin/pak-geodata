@@ -50,6 +50,36 @@ final Map<String, List<PakistanInstitution>> _institutionsByProvince = () {
   return map.map((k, v) => MapEntry(k, List<PakistanInstitution>.unmodifiable(v)));
 }();
 
+final Map<String, ({Set<String> instSet, List<String> instList, Set<String> allSet, List<String> allList})>
+    _institutionTokensById = () {
+  final map = <String, ({Set<String> instSet, List<String> instList, Set<String> allSet, List<String> allList})>{};
+  for (final inst in pakistanInstitutions) {
+    final instSet = <String>{
+      ..._tokenize(_normalizeQuery(inst.id)),
+      ..._tokenize(_normalizeQuery(inst.name)),
+      for (final a in inst.aliases) ..._tokenize(_normalizeQuery(a)),
+    };
+    final allSet = <String>{
+      ...instSet,
+      if (inst.cityId != null && inst.cityId!.isNotEmpty)
+        ..._tokenize(_normalizeQuery(inst.cityId!)),
+      for (final b in inst.branches) ...[
+        ..._tokenize(_normalizeQuery(b.id)),
+        ..._tokenize(_normalizeQuery(b.name)),
+        ..._tokenize(_normalizeQuery(b.cityId)),
+        for (final a in b.aliases) ..._tokenize(_normalizeQuery(a)),
+      ],
+    };
+    map[inst.id.toLowerCase()] = (
+      instSet: instSet,
+      instList: instSet.toList(growable: false),
+      allSet: allSet,
+      allList: allSet.toList(growable: false),
+    );
+  }
+  return map;
+}();
+
 String _normalizeQuery(String text) =>
     text.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
 
@@ -57,6 +87,13 @@ List<String> _tokenize(String text) => text
     .split(RegExp(r'[^a-z0-9]+'))
     .where((t) => t.isNotEmpty)
     .toList(growable: false);
+
+int _tokenMaxDist(int len) {
+  if (len <= 3) return 0;
+  if (len <= 5) return 1;
+  if (len <= 8) return 2;
+  return 3;
+}
 
 int _levenshtein(String a, String b) {
   final m = a.length;
@@ -85,6 +122,59 @@ int _levenshtein(String a, String b) {
   }
 
   return prev[n];
+}
+
+int _matchTokensFuzzy(
+  List<String> qTokens,
+  Set<String> candTokenSet,
+  List<String> candTokens,
+) {
+  var totalPenalty = 0;
+  var cleanMatches = 0;
+
+  for (final qTok in qTokens) {
+    int bestDist;
+    if (candTokenSet.contains(qTok)) {
+      bestDist = 0;
+    } else {
+      var prefixMatch = false;
+      for (final cTok in candTokens) {
+        if (cTok.startsWith(qTok)) {
+          prefixMatch = true;
+          break;
+        }
+      }
+      if (prefixMatch) {
+        bestDist = 0;
+      } else {
+        final qLen = qTok.length;
+        final maxDist = _tokenMaxDist(qLen);
+        if (maxDist == 0) return -1;
+        bestDist = maxDist + 1;
+        for (final cTok in candTokens) {
+          if ((cTok.length - qLen).abs() > maxDist) continue;
+          final dist = _levenshtein(qTok, cTok);
+          if (dist < bestDist) {
+            bestDist = dist;
+            if (bestDist == 1) break;
+          }
+        }
+        if (bestDist > maxDist) return -1;
+      }
+    }
+
+    totalPenalty += bestDist;
+    if (bestDist <= 1) {
+      cleanMatches += 1;
+    }
+  }
+
+  final requiredClean = (qTokens.length + 1) ~/ 2;
+  if (cleanMatches < requiredClean) {
+    return -1;
+  }
+
+  return totalPenalty;
 }
 
 int _scoreInstitution(PakistanInstitution inst, String q, List<String> qTokens) {
@@ -191,6 +281,27 @@ int _scoreInstitution(PakistanInstitution inst, String q, List<String> qTokens) 
     }
     if (minDist <= maxDist) {
       score = 55 - minDist * 10;
+    }
+  }
+
+  // Tier 10: Token-level fuzzy fallback for multi-word queries
+  if (score == 0 && qTokens.length >= 2) {
+    final idx = _institutionTokensById[inst.id.toLowerCase()];
+    if (idx != null) {
+      final instPenalty = _matchTokensFuzzy(qTokens, idx.instSet, idx.instList);
+      if (instPenalty >= 0) {
+        final s = 32 - instPenalty * 3;
+        final clamped = s > 1 ? s : 1;
+        if (clamped > score) score = clamped;
+      }
+      if (instPenalty != 0) {
+        final allPenalty = _matchTokensFuzzy(qTokens, idx.allSet, idx.allList);
+        if (allPenalty >= 0) {
+          final s = 30 - allPenalty * 3;
+          final clamped = s > 1 ? s : 1;
+          if (clamped > score) score = clamped;
+        }
+      }
     }
   }
 

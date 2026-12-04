@@ -18,6 +18,9 @@ _institution_by_id: Dict[str, PakistanInstitution] = {}
 _institutions_by_category: Dict[str, List[PakistanInstitution]] = {}
 _institutions_by_city: Dict[str, List[PakistanInstitution]] = {}
 _institutions_by_province: Dict[str, List[PakistanInstitution]] = {}
+_institution_tokens_by_id: Dict[
+    str, Tuple[Set[str], List[str], Set[str], List[str]]
+] = {}
 
 
 def _ensure_loaded() -> None:
@@ -51,7 +54,31 @@ def _ensure_loaded() -> None:
                     branches=branches,
                 )
                 _institutions.append(inst)
-                _institution_by_id[inst.id.lower()] = inst
+                id_key = inst.id.lower()
+                _institution_by_id[id_key] = inst
+
+                inst_set: Set[str] = set()
+                inst_set.update(_tokenize(_normalize_query(inst.id)))
+                inst_set.update(_tokenize(_normalize_query(inst.name)))
+                for alias in inst.aliases:
+                    inst_set.update(_tokenize(_normalize_query(alias)))
+
+                all_set: Set[str] = set(inst_set)
+                if inst.city_id:
+                    all_set.update(_tokenize(_normalize_query(inst.city_id)))
+                for b in branches:
+                    all_set.update(_tokenize(_normalize_query(b.id)))
+                    all_set.update(_tokenize(_normalize_query(b.name)))
+                    all_set.update(_tokenize(_normalize_query(b.city_id)))
+                    for alias in b.aliases:
+                        all_set.update(_tokenize(_normalize_query(alias)))
+
+                _institution_tokens_by_id[id_key] = (
+                    inst_set,
+                    list(inst_set),
+                    all_set,
+                    list(all_set),
+                )
 
                 cat_key = inst.category.lower()
                 _institutions_by_category.setdefault(cat_key, []).append(inst)
@@ -82,6 +109,16 @@ def _tokenize(text: str) -> List[str]:
     return [t for t in re.split(r"[^a-z0-9]+", text) if t]
 
 
+def _token_max_dist(length: int) -> int:
+    if length <= 3:
+        return 0
+    if length <= 5:
+        return 1
+    if length <= 8:
+        return 2
+    return 3
+
+
 def _levenshtein_distance(a: str, b: str) -> int:
     m, n = len(a), len(b)
     if m == 0:
@@ -101,6 +138,45 @@ def _levenshtein_distance(a: str, b: str) -> int:
         prev, curr = curr, prev
 
     return prev[n]
+
+
+def _match_tokens_fuzzy(
+    q_tokens: List[str], cand_token_set: Set[str], cand_tokens: List[str]
+) -> int:
+    total_penalty = 0
+    clean_matches = 0
+
+    for q_tok in q_tokens:
+        if q_tok in cand_token_set:
+            best_dist = 0
+        elif any(c_tok.startswith(q_tok) for c_tok in cand_tokens):
+            best_dist = 0
+        else:
+            q_len = len(q_tok)
+            max_dist = _token_max_dist(q_len)
+            if max_dist == 0:
+                return -1
+            best_dist = max_dist + 1
+            for c_tok in cand_tokens:
+                if abs(len(c_tok) - q_len) > max_dist:
+                    continue
+                dist = _levenshtein_distance(q_tok, c_tok)
+                if dist < best_dist:
+                    best_dist = dist
+                    if best_dist == 1:
+                        break
+            if best_dist > max_dist:
+                return -1
+
+        total_penalty += best_dist
+        if best_dist <= 1:
+            clean_matches += 1
+
+    required_clean = (len(q_tokens) + 1) // 2
+    if clean_matches < required_clean:
+        return -1
+
+    return total_penalty
 
 
 def _score_institution(inst: PakistanInstitution, q: str, q_tokens: List[str]) -> int:
@@ -193,6 +269,19 @@ def _score_institution(inst: PakistanInstitution, q: str, q_tokens: List[str]) -
                     break
         if min_dist <= max_dist:
             score = 55 - min_dist * 10
+
+    # Tier 10: Token-level fuzzy fallback for multi-word queries
+    if score == 0 and len(q_tokens) >= 2:
+        idx = _institution_tokens_by_id.get(inst.id.lower())
+        if idx is not None:
+            inst_set, inst_list, all_set, all_list = idx
+            inst_penalty = _match_tokens_fuzzy(q_tokens, inst_set, inst_list)
+            if inst_penalty >= 0:
+                score = max(score, max(1, 32 - inst_penalty * 3))
+            if inst_penalty != 0:
+                all_penalty = _match_tokens_fuzzy(q_tokens, all_set, all_list)
+                if all_penalty >= 0:
+                    score = max(score, max(1, 30 - all_penalty * 3))
 
     return score
 

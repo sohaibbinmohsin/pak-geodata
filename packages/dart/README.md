@@ -40,7 +40,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  pak_geodata: ^0.12.1
+  pak_geodata: ^0.12.2
 ```
 
 Or run:
