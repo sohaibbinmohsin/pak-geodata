@@ -1753,7 +1753,7 @@ return [
         'cityId' => 'islamabad',
         'provinceId' => 'islamabad-ict',
         'aliases' => ['Riphah', 'RIU'],
-        'branches' => [['id' => 'riphah-islamabad', 'name' => 'I-14 Main Campus, Islamabad', 'cityId' => 'islamabad', 'provinceId' => 'islamabad-ict', 'aliases' => ['Riphah Islamabad']], ['id' => 'riphah-rawalpindi', 'name' => 'Al-Mizan Campus, Rawalpindi', 'cityId' => 'rawalpindi', 'provinceId' => 'punjab', 'aliases' => ['Riphah Rawalpindi']], ['id' => 'riphah-lahore', 'name' => 'Lahore Campus', 'cityId' => 'lahore', 'provinceId' => 'punjab', 'aliases' => ['Riphah Lahore']], ['id' => 'riphah-faisalabad', 'name' => 'Faisalabad Campus', 'cityId' => 'faisalabad', 'provinceId' => 'punjab', 'aliases' => ['Riphah Faisalabad']]],
+        'branches' => [['id' => 'riphah-islamabad', 'name' => 'I-14 Main Campus, Islamabad', 'cityId' => 'islamabad', 'provinceId' => 'islamabad-ict', 'aliases' => ['Riphah Islamabad']], ['id' => 'riphah-rawalpindi', 'name' => 'Al-Mizan Campus, Rawalpindi', 'cityId' => 'rawalpindi', 'provinceId' => 'punjab', 'aliases' => ['Riphah Rawalpindi']], ['id' => 'riphah-lahore', 'name' => 'Lahore Campus', 'cityId' => 'lahore', 'provinceId' => 'punjab', 'aliases' => ['Riphah Lahore']], ['id' => 'riphah-faisalabad', 'name' => 'Faisalabad Campus', 'cityId' => 'faisalabad', 'provinceId' => 'punjab', 'aliases' => ['Riphah Faisalabad']], ['id' => 'riphah-sahiwal', 'name' => 'Sahiwal Campus', 'cityId' => 'sahiwal', 'provinceId' => 'punjab', 'aliases' => ['Riphah Sahiwal']]],
     ],
     [
         'id' => 'szabist',

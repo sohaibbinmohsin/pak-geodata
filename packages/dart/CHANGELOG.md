@@ -1,3 +1,8 @@
+## 0.12.2
+
+- Added Tier 10 token-level fuzzy search fallback to `searchInstitutions` across all 5 language packages so multi-word typo queries (e.g. `"sindh madarsatui islam university"`, `"beconhouse gulberg"`, `"beconhouse defense"`, `"lahor gramar"`) resolve accurately while rejecting gibberish.
+- Added Riphah International University Sahiwal Campus (`riphah-sahiwal`, `cityId: "sahiwal"`, `provinceId: "punjab"`), bringing the dataset to 428 institutions and 641 campuses/branches.
+
 ## 0.12.1
 
 - Expanded educational institutions dataset from 405 to 428 verified institutions (69 schools, 75 colleges, 284 universities) and 640 campuses/branches across Pakistan.

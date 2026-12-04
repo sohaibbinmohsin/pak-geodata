@@ -15,14 +15,58 @@ export type {
   PakistanInstitution
 };
 
+interface InstitutionTokenIndex {
+  instSet: Set<string>;
+  instList: string[];
+  allSet: Set<string>;
+  allList: string[];
+}
+
+function normalizeQuery(text: string): string {
+  return text.trim().toLowerCase().replace(/\s+/g, ' ');
+}
+
+function tokenize(text: string): string[] {
+  return text.split(/[^a-z0-9]+/).filter((t) => t.length > 0);
+}
+
 // Pre-indexed lookup maps for O(1) lookups
 const institutionByIdMap = new Map<string, PakistanInstitution>();
 const institutionsByCategoryMap = new Map<string, PakistanInstitution[]>();
 const institutionsByCityMap = new Map<string, PakistanInstitution[]>();
 const institutionsByProvinceMap = new Map<string, PakistanInstitution[]>();
+const institutionTokensByIdMap = new Map<string, InstitutionTokenIndex>();
 
 for (const inst of institutions) {
-  institutionByIdMap.set(inst.id.toLowerCase(), inst);
+  const idKey = inst.id.toLowerCase();
+  institutionByIdMap.set(idKey, inst);
+
+  const instSet = new Set<string>();
+  for (const tok of tokenize(normalizeQuery(inst.id))) instSet.add(tok);
+  for (const tok of tokenize(normalizeQuery(inst.name))) instSet.add(tok);
+  for (const alias of inst.aliases) {
+    for (const tok of tokenize(normalizeQuery(alias))) instSet.add(tok);
+  }
+
+  const allSet = new Set<string>(instSet);
+  if (inst.cityId) {
+    for (const tok of tokenize(normalizeQuery(inst.cityId))) allSet.add(tok);
+  }
+  for (const branch of inst.branches) {
+    for (const tok of tokenize(normalizeQuery(branch.id))) allSet.add(tok);
+    for (const tok of tokenize(normalizeQuery(branch.name))) allSet.add(tok);
+    for (const tok of tokenize(normalizeQuery(branch.cityId))) allSet.add(tok);
+    for (const alias of branch.aliases) {
+      for (const tok of tokenize(normalizeQuery(alias))) allSet.add(tok);
+    }
+  }
+
+  institutionTokensByIdMap.set(idKey, {
+    instSet,
+    instList: Array.from(instSet),
+    allSet,
+    allList: Array.from(allSet)
+  });
 
   const catKey = inst.category.toLowerCase();
   const catList = institutionsByCategoryMap.get(catKey) || [];
@@ -56,12 +100,11 @@ for (const inst of institutions) {
   }
 }
 
-function normalizeQuery(text: string): string {
-  return text.trim().toLowerCase().replace(/\s+/g, ' ');
-}
-
-function tokenize(text: string): string[] {
-  return text.split(/[^a-z0-9]+/).filter((t) => t.length > 0);
+function tokenMaxDist(len: number): number {
+  if (len <= 3) return 0;
+  if (len <= 5) return 1;
+  if (len <= 8) return 2;
+  return 3;
 }
 
 function levenshteinDistance(a: string, b: string): number {
@@ -90,6 +133,59 @@ function levenshteinDistance(a: string, b: string): number {
   }
 
   return prev[n];
+}
+
+function matchTokensFuzzy(
+  qTokens: string[],
+  candTokenSet: ReadonlySet<string>,
+  candTokens: readonly string[]
+): number {
+  let totalPenalty = 0;
+  let cleanMatches = 0;
+
+  for (const qTok of qTokens) {
+    let bestDist: number;
+    if (candTokenSet.has(qTok)) {
+      bestDist = 0;
+    } else {
+      let prefixMatch = false;
+      for (const cTok of candTokens) {
+        if (cTok.startsWith(qTok)) {
+          prefixMatch = true;
+          break;
+        }
+      }
+      if (prefixMatch) {
+        bestDist = 0;
+      } else {
+        const qLen = qTok.length;
+        const maxDist = tokenMaxDist(qLen);
+        if (maxDist === 0) return -1;
+        bestDist = maxDist + 1;
+        for (const cTok of candTokens) {
+          if (Math.abs(cTok.length - qLen) > maxDist) continue;
+          const dist = levenshteinDistance(qTok, cTok);
+          if (dist < bestDist) {
+            bestDist = dist;
+            if (bestDist === 1) break;
+          }
+        }
+        if (bestDist > maxDist) return -1;
+      }
+    }
+
+    totalPenalty += bestDist;
+    if (bestDist <= 1) {
+      cleanMatches += 1;
+    }
+  }
+
+  const requiredClean = Math.floor((qTokens.length + 1) / 2);
+  if (cleanMatches < requiredClean) {
+    return -1;
+  }
+
+  return totalPenalty;
 }
 
 function scoreInstitution(
@@ -205,6 +301,23 @@ function scoreInstitution(
     }
     if (minDist <= maxDist) {
       score = 55 - minDist * 10;
+    }
+  }
+
+  // Tier 10: Token-level fuzzy fallback for multi-word queries
+  if (score === 0 && qTokens.length >= 2) {
+    const idx = institutionTokensByIdMap.get(inst.id.toLowerCase());
+    if (idx) {
+      const instPenalty = matchTokensFuzzy(qTokens, idx.instSet, idx.instList);
+      if (instPenalty >= 0) {
+        score = Math.max(score, Math.max(1, 32 - instPenalty * 3));
+      }
+      if (instPenalty !== 0) {
+        const allPenalty = matchTokensFuzzy(qTokens, idx.allSet, idx.allList);
+        if (allPenalty >= 0) {
+          score = Math.max(score, Math.max(1, 30 - allPenalty * 3));
+        }
+      }
     }
   }
 

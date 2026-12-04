@@ -5548,6 +5548,13 @@ const pakistanInstitutions = <PakistanInstitution>[
         provinceId: 'punjab',
         aliases: ['Riphah Faisalabad'],
       ),
+      InstitutionBranch(
+        id: 'riphah-sahiwal',
+        name: 'Sahiwal Campus',
+        cityId: 'sahiwal',
+        provinceId: 'punjab',
+        aliases: ['Riphah Sahiwal'],
+      ),
     ],
   ),
   PakistanInstitution(

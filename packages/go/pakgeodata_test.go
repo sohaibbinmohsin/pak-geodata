@@ -561,5 +561,38 @@ func TestInstitutions(t *testing.T) {
 	if len(GetInstitutionsByProvince("gilgit-baltistan")) == 0 {
 		t.Error("expected institutions in gilgit-baltistan")
 	}
+
+	// Riphah Sahiwal Campus & Tier 10 token-level fuzzy multi-word typos
+	foundRiphahSahiwal := false
+	for _, b := range GetBranchesByInstitution("riphah") {
+		if b.ID == "riphah-sahiwal" && b.CityID == "sahiwal" {
+			foundRiphahSahiwal = true
+			break
+		}
+	}
+	if !foundRiphahSahiwal {
+		t.Fatal("expected Riphah Sahiwal Campus branch")
+	}
+	if res := SearchInstitutions("sindh madarsatui islam university", nil); len(res) == 0 || res[0].ID != "smiu" {
+		t.Fatalf("expected SMIU for multi-word typo query, got %+v", res)
+	}
+	if res := SearchInstitutions("lahor gramar", nil); len(res) == 0 || res[0].ID != "lahore-grammar-school" {
+		t.Fatalf("expected lahore-grammar-school for 'lahor gramar', got %+v", res)
+	}
+	if res := SearchInstitutions("beconhouse defense", nil); len(res) == 0 || res[0].ID != "beaconhouse-school-system" {
+		t.Fatalf("expected beaconhouse-school-system for 'beconhouse defense', got %+v", res)
+	}
+	if res := SearchInstitutions("beconhouse gulberg", &InstitutionSearchOptions{Category: "school"}); len(res) == 0 || res[0].ID != "beaconhouse-school-system" {
+		t.Fatalf("expected beaconhouse-school-system for 'beconhouse gulberg' (school), got %+v", res)
+	}
+	if res := SearchInstitutions("riphah sahiwl", nil); len(res) == 0 || res[0].ID != "riphah" {
+		t.Fatalf("expected riphah for 'riphah sahiwl', got %+v", res)
+	}
+	if res := SearchInstitutions("foo bar baz", nil); len(res) != 0 {
+		t.Errorf("expected empty result for gibberish 'foo bar baz', got %+v", res)
+	}
+	if res := SearchInstitutions("lahore xxxxxxxx", nil); len(res) != 0 {
+		t.Errorf("expected empty result for gibberish 'lahore xxxxxxxx', got %+v", res)
+	}
 }
 

@@ -363,6 +363,34 @@ void main() {
         isTrue,
       );
       expect(searchInstitutions(''), isEmpty);
+
+      // Riphah Sahiwal Campus & Tier 10 token-level fuzzy multi-word typos
+      expect(
+        getBranchesByInstitution('riphah').any(
+          (b) => b.id == 'riphah-sahiwal' && b.cityId == 'sahiwal',
+        ),
+        isTrue,
+      );
+      expect(
+        searchInstitutions('sindh madarsatui islam university').first.id,
+        equals('smiu'),
+      );
+      expect(
+        searchInstitutions('lahor gramar').first.id,
+        equals('lahore-grammar-school'),
+      );
+      expect(
+        searchInstitutions('beconhouse defense').first.id,
+        equals('beaconhouse-school-system'),
+      );
+      expect(
+        searchInstitutions('beconhouse gulberg')
+            .any((i) => i.id == 'beaconhouse-school-system'),
+        isTrue,
+      );
+      expect(searchInstitutions('riphah sahiwl').first.id, equals('riphah'));
+      expect(searchInstitutions('foo bar baz'), isEmpty);
+      expect(searchInstitutions('lahore xxxxxxxx'), isEmpty);
     });
   });
 }

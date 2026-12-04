@@ -8,7 +8,71 @@ use PakGeoData\Models\Institution;
 
 final class InstitutionsSearch
 {
+    /**
+     * @var array<string, array{instSet: array<int|string, string>, instList: array<string>, allSet: array<int|string, string>, allList: array<string>}>|null
+     */
+    private static ?array $tokenIndex = null;
+
     private function __construct() {}
+
+    /**
+     * @return array{instSet: array<int|string, string>, instList: array<string>, allSet: array<int|string, string>, allList: array<string>}
+     */
+    private static function getTokenIndexFor(Institution $inst): array
+    {
+        if (self::$tokenIndex === null) {
+            self::$tokenIndex = [];
+        }
+        $idKey = strtolower($inst->id);
+        if (isset(self::$tokenIndex[$idKey])) {
+            return self::$tokenIndex[$idKey];
+        }
+
+        $instSet = [];
+        foreach (self::tokenize(self::normalizeQuery($inst->id)) as $t) {
+            $instSet[$t] = $t;
+        }
+        foreach (self::tokenize(self::normalizeQuery($inst->name)) as $t) {
+            $instSet[$t] = $t;
+        }
+        foreach ($inst->aliases as $a) {
+            foreach (self::tokenize(self::normalizeQuery($a)) as $t) {
+                $instSet[$t] = $t;
+            }
+        }
+
+        $allSet = $instSet;
+        if ($inst->cityId !== null) {
+            foreach (self::tokenize(self::normalizeQuery($inst->cityId)) as $t) {
+                $allSet[$t] = $t;
+            }
+        }
+        foreach ($inst->branches as $b) {
+            foreach (self::tokenize(self::normalizeQuery($b->id)) as $t) {
+                $allSet[$t] = $t;
+            }
+            foreach (self::tokenize(self::normalizeQuery($b->name)) as $t) {
+                $allSet[$t] = $t;
+            }
+            foreach (self::tokenize(self::normalizeQuery($b->cityId)) as $t) {
+                $allSet[$t] = $t;
+            }
+            foreach ($b->aliases as $a) {
+                foreach (self::tokenize(self::normalizeQuery($a)) as $t) {
+                    $allSet[$t] = $t;
+                }
+            }
+        }
+
+        $entry = [
+            'instSet' => $instSet,
+            'instList' => array_values($instSet),
+            'allSet' => $allSet,
+            'allList' => array_values($allSet),
+        ];
+        self::$tokenIndex[$idKey] = $entry;
+        return $entry;
+    }
 
     /**
      * Searches Pakistani educational institutions by name, acronym/alias, or branch.
@@ -104,6 +168,85 @@ final class InstitutionsSearch
     {
         $parts = preg_split('/[^a-z0-9]+/', $text) ?: [];
         return array_values(array_filter($parts, static fn(string $t): bool => $t !== ''));
+    }
+
+    private static function tokenMaxDist(int $len): int
+    {
+        if ($len <= 3) {
+            return 0;
+        }
+        if ($len <= 5) {
+            return 1;
+        }
+        if ($len <= 8) {
+            return 2;
+        }
+        return 3;
+    }
+
+    /**
+     * @param array<string> $qTokens
+     * @param array<int|string, string> $candTokenSet
+     * @param array<string> $candTokens
+     */
+    private static function matchTokensFuzzy(
+        array $qTokens,
+        array $candTokenSet,
+        array $candTokens
+    ): int {
+        $totalPenalty = 0;
+        $cleanMatches = 0;
+
+        foreach ($qTokens as $qTok) {
+            if (isset($candTokenSet[$qTok])) {
+                $bestDist = 0;
+            } else {
+                $prefixMatch = false;
+                foreach ($candTokens as $cTok) {
+                    if (str_starts_with($cTok, $qTok)) {
+                        $prefixMatch = true;
+                        break;
+                    }
+                }
+                if ($prefixMatch) {
+                    $bestDist = 0;
+                } else {
+                    $qLen = strlen($qTok);
+                    $maxDist = self::tokenMaxDist($qLen);
+                    if ($maxDist === 0) {
+                        return -1;
+                    }
+                    $bestDist = $maxDist + 1;
+                    foreach ($candTokens as $cTok) {
+                        if (abs(strlen($cTok) - $qLen) > $maxDist) {
+                            continue;
+                        }
+                        $dist = levenshtein($qTok, $cTok);
+                        if ($dist < $bestDist) {
+                            $bestDist = $dist;
+                            if ($bestDist === 1) {
+                                break;
+                            }
+                        }
+                    }
+                    if ($bestDist > $maxDist) {
+                        return -1;
+                    }
+                }
+            }
+
+            $totalPenalty += $bestDist;
+            if ($bestDist <= 1) {
+                $cleanMatches += 1;
+            }
+        }
+
+        $requiredClean = intdiv(count($qTokens) + 1, 2);
+        if ($cleanMatches < $requiredClean) {
+            return -1;
+        }
+
+        return $totalPenalty;
     }
 
     /**
@@ -259,6 +402,21 @@ final class InstitutionsSearch
             }
             if ($minDist <= $maxDist) {
                 $score = 55 - $minDist * 10;
+            }
+        }
+
+        // Tier 10: Token-level fuzzy fallback for multi-word queries
+        if ($score === 0 && count($qTokens) >= 2) {
+            $idx = self::getTokenIndexFor($inst);
+            $instPenalty = self::matchTokensFuzzy($qTokens, $idx['instSet'], $idx['instList']);
+            if ($instPenalty >= 0) {
+                $score = max($score, max(1, 32 - $instPenalty * 3));
+            }
+            if ($instPenalty !== 0) {
+                $allPenalty = self::matchTokensFuzzy($qTokens, $idx['allSet'], $idx['allList']);
+                if ($allPenalty >= 0) {
+                    $score = max($score, max(1, 30 - $allPenalty * 3));
+                }
             }
         }
 

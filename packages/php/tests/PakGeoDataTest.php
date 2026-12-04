@@ -609,6 +609,36 @@ final class PakGeoDataTest extends TestCase
         );
         $this->assertNotEmpty(PakGeoData::getInstitutionsByProvince('gilgit-baltistan'));
         $this->assertSame([], PakGeoData::searchInstitutions(''));
+
+        // Riphah Sahiwal Campus & Tier 10 token-level fuzzy multi-word typos
+        $riphahBranches = PakGeoData::getBranchesByInstitution('riphah');
+        $this->assertTrue(
+            count(array_filter(
+                $riphahBranches,
+                static fn($b): bool => $b->id === 'riphah-sahiwal' && $b->cityId === 'sahiwal'
+            )) > 0
+        );
+        $this->assertSame(
+            'smiu',
+            PakGeoData::searchInstitutions('sindh madarsatui islam university')[0]->id
+        );
+        $this->assertSame(
+            'lahore-grammar-school',
+            PakGeoData::searchInstitutions('lahor gramar')[0]->id
+        );
+        $this->assertSame(
+            'beaconhouse-school-system',
+            PakGeoData::searchInstitutions('beconhouse defense')[0]->id
+        );
+        $this->assertTrue(
+            count(array_filter(
+                PakGeoData::searchInstitutions('beconhouse gulberg'),
+                static fn($i): bool => $i->id === 'beaconhouse-school-system'
+            )) > 0
+        );
+        $this->assertSame('riphah', PakGeoData::searchInstitutions('riphah sahiwl')[0]->id);
+        $this->assertSame([], PakGeoData::searchInstitutions('foo bar baz'));
+        $this->assertSame([], PakGeoData::searchInstitutions('lahore xxxxxxxx'));
     }
 }
 

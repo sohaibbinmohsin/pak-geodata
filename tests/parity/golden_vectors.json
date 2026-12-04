@@ -208,6 +208,30 @@
     {
       "query": "KAPCO Chapter",
       "expectedInstitutionId": "the-city-school"
+    },
+    {
+      "query": "sindh madarsatui islam university",
+      "expectedInstitutionId": "smiu"
+    },
+    {
+      "query": "beconhouse gulberg",
+      "expectedInstitutionId": "beaconhouse-college-programme"
+    },
+    {
+      "query": "beconhouse defense",
+      "expectedInstitutionId": "beaconhouse-school-system"
+    },
+    {
+      "query": "lahor gramar",
+      "expectedInstitutionId": "lahore-grammar-school"
+    },
+    {
+      "query": "Riphah Sahiwal",
+      "expectedInstitutionId": "riphah"
+    },
+    {
+      "query": "riphah sahiwl",
+      "expectedInstitutionId": "riphah"
     }
   ]
 }

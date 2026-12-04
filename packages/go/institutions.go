@@ -9,6 +9,13 @@ import (
 	"unicode"
 )
 
+type institutionTokenIndex struct {
+	instSet  map[string]struct{}
+	instList []string
+	allSet   map[string]struct{}
+	allList  []string
+}
+
 var (
 	initInstitutionsOnce sync.Once
 
@@ -17,7 +24,22 @@ var (
 	institutionsByCategory map[string][]Institution
 	institutionsByCity     map[string][]Institution
 	institutionsByProvince map[string][]Institution
+	institutionTokensByID  map[string]institutionTokenIndex
 )
+
+func addInstitutionTokens(set map[string]struct{}, text string) {
+	for _, tok := range tokenizeInstitutionQuery(normalizeInstitutionQuery(text)) {
+		set[tok] = struct{}{}
+	}
+}
+
+func tokenSetToSlice(set map[string]struct{}) []string {
+	list := make([]string, 0, len(set))
+	for tok := range set {
+		list = append(list, tok)
+	}
+	return list
+}
 
 func initInstitutionsData() {
 	initInstitutionsOnce.Do(func() {
@@ -25,6 +47,7 @@ func initInstitutionsData() {
 		institutionsByCategory = make(map[string][]Institution)
 		institutionsByCity = make(map[string][]Institution)
 		institutionsByProvince = make(map[string][]Institution)
+		institutionTokensByID = make(map[string]institutionTokenIndex)
 
 		var instFiles []string
 		_ = fs.WalkDir(dataFS, "data/institutions", func(path string, d fs.DirEntry, err error) error {
@@ -60,6 +83,35 @@ func initInstitutionsData() {
 				institutions = append(institutions, inst)
 				idKey := strings.ToLower(strings.TrimSpace(inst.ID))
 				institutionByID[idKey] = inst
+
+				instSet := make(map[string]struct{})
+				addInstitutionTokens(instSet, inst.ID)
+				addInstitutionTokens(instSet, inst.Name)
+				for _, alias := range inst.Aliases {
+					addInstitutionTokens(instSet, alias)
+				}
+
+				allSet := make(map[string]struct{}, len(instSet))
+				for tok := range instSet {
+					allSet[tok] = struct{}{}
+				}
+				if inst.CityID != "" {
+					addInstitutionTokens(allSet, inst.CityID)
+				}
+				for _, b := range inst.Branches {
+					addInstitutionTokens(allSet, b.ID)
+					addInstitutionTokens(allSet, b.Name)
+					addInstitutionTokens(allSet, b.CityID)
+					for _, alias := range b.Aliases {
+						addInstitutionTokens(allSet, alias)
+					}
+				}
+				institutionTokensByID[idKey] = institutionTokenIndex{
+					instSet:  instSet,
+					instList: tokenSetToSlice(instSet),
+					allSet:   allSet,
+					allList:  tokenSetToSlice(allSet),
+				}
 
 				catKey := strings.ToLower(strings.TrimSpace(inst.Category))
 				institutionsByCategory[catKey] = append(institutionsByCategory[catKey], inst)
@@ -189,6 +241,80 @@ func instLevenshteinDistance(a, b string) int {
 		prev, curr = curr, prev
 	}
 	return prev[n]
+}
+
+func instTokenMaxDist(length int) int {
+	if length <= 3 {
+		return 0
+	}
+	if length <= 5 {
+		return 1
+	}
+	if length <= 8 {
+		return 2
+	}
+	return 3
+}
+
+func matchInstitutionTokensFuzzy(qTokens []string, candTokenSet map[string]struct{}, candTokens []string) int {
+	totalPenalty := 0
+	cleanMatches := 0
+
+	for _, qTok := range qTokens {
+		var bestDist int
+		if _, ok := candTokenSet[qTok]; ok {
+			bestDist = 0
+		} else {
+			prefixMatch := false
+			for _, cTok := range candTokens {
+				if strings.HasPrefix(cTok, qTok) {
+					prefixMatch = true
+					break
+				}
+			}
+			if prefixMatch {
+				bestDist = 0
+			} else {
+				qLen := len(qTok)
+				maxDist := instTokenMaxDist(qLen)
+				if maxDist == 0 {
+					return -1
+				}
+				bestDist = maxDist + 1
+				for _, cTok := range candTokens {
+					diff := len(cTok) - qLen
+					if diff < 0 {
+						diff = -diff
+					}
+					if diff > maxDist {
+						continue
+					}
+					dist := instLevenshteinDistance(qTok, cTok)
+					if dist < bestDist {
+						bestDist = dist
+						if bestDist == 1 {
+							break
+						}
+					}
+				}
+				if bestDist > maxDist {
+					return -1
+				}
+			}
+		}
+
+		totalPenalty += bestDist
+		if bestDist <= 1 {
+			cleanMatches++
+		}
+	}
+
+	requiredClean := (len(qTokens) + 1) / 2
+	if cleanMatches < requiredClean {
+		return -1
+	}
+
+	return totalPenalty
 }
 
 func scoreInstitution(inst Institution, q string, qTokens []string) int {
@@ -369,6 +495,34 @@ func scoreInstitution(inst Institution, q string, qTokens []string) int {
 		}
 		if minDist <= maxDist {
 			score = 55 - minDist*10
+		}
+	}
+
+	// Tier 10: Token-level fuzzy fallback for multi-word queries
+	if score == 0 && len(qTokens) >= 2 {
+		if idx, ok := institutionTokensByID[strings.ToLower(strings.TrimSpace(inst.ID))]; ok {
+			instPenalty := matchInstitutionTokensFuzzy(qTokens, idx.instSet, idx.instList)
+			if instPenalty >= 0 {
+				s := 32 - instPenalty*3
+				if s < 1 {
+					s = 1
+				}
+				if s > score {
+					score = s
+				}
+			}
+			if instPenalty != 0 {
+				allPenalty := matchInstitutionTokensFuzzy(qTokens, idx.allSet, idx.allList)
+				if allPenalty >= 0 {
+					s := 30 - allPenalty*3
+					if s < 1 {
+						s = 1
+					}
+					if s > score {
+						score = s
+					}
+				}
+			}
 		}
 	}
 

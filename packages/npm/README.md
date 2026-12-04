@@ -128,7 +128,7 @@ import { karachiAreas } from 'pak-geodata/areas/karachi';
 
 ### 3b. Educational Institutions Subpath (`pak-geodata/institutions`)
 
-Import Pakistan's verified directory of 428 schools, colleges, and HEC-recognized universities (640 campuses/branches linked to verified `cityId` / `provinceId`) from a dedicated tree-shakeable subpath so geographic-only apps pay zero bundle cost:
+Import Pakistan's verified directory of 428 schools, colleges, and HEC-recognized universities (641 campuses/branches linked to verified `cityId` / `provinceId`) from a dedicated tree-shakeable subpath so geographic-only apps pay zero bundle cost:
 
 ```typescript
 import {
