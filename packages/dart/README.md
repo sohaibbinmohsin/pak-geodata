@@ -40,7 +40,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  pak_geodata: ^0.12.0
+  pak_geodata: ^0.12.1
 ```
 
 Or run:
@@ -130,7 +130,7 @@ Autocomplete<PakistanArea>(
 | `getNearestArea(coords, ...)` | `NearestAreaResult?` | Finds closest area to target coordinates |
 | `searchAreas(query, ...)` | `List<SearchResult>` | Multi-script ranked search |
 | `normalizeUrduText(text)` | `String` | Strips diacritics, unifies letters and digits |
-| `getAllInstitutions()` | `List<PakistanInstitution>` | Returns all 405 verified Pakistani schools, colleges, and universities |
+| `getAllInstitutions()` | `List<PakistanInstitution>` | Returns all 428 verified Pakistani schools, colleges, and universities |
 | `getInstitutionById(id)` | `PakistanInstitution?` | Finds an institution by canonical slug |
 | `getInstitutionsByCategory(category)` | `List<PakistanInstitution>` | Filters by `'school'`, `'college'`, or `'university'` |
 | `getInstitutionsByCity(cityId)` | `List<PakistanInstitution>` | Returns institutions located in or operating a branch in `cityId` |

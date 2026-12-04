@@ -169,7 +169,7 @@ describe('Packaging, Subpath Exports & Distribution Bundles', () => {
       assert.equal(typeof mod.getBranchesByInstitution, 'function');
       assert.equal(typeof mod.searchInstitutions, 'function');
 
-      assert.equal(mod.getAllInstitutions().length, 405);
+      assert.equal(mod.getAllInstitutions().length, 428);
       assert.equal(mod.searchInstitutions('SMIU')[0]?.id, 'smiu');
       assert.equal(mod.searchInstitutions('PAF Chapter')[0]?.id, 'the-city-school');
     }

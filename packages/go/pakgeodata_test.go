@@ -475,18 +475,18 @@ func TestConcurrentAccess(t *testing.T) {
 
 func TestInstitutions(t *testing.T) {
 	all := GetAllInstitutions()
-	if len(all) != 405 {
-		t.Fatalf("expected 405 institutions, got %d", len(all))
+	if len(all) != 428 {
+		t.Fatalf("expected 428 institutions, got %d", len(all))
 	}
 
-	if got := len(GetInstitutionsByCategory("school")); got != 61 {
-		t.Errorf("expected 61 schools, got %d", got)
+	if got := len(GetInstitutionsByCategory("school")); got != 69 {
+		t.Errorf("expected 69 schools, got %d", got)
 	}
-	if got := len(GetInstitutionsByCategory("college")); got != 68 {
-		t.Errorf("expected 68 colleges, got %d", got)
+	if got := len(GetInstitutionsByCategory("college")); got != 75 {
+		t.Errorf("expected 75 colleges, got %d", got)
 	}
-	if got := len(GetInstitutionsByCategory("university")); got != 276 {
-		t.Errorf("expected 276 universities, got %d", got)
+	if got := len(GetInstitutionsByCategory("university")); got != 284 {
+		t.Errorf("expected 284 universities, got %d", got)
 	}
 
 	// Issue #25 required institutions
@@ -506,6 +506,9 @@ func TestInstitutions(t *testing.T) {
 	}
 	if _, ok := GetInstitutionByID("uhe"); !ok {
 		t.Fatal("expected University of Home Economics (uhe) to be found")
+	}
+	if _, ok := GetInstitutionByID("ksbl"); !ok {
+		t.Fatal("expected KSBL to be found")
 	}
 
 	tcsBranches := GetBranchesByInstitution("the-city-school")
@@ -535,6 +538,9 @@ func TestInstitutions(t *testing.T) {
 	}
 	if res := SearchInstitutions("Lahore College of Women", nil); len(res) == 0 || res[0].ID != "lcwu" {
 		t.Fatalf("expected LCWU top search hit, got %+v", res)
+	}
+	if res := SearchInstitutions("ICMS DHA Rahbar", nil); len(res) == 0 || res[0].ID != "roots-ivy" {
+		t.Fatalf("expected ICMS DHA Rahbar top search hit to be roots-ivy, got %+v", res)
 	}
 	if res := SearchInstitutions("Beaconhouse", &InstitutionSearchOptions{Category: "college"}); len(res) == 0 || res[0].ID != "beaconhouse-college-programme" {
 		t.Fatalf("expected BCP when filtering Beaconhouse by college, got %+v", res)

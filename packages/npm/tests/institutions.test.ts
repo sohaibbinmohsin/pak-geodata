@@ -10,17 +10,17 @@ import {
   searchInstitutions
 } from '../src/institutions.js';
 
-test('getAllInstitutions returns all 405 verified educational institutions across 3 categories', () => {
+test('getAllInstitutions returns all 428 verified educational institutions across 3 categories', () => {
   const all = getAllInstitutions();
-  assert.equal(all.length, 405);
+  assert.equal(all.length, 428);
 
   const schools = getInstitutionsByCategory('school');
   const colleges = getInstitutionsByCategory('college');
   const universities = getInstitutionsByCategory('university');
 
-  assert.equal(schools.length, 61);
-  assert.equal(colleges.length, 68);
-  assert.equal(universities.length, 276);
+  assert.equal(schools.length, 69);
+  assert.equal(colleges.length, 75);
+  assert.equal(universities.length, 284);
   assert.equal(schools.length + colleges.length + universities.length, all.length);
 });
 
@@ -201,3 +201,74 @@ test('searchInstitutions ranks aliases, branch aliases, multi-token queries, fil
   assert.deepEqual(searchInstitutions('   '), []);
   assert.equal(searchInstitutions('University', { limit: 3 }).length, 3);
 });
+
+test('includes all 23 v0.12.1 institutions and expanded branches', () => {
+  const addedIds = [
+    // Schools (8)
+    'american-lycetuff',
+    'icas',
+    'lords-international-school',
+    'message-grammar-school',
+    'national-grammar-school',
+    'newlands-grammar-school',
+    'sage-school',
+    'trinity-school',
+    // Colleges (7)
+    'beaconhouse-international-college',
+    'beaconhouse-iquest-programme',
+    'gimes',
+    'hadaf-group-of-colleges',
+    'kims-karachi',
+    'swedish-college',
+    'ziauddin-college-of-physical-therapy',
+    // Universities (8)
+    'bnbwu',
+    'fata-university',
+    'gcwuf',
+    'gscwu',
+    'ksbl',
+    'nfc-iet',
+    'szabmu',
+    'university-of-chenab'
+  ];
+
+  for (const id of addedIds) {
+    assert.ok(getInstitutionById(id), `Expected v0.12.1 institution "${id}" to exist`);
+  }
+
+  // Notable added branches
+  assert.ok(
+    getBranchesByInstitution('beaconhouse-school-system').some(
+      (b) => b.id === 'beaconhouse-school-system-lahore-liberty'
+    )
+  );
+  assert.ok(
+    getBranchesByInstitution('beaconhouse-college-programme').some(
+      (b) => b.id === 'beaconhouse-college-programme-lahore-liberty'
+    )
+  );
+  assert.ok(
+    getBranchesByInstitution('roots-ivy').some(
+      (b) => b.id === 'roots-ivy-lahore-icms-dha-rahbar'
+    )
+  );
+  assert.ok(
+    getBranchesByInstitution('the-city-school').some(
+      (b) => b.id === 'the-city-school-kapco-chapter' && b.cityId === 'kot-addu'
+    )
+  );
+  assert.ok(
+    getBranchesByInstitution('lahore-grammar-school').some(
+      (b) => b.id === 'lahore-grammar-school-shahjamal'
+    )
+  );
+  assert.ok(
+    getBranchesByInstitution('bahria-university').some(
+      (b) => b.id === 'bahria-university-ipp-karachi'
+    )
+  );
+  assert.ok(
+    getBranchesByInstitution('nust').some((b) => b.id === 'nust-nowshera-mce')
+  );
+});
+

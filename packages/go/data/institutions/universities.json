@@ -71,6 +71,17 @@
           "NUST Quetta",
           "NBC Quetta"
         ]
+      },
+      {
+        "id": "nust-nowshera-mce",
+        "name": "Military College of Engineering (MCE), Risalpur",
+        "cityId": "nowshera",
+        "provinceId": "kpk",
+        "aliases": [
+          "NUST MCE",
+          "MCE",
+          "MCE Risalpur"
+        ]
       }
     ]
   },
@@ -401,6 +412,37 @@
         "aliases": [
           "BULC",
           "Bahria Lahore"
+        ]
+      },
+      {
+        "id": "bahria-university-health-sciences-islamabad",
+        "name": "Bahria University Health Sciences Campus, Islamabad",
+        "cityId": "islamabad",
+        "provinceId": "islamabad-ict",
+        "aliases": [
+          "BUHS Islamabad",
+          "Bahria Health Sciences Islamabad"
+        ]
+      },
+      {
+        "id": "bahria-university-health-sciences-karachi",
+        "name": "Bahria University Health Sciences Campus, Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "BUHS Karachi",
+          "Bahria Health Sciences Karachi"
+        ]
+      },
+      {
+        "id": "bahria-university-ipp-karachi",
+        "name": "Institute of Professional Psychology (IPP), Karachi",
+        "cityId": "karachi",
+        "provinceId": "sindh",
+        "aliases": [
+          "IPP",
+          "IPP Karachi",
+          "Bahria IPP"
         ]
       }
     ]
@@ -5136,6 +5178,108 @@
     "aliases": [
       "UoH AJK",
       "University of Haveli Kahuta"
+    ],
+    "branches": []
+  },
+  {
+    "id": "bnbwu",
+    "name": "Begum Nusrat Bhutto Women University, Sukkur",
+    "category": "university",
+    "sector": "public",
+    "cityId": "sukkur",
+    "provinceId": "sindh",
+    "aliases": [
+      "BNBWU",
+      "Begum Nusrat Bhutto Women University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "fata-university",
+    "name": "FATA University",
+    "category": "university",
+    "sector": "public",
+    "cityId": "kohat",
+    "provinceId": "kpk",
+    "aliases": [
+      "FU",
+      "FATA University Kohat"
+    ],
+    "branches": []
+  },
+  {
+    "id": "gcwuf",
+    "name": "Government College Women University, Faisalabad",
+    "category": "university",
+    "sector": "public",
+    "cityId": "faisalabad",
+    "provinceId": "punjab",
+    "aliases": [
+      "GCWUF"
+    ],
+    "branches": []
+  },
+  {
+    "id": "gscwu",
+    "name": "Government Sadiq College Women University, Bahawalpur",
+    "category": "university",
+    "sector": "public",
+    "cityId": "bahawalpur",
+    "provinceId": "punjab",
+    "aliases": [
+      "GSCWU",
+      "Government Sadiq College Women University"
+    ],
+    "branches": []
+  },
+  {
+    "id": "ksbl",
+    "name": "Karachi School of Business & Leadership",
+    "category": "university",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": [
+      "KSBL"
+    ],
+    "branches": []
+  },
+  {
+    "id": "nfc-iet",
+    "name": "NFC Institute of Engineering & Technology, Multan",
+    "category": "university",
+    "sector": "public",
+    "cityId": "multan",
+    "provinceId": "punjab",
+    "aliases": [
+      "NFC-IET",
+      "NFC IET"
+    ],
+    "branches": []
+  },
+  {
+    "id": "szabmu",
+    "name": "Shaheed Zulfiqar Ali Bhutto Medical University, Islamabad",
+    "category": "university",
+    "sector": "public",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": [
+      "SZABMU",
+      "PIMS Islamabad"
+    ],
+    "branches": []
+  },
+  {
+    "id": "university-of-chenab",
+    "name": "University of Chenab, Gujrat",
+    "category": "university",
+    "sector": "private",
+    "cityId": "gujrat",
+    "provinceId": "punjab",
+    "aliases": [
+      "UOC Gujrat",
+      "University of Chenab"
     ],
     "branches": []
   }

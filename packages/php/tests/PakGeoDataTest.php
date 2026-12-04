@@ -557,10 +557,10 @@ final class PakGeoDataTest extends TestCase
     public function testInstitutions(): void
     {
         $all = PakGeoData::getAllInstitutions();
-        $this->assertCount(405, $all);
-        $this->assertCount(61, PakGeoData::getInstitutionsByCategory('school'));
-        $this->assertCount(68, PakGeoData::getInstitutionsByCategory('college'));
-        $this->assertCount(276, PakGeoData::getInstitutionsByCategory('university'));
+        $this->assertCount(428, $all);
+        $this->assertCount(69, PakGeoData::getInstitutionsByCategory('school'));
+        $this->assertCount(75, PakGeoData::getInstitutionsByCategory('college'));
+        $this->assertCount(284, PakGeoData::getInstitutionsByCategory('university'));
 
         // Issue #25 required institutions & branch aliases
         $smiu = PakGeoData::getInstitutionById('SMIU');
@@ -594,6 +594,9 @@ final class PakGeoDataTest extends TestCase
         $this->assertSame('giki', PakGeoData::searchInstitutions('GIKI')[0]->id);
         $this->assertSame('uhe', PakGeoData::searchInstitutions('University of Home Economics')[0]->id);
         $this->assertSame('lcwu', PakGeoData::searchInstitutions('Lahore College of Women')[0]->id);
+        $this->assertSame('ksbl', PakGeoData::searchInstitutions('KSBL')[0]->id);
+        $this->assertSame('roots-ivy', PakGeoData::searchInstitutions('ICMS DHA Rahbar')[0]->id);
+        $this->assertSame('the-city-school', PakGeoData::searchInstitutions('KAPCO Chapter')[0]->id);
         $this->assertSame(
             'beaconhouse-college-programme',
             PakGeoData::searchInstitutions('Beaconhouse', category: 'college')[0]->id
