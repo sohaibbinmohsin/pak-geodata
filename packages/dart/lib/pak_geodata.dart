@@ -10,8 +10,10 @@ import 'src/models.dart';
 
 export 'src/data/areas.dart';
 export 'src/data/cities.dart';
+export 'src/data/institutions.dart';
 export 'src/data/provinces.dart';
 export 'src/geo.dart';
+export 'src/institutions.dart';
 export 'src/models.dart';
 export 'src/search.dart';
 

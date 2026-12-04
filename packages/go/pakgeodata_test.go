@@ -463,8 +463,97 @@ func TestConcurrentAccess(t *testing.T) {
 
 			_, _, _ = GetNearestArea(Coordinates{Lat: 31.4581, Lng: 74.4121}, NearestAreaOptions{})
 			_ = SearchAreas("گلبرگ", SearchOptions{CityID: "lahore"})
+
+			_ = GetAllInstitutions()
+			_, _ = GetInstitutionByID("smiu")
+			_ = SearchInstitutions("PAF Chapter", nil)
 		}(i)
 	}
 
 	wg.Wait()
 }
+
+func TestInstitutions(t *testing.T) {
+	all := GetAllInstitutions()
+	if len(all) != 405 {
+		t.Fatalf("expected 405 institutions, got %d", len(all))
+	}
+
+	if got := len(GetInstitutionsByCategory("school")); got != 61 {
+		t.Errorf("expected 61 schools, got %d", got)
+	}
+	if got := len(GetInstitutionsByCategory("college")); got != 68 {
+		t.Errorf("expected 68 colleges, got %d", got)
+	}
+	if got := len(GetInstitutionsByCategory("university")); got != 276 {
+		t.Errorf("expected 276 universities, got %d", got)
+	}
+
+	// Issue #25 required institutions
+	smiu, ok := GetInstitutionByID("SMIU")
+	if !ok {
+		t.Fatal("expected SMIU to be found")
+	}
+	if smiu.CityID != "karachi" || smiu.ProvinceID != "sindh" {
+		t.Errorf("expected SMIU in karachi/sindh, got %s/%s", smiu.CityID, smiu.ProvinceID)
+	}
+
+	if _, ok := GetInstitutionByID("jinnah-university-for-women"); !ok {
+		t.Fatal("expected Jinnah University for Women to be found")
+	}
+	if _, ok := GetInstitutionByID("ziauddin-university"); !ok {
+		t.Fatal("expected Ziauddin University to be found")
+	}
+	if _, ok := GetInstitutionByID("uhe"); !ok {
+		t.Fatal("expected University of Home Economics (uhe) to be found")
+	}
+
+	tcsBranches := GetBranchesByInstitution("the-city-school")
+	foundPAF := false
+	for _, b := range tcsBranches {
+		if b.ID == "the-city-school-paf-campus" {
+			foundPAF = true
+			break
+		}
+	}
+	if !foundPAF {
+		t.Fatal("expected The City School PAF Campus branch")
+	}
+
+	// Search & filters
+	if res := SearchInstitutions("SMIU", nil); len(res) == 0 || res[0].ID != "smiu" {
+		t.Fatalf("expected SMIU top search hit, got %+v", res)
+	}
+	if res := SearchInstitutions("JUW", nil); len(res) == 0 || res[0].ID != "jinnah-university-for-women" {
+		t.Fatalf("expected JUW top search hit, got %+v", res)
+	}
+	if res := SearchInstitutions("PAF Chapter", nil); len(res) == 0 || res[0].ID != "the-city-school" {
+		t.Fatalf("expected PAF Chapter top search hit to be the-city-school, got %+v", res)
+	}
+	if res := SearchInstitutions("University of Home Economics", nil); len(res) == 0 || res[0].ID != "uhe" {
+		t.Fatalf("expected UHE top search hit, got %+v", res)
+	}
+	if res := SearchInstitutions("Lahore College of Women", nil); len(res) == 0 || res[0].ID != "lcwu" {
+		t.Fatalf("expected LCWU top search hit, got %+v", res)
+	}
+	if res := SearchInstitutions("Beaconhouse", &InstitutionSearchOptions{Category: "college"}); len(res) == 0 || res[0].ID != "beaconhouse-college-programme" {
+		t.Fatalf("expected BCP when filtering Beaconhouse by college, got %+v", res)
+	}
+
+	// City & province lookups
+	topiInsts := GetInstitutionsByCity("topi")
+	foundGIKI := false
+	for _, i := range topiInsts {
+		if i.ID == "giki" {
+			foundGIKI = true
+			break
+		}
+	}
+	if !foundGIKI {
+		t.Error("expected GIKI in Topi institutions")
+	}
+	if len(GetInstitutionsByProvince("gilgit-baltistan")) == 0 {
+		t.Error("expected institutions in gilgit-baltistan")
+	}
+}
+

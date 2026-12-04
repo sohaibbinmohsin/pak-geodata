@@ -321,3 +321,100 @@ class SearchOptions {
     this.limit = 20,
   });
 }
+
+/// A campus or branch of a Pakistani educational institution.
+class InstitutionBranch {
+  /// Canonical branch slug identifier (prefixed with parent institution ID).
+  final String id;
+
+  /// Display name of the branch or campus.
+  final String name;
+
+  /// Canonical slug identifier of the city where this branch is located.
+  final String cityId;
+
+  /// Canonical slug identifier of the province where this branch is located.
+  final String provinceId;
+
+  /// Common aliases and local shorthand names for this branch.
+  final List<String> aliases;
+
+  /// Creates an [InstitutionBranch] instance.
+  const InstitutionBranch({
+    required this.id,
+    required this.name,
+    required this.cityId,
+    required this.provinceId,
+    this.aliases = const [],
+  });
+
+  @override
+  String toString() => 'InstitutionBranch(id: $id, name: $name, city: $cityId)';
+}
+
+/// A verified Pakistani educational institution (school, college, or university).
+class PakistanInstitution {
+  /// Canonical slug identifier (e.g. "lums", "nust", "smiu", "the-city-school").
+  final String id;
+
+  /// Official English name of the educational institution.
+  final String name;
+
+  /// Institution category ("school", "college", or "university").
+  final String category;
+
+  /// Sector classification ("public" or "private"), if applicable.
+  final String? sector;
+
+  /// Primary or headquarters city slug identifier, if applicable.
+  final String? cityId;
+
+  /// Primary or headquarters province slug identifier, if applicable.
+  final String? provinceId;
+
+  /// Common acronyms, abbreviations, and alternative names.
+  final List<String> aliases;
+
+  /// Branches or regional campuses belonging to this institution.
+  final List<InstitutionBranch> branches;
+
+  /// Creates a [PakistanInstitution] instance.
+  const PakistanInstitution({
+    required this.id,
+    required this.name,
+    required this.category,
+    this.sector,
+    this.cityId,
+    this.provinceId,
+    this.aliases = const [],
+    this.branches = const [],
+  });
+
+  @override
+  String toString() =>
+      'PakistanInstitution(id: $id, name: $name, category: $category)';
+}
+
+/// Options to configure educational institution text search queries.
+class InstitutionSearchOptions {
+  /// Optional category filter ("school", "college", or "university").
+  final String? category;
+
+  /// Optional city slug to filter institutions and campuses.
+  final String? cityId;
+
+  /// Optional province slug to filter institutions and campuses.
+  final String? provinceId;
+
+  /// Maximum number of results to return (defaults to 20).
+  final int limit;
+
+  /// Creates an [InstitutionSearchOptions] instance.
+  const InstitutionSearchOptions({
+    this.category,
+    this.cityId,
+    this.provinceId,
+    this.limit = 20,
+  });
+}
+

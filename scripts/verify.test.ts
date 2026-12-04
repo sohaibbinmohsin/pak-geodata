@@ -612,4 +612,43 @@ test('schema: AreaSchema accepts bounds, radiusKm, and structured provenance sou
   assert.equal(structuredSource.id, 1168581);
 });
 
+test('verifier: detects institution referential integrity and branch prefix errors', async () => {
+  const tmpDir = createTestDataset({});
+  const instDir = path.join(tmpDir, 'institutions');
+  fs.mkdirSync(instDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(instDir, 'universities.json'),
+    JSON.stringify(
+      [
+        {
+          id: 'test-uni',
+          name: 'Test University',
+          category: 'university',
+          cityId: 'unknown-city',
+          provinceId: 'punjab',
+          aliases: ['TU'],
+          branches: [
+            {
+              id: 'wrong-prefix-branch',
+              name: 'Main Campus',
+              cityId: 'lahore',
+              provinceId: 'sindh',
+              aliases: []
+            }
+          ]
+        }
+      ],
+      null,
+      2
+    )
+  );
+
+  const result = await verifyAllData({ dataDir: tmpDir, silent: true });
+  assert.equal(result.success, false);
+  assert.ok(result.errors.some((e) => e.includes('references unknown cityId: "unknown-city"')));
+  assert.ok(result.errors.some((e) => e.includes('does not start with institution prefix')));
+  assert.ok(result.errors.some((e) => e.includes('does not match city "lahore" provinceId')));
+});
+
+
 

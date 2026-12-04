@@ -288,4 +288,73 @@ void main() {
       expect(isbDha.first.id, equals('islamabad-dha-phase-2'));
     });
   });
+
+  group('Educational Institutions', () {
+    test('loads all 405 verified educational institutions across 3 categories', () {
+      expect(getAllInstitutions().length, equals(405));
+      expect(getInstitutionsByCategory('school').length, equals(61));
+      expect(getInstitutionsByCategory('college').length, equals(68));
+      expect(getInstitutionsByCategory('university').length, equals(276));
+    });
+
+    test('includes Issue #25 institutions and branch aliases', () {
+      final smiu = getInstitutionById('SMIU');
+      expect(smiu, isNotNull);
+      expect(smiu!.cityId, equals('karachi'));
+      expect(smiu.aliases, contains('SMIU'));
+      expect(smiu.aliases, contains('Sindh Madressatul Islam'));
+
+      final juw = getInstitutionById('jinnah-university-for-women');
+      expect(juw, isNotNull);
+      expect(juw!.aliases, contains('JUW'));
+
+      final ziauddin = getInstitutionById('ziauddin-university');
+      expect(ziauddin, isNotNull);
+      expect(ziauddin!.cityId, equals('karachi'));
+
+      final tcsBranches = getBranchesByInstitution('the-city-school');
+      final paf = tcsBranches.where((b) => b.id == 'the-city-school-paf-campus');
+      expect(paf, isNotEmpty);
+      expect(paf.first.aliases, contains('PAF Chapter'));
+    });
+
+    test('supports city/province lookups and ranked search', () {
+      expect(searchInstitutions('SMIU').first.id, equals('smiu'));
+      expect(
+        searchInstitutions('JUW').first.id,
+        equals('jinnah-university-for-women'),
+      );
+      expect(
+        searchInstitutions('PAF Chapter').first.id,
+        equals('the-city-school'),
+      );
+      expect(searchInstitutions('GIKI').first.id, equals('giki'));
+      expect(
+        searchInstitutions('University of Home Economics').first.id,
+        equals('uhe'),
+      );
+      expect(
+        searchInstitutions('Lahore College of Women').first.id,
+        equals('lcwu'),
+      );
+
+      final bcp = searchInstitutions(
+        'Beaconhouse',
+        options: const InstitutionSearchOptions(category: 'college'),
+      );
+      expect(bcp, isNotEmpty);
+      expect(bcp.first.id, equals('beaconhouse-college-programme'));
+
+      expect(
+        getInstitutionsByCity('topi').any((i) => i.id == 'giki'),
+        isTrue,
+      );
+      expect(
+        getInstitutionsByProvince('gilgit-baltistan').any((i) => i.id == 'kiu'),
+        isTrue,
+      );
+      expect(searchInstitutions(''), isEmpty);
+    });
+  });
 }
+

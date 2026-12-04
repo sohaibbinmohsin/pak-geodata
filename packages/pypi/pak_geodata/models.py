@@ -156,3 +156,45 @@ class PakistanArea:
     @property
     def radiusKm(self) -> Optional[float]:
         return self.radius_km
+
+
+@dataclass(frozen=True)
+class InstitutionBranch:
+    """Branch or campus of a Pakistani educational institution."""
+
+    id: str
+    name: str
+    city_id: str
+    province_id: str
+    aliases: List[str] = field(default_factory=list)
+
+    @property
+    def cityId(self) -> str:
+        return self.city_id
+
+    @property
+    def provinceId(self) -> str:
+        return self.province_id
+
+
+@dataclass(frozen=True)
+class PakistanInstitution:
+    """Pakistani educational institution (school, college, or university)."""
+
+    id: str
+    name: str
+    category: str
+    sector: Optional[str] = None
+    city_id: Optional[str] = None
+    province_id: Optional[str] = None
+    aliases: List[str] = field(default_factory=list)
+    branches: List[InstitutionBranch] = field(default_factory=list)
+
+    @property
+    def cityId(self) -> Optional[str]:
+        return self.city_id
+
+    @property
+    def provinceId(self) -> Optional[str]:
+        return self.province_id
+

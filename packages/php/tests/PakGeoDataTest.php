@@ -553,6 +553,60 @@ final class PakGeoDataTest extends TestCase
             }
         }
     }
+
+    public function testInstitutions(): void
+    {
+        $all = PakGeoData::getAllInstitutions();
+        $this->assertCount(405, $all);
+        $this->assertCount(61, PakGeoData::getInstitutionsByCategory('school'));
+        $this->assertCount(68, PakGeoData::getInstitutionsByCategory('college'));
+        $this->assertCount(276, PakGeoData::getInstitutionsByCategory('university'));
+
+        // Issue #25 required institutions & branch aliases
+        $smiu = PakGeoData::getInstitutionById('SMIU');
+        $this->assertNotNull($smiu);
+        $this->assertSame('karachi', $smiu->cityId);
+        $this->assertTrue(in_array('SMIU', $smiu->aliases, true));
+        $this->assertTrue(in_array('Sindh Madressatul Islam', $smiu->aliases, true));
+
+        $juw = PakGeoData::getInstitutionById('jinnah-university-for-women');
+        $this->assertNotNull($juw);
+        $this->assertTrue(in_array('JUW', $juw->aliases, true));
+
+        $ziauddin = PakGeoData::getInstitutionById('ziauddin-university');
+        $this->assertNotNull($ziauddin);
+        $this->assertSame('karachi', $ziauddin->cityId);
+
+        $tcsBranches = PakGeoData::getBranchesByInstitution('the-city-school');
+        $pafFound = false;
+        foreach ($tcsBranches as $b) {
+            if ($b->id === 'the-city-school-paf-campus' && in_array('PAF Chapter', $b->aliases, true)) {
+                $pafFound = true;
+                break;
+            }
+        }
+        $this->assertTrue($pafFound, 'Expected The City School PAF Campus with PAF Chapter alias');
+
+        // Search ranking & filters
+        $this->assertSame('smiu', PakGeoData::searchInstitutions('SMIU')[0]->id);
+        $this->assertSame('jinnah-university-for-women', PakGeoData::searchInstitutions('JUW')[0]->id);
+        $this->assertSame('the-city-school', PakGeoData::searchInstitutions('PAF Chapter')[0]->id);
+        $this->assertSame('giki', PakGeoData::searchInstitutions('GIKI')[0]->id);
+        $this->assertSame('uhe', PakGeoData::searchInstitutions('University of Home Economics')[0]->id);
+        $this->assertSame('lcwu', PakGeoData::searchInstitutions('Lahore College of Women')[0]->id);
+        $this->assertSame(
+            'beaconhouse-college-programme',
+            PakGeoData::searchInstitutions('Beaconhouse', category: 'college')[0]->id
+        );
+
+        // City & province lookups
+        $topiInsts = PakGeoData::getInstitutionsByCity('topi');
+        $this->assertTrue(
+            count(array_filter($topiInsts, static fn($i): bool => $i->id === 'giki')) > 0
+        );
+        $this->assertNotEmpty(PakGeoData::getInstitutionsByProvince('gilgit-baltistan'));
+        $this->assertSame([], PakGeoData::searchInstitutions(''));
+    }
 }
 
 // Standalone runner execution fallback if invoked directly via PHP CLI without phpunit binary

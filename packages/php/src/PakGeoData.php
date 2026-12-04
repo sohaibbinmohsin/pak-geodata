@@ -8,6 +8,8 @@ use PakGeoData\Models\Area;
 use PakGeoData\Models\City;
 use PakGeoData\Models\CityBounds;
 use PakGeoData\Models\Coordinates;
+use PakGeoData\Models\Institution;
+use PakGeoData\Models\InstitutionBranch;
 use PakGeoData\Models\NearestAreaResult;
 use PakGeoData\Models\Province;
 use PakGeoData\Models\SearchResult;
@@ -40,6 +42,21 @@ final class PakGeoData
 
     /** @var array<string, array<Area>>|null */
     private static ?array $areasByPostalCode = null;
+
+    /** @var array<Institution>|null */
+    private static ?array $institutions = null;
+
+    /** @var array<string, Institution>|null */
+    private static ?array $institutionsById = null;
+
+    /** @var array<string, array<Institution>>|null */
+    private static ?array $institutionsByCategory = null;
+
+    /** @var array<string, array<Institution>>|null */
+    private static ?array $institutionsByCity = null;
+
+    /** @var array<string, array<Institution>>|null */
+    private static ?array $institutionsByProvince = null;
 
     private function __construct() {}
 
@@ -382,4 +399,162 @@ final class PakGeoData
         self::$areasByCity = $areasByCity;
         self::$areasByPostalCode = $areasByPostalCode;
     }
+
+    /**
+     * Returns all verified Pakistani educational institutions (schools, colleges, and universities).
+     *
+     * @return array<Institution>
+     */
+    public static function getAllInstitutions(): array
+    {
+        self::ensureInstitutionsLoaded();
+        return self::$institutions;
+    }
+
+    /**
+     * Finds an educational institution by its canonical slug identifier (e.g. "lums", "nust", "smiu").
+     */
+    public static function getInstitutionById(string $id): ?Institution
+    {
+        self::ensureInstitutionsLoaded();
+        $key = strtolower(trim($id));
+        return self::$institutionsById[$key] ?? null;
+    }
+
+    /**
+     * Returns all verified educational institutions matching a category ("school", "college", or "university").
+     *
+     * @return array<Institution>
+     */
+    public static function getInstitutionsByCategory(string $category): array
+    {
+        self::ensureInstitutionsLoaded();
+        $key = strtolower(trim($category));
+        return self::$institutionsByCategory[$key] ?? [];
+    }
+
+    /**
+     * Returns all educational institutions located in or operating a branch in the specified city.
+     *
+     * @return array<Institution>
+     */
+    public static function getInstitutionsByCity(string $cityId): array
+    {
+        self::ensureInstitutionsLoaded();
+        $key = strtolower(trim($cityId));
+        return self::$institutionsByCity[$key] ?? [];
+    }
+
+    /**
+     * Returns all educational institutions located in or operating a branch in the specified province.
+     *
+     * @return array<Institution>
+     */
+    public static function getInstitutionsByProvince(string $provinceId): array
+    {
+        self::ensureInstitutionsLoaded();
+        $key = strtolower(trim($provinceId));
+        return self::$institutionsByProvince[$key] ?? [];
+    }
+
+    /**
+     * Returns all verified branches or campuses for a given institution identifier.
+     *
+     * @return array<InstitutionBranch>
+     */
+    public static function getBranchesByInstitution(string $institutionId): array
+    {
+        $inst = self::getInstitutionById($institutionId);
+        return $inst !== null ? $inst->branches : [];
+    }
+
+    /**
+     * Searches Pakistani educational institutions by name, acronym/alias, or branch.
+     *
+     * @return array<Institution>
+     */
+    public static function searchInstitutions(
+        string $query,
+        ?string $category = null,
+        ?string $cityId = null,
+        int $limit = 20,
+        ?string $provinceId = null
+    ): array {
+        return InstitutionsSearch::searchInstitutions($query, $category, $cityId, $limit, $provinceId);
+    }
+
+    /**
+     * Lazily loads and indexes educational institution datasets.
+     */
+    private static function ensureInstitutionsLoaded(): void
+    {
+        if (self::$institutions !== null) {
+            return;
+        }
+
+        /** @var array<array<string, mixed>> $raw */
+        $raw = require __DIR__ . '/Data/Institutions.php';
+        $institutions = [];
+        $institutionsById = [];
+        $institutionsByCategory = [];
+        $institutionsByCity = [];
+        $institutionsByProvince = [];
+
+        foreach ($raw as $item) {
+            $branches = [];
+            if (!empty($item['branches']) && is_array($item['branches'])) {
+                foreach ($item['branches'] as $bRaw) {
+                    $branches[] = new InstitutionBranch(
+                        id: (string) $bRaw['id'],
+                        name: (string) $bRaw['name'],
+                        cityId: (string) $bRaw['cityId'],
+                        provinceId: (string) $bRaw['provinceId'],
+                        aliases: isset($bRaw['aliases']) ? (array) $bRaw['aliases'] : []
+                    );
+                }
+            }
+
+            $inst = new Institution(
+                id: (string) $item['id'],
+                name: (string) $item['name'],
+                category: (string) $item['category'],
+                sector: isset($item['sector']) ? (string) $item['sector'] : null,
+                cityId: isset($item['cityId']) ? (string) $item['cityId'] : null,
+                provinceId: isset($item['provinceId']) ? (string) $item['provinceId'] : null,
+                aliases: isset($item['aliases']) ? (array) $item['aliases'] : [],
+                branches: $branches
+            );
+
+            $institutions[] = $inst;
+            $institutionsById[strtolower(trim($inst->id))] = $inst;
+            $institutionsByCategory[strtolower(trim($inst->category))][] = $inst;
+
+            $citySeen = [];
+            $provSeen = [];
+            if ($inst->cityId !== null && $inst->cityId !== '') {
+                $citySeen[strtolower(trim($inst->cityId))] = true;
+            }
+            if ($inst->provinceId !== null && $inst->provinceId !== '') {
+                $provSeen[strtolower(trim($inst->provinceId))] = true;
+            }
+            foreach ($branches as $b) {
+                $citySeen[strtolower(trim($b->cityId))] = true;
+                $provSeen[strtolower(trim($b->provinceId))] = true;
+            }
+
+            foreach (array_keys($citySeen) as $ck) {
+                $institutionsByCity[$ck][] = $inst;
+            }
+            foreach (array_keys($provSeen) as $pk) {
+                $institutionsByProvince[$pk][] = $inst;
+            }
+        }
+
+        self::$institutions = $institutions;
+        self::$institutionsById = $institutionsById;
+        self::$institutionsByCategory = $institutionsByCategory;
+        self::$institutionsByCity = $institutionsByCity;
+        self::$institutionsByProvince = $institutionsByProvince;
+    }
 }
+

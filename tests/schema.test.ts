@@ -246,3 +246,46 @@ test('validates all cities/*.json files', () => {
     assert.ok(foundCity.postalCodeRange, `Major city '${mc}' must have postalCodeRange defined`);
   }
 });
+
+test('InstitutionSchema validates institution structures and data/institutions/*.json files', async () => {
+  const { InstitutionSchema } = await import('../pipeline/validators/schema.js');
+
+  const validInstitution = {
+    id: 'smiu',
+    name: 'Sindh Madressatul Islam University',
+    category: 'university',
+    sector: 'public',
+    cityId: 'karachi',
+    provinceId: 'sindh',
+    aliases: ['SMIU', 'Sindh Madressatul Islam'],
+    branches: [
+      {
+        id: 'smiu-city-campus',
+        name: 'City Campus, Karachi',
+        cityId: 'karachi',
+        provinceId: 'sindh',
+        aliases: ['SMIU Main']
+      }
+    ]
+  };
+
+  assert.doesNotThrow(() => InstitutionSchema.parse(validInstitution));
+  assert.throws(() => InstitutionSchema.parse({ ...validInstitution, category: 'academy' }));
+  assert.throws(() => InstitutionSchema.parse({ ...validInstitution, id: 'Invalid_ID' }));
+
+  const instDir = 'data/institutions';
+  assert.ok(fs.existsSync(instDir), 'data/institutions directory must exist');
+  for (const file of ['schools.json', 'colleges.json', 'universities.json']) {
+    const filePath = path.join(instDir, file);
+    assert.ok(fs.existsSync(filePath), `Missing institution file: ${file}`);
+    const list = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+    assert.ok(Array.isArray(list) && list.length > 0, `${file} must be a non-empty array`);
+    for (const inst of list) {
+      assert.doesNotThrow(
+        () => InstitutionSchema.parse(inst),
+        `Failed validating institution ${inst.id} in ${file}`
+      );
+    }
+  }
+});
+

@@ -112,6 +112,13 @@ func main() {
 | `GetNearestArea(coords, opts)` | `(*Area, float64, bool)` | Finds closest area to target coordinates |
 | `SearchAreas(query, opts)` | `[]SearchResult` | Multi-script ranked search |
 | `NormalizeUrduText(text)` | `string` | Strips diacritics, unifies letters and digits |
+| `GetAllInstitutions()` | `[]Institution` | Returns all 405 verified Pakistani schools, colleges, and universities |
+| `GetInstitutionByID(id)` | `(Institution, bool)` | Finds an institution by canonical slug |
+| `GetInstitutionsByCategory(cat)` | `[]Institution` | Filters by `"school"`, `"college"`, or `"university"` |
+| `GetInstitutionsByCity(cityID)` | `[]Institution` | Returns institutions located in or operating a branch in `cityID` |
+| `GetInstitutionsByProvince(provID)` | `[]Institution` | Returns institutions located in or operating a branch in `provID` |
+| `GetBranchesByInstitution(id)` | `[]InstitutionBranch` | Returns all campuses/branches for an institution |
+| `SearchInstitutions(query, opts)` | `[]Institution` | Ranked search across names, acronyms/aliases, and branches |
 
 ---
 

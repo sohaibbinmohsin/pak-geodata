@@ -74,3 +74,33 @@ type SearchOptions struct {
 	ProvinceID string `json:"provinceId,omitempty"`
 	Limit      int    `json:"limit,omitempty"`
 }
+
+// InstitutionBranch represents a campus or branch of a Pakistani educational institution.
+type InstitutionBranch struct {
+	ID         string   `json:"id"`
+	Name       string   `json:"name"`
+	CityID     string   `json:"cityId"`
+	ProvinceID string   `json:"provinceId"`
+	Aliases    []string `json:"aliases"`
+}
+
+// Institution represents a verified Pakistani educational institution (school, college, or university).
+type Institution struct {
+	ID         string              `json:"id"`
+	Name       string              `json:"name"`
+	Category   string              `json:"category"`
+	Sector     string              `json:"sector,omitempty"`
+	CityID     string              `json:"cityId,omitempty"`
+	ProvinceID string              `json:"provinceId,omitempty"`
+	Aliases    []string            `json:"aliases"`
+	Branches   []InstitutionBranch `json:"branches"`
+}
+
+// InstitutionSearchOptions configures filtering and result limits for educational institution searches.
+type InstitutionSearchOptions struct {
+	Category   string `json:"category,omitempty"`
+	CityID     string `json:"cityId,omitempty"`
+	ProvinceID string `json:"provinceId,omitempty"`
+	Limit      int    `json:"limit,omitempty"`
+}
+

@@ -1,0 +1,789 @@
+[
+  {
+    "id": "beaconhouse-college-programme",
+    "name": "Beaconhouse College Programme",
+    "category": "college",
+    "sector": "private",
+    "aliases": ["BCP", "Beaconhouse College"],
+    "branches": [
+      { "id": "beaconhouse-college-programme-lahore-gulberg", "name": "Gulberg Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BCP Gulberg"] },
+      { "id": "beaconhouse-college-programme-lahore-defence", "name": "Defence Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BCP Defence", "BCP DHA"] },
+      { "id": "beaconhouse-college-programme-lahore-johar-town", "name": "Johar Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BCP JT", "BCP Johar Town"] },
+      { "id": "beaconhouse-college-programme-lahore-canal-side", "name": "Canal Side Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["BCP Canal"] },
+      { "id": "beaconhouse-college-programme-karachi-pechs", "name": "PECHS Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BCP PECHS"] },
+      { "id": "beaconhouse-college-programme-karachi-defence", "name": "Defence Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BCP DHA Karachi"] },
+      { "id": "beaconhouse-college-programme-karachi-gulshan", "name": "Gulshan Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BCP Gulshan"] },
+      { "id": "beaconhouse-college-programme-karachi-north-nazimabad", "name": "North Nazimabad Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["BCP North Nazimabad"] },
+      { "id": "beaconhouse-college-programme-islamabad-margalla", "name": "Margalla Campus (BMI), Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["BCP Margalla", "BCP BMI"] },
+      { "id": "beaconhouse-college-programme-rawalpindi-potohar", "name": "Potohar Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["BCP Potohar"] },
+      { "id": "beaconhouse-college-programme-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["BCP Faisalabad"] },
+      { "id": "beaconhouse-college-programme-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["BCP Multan"] },
+      { "id": "beaconhouse-college-programme-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["BCP Peshawar"] },
+      { "id": "beaconhouse-college-programme-quetta", "name": "Quetta Campus", "cityId": "quetta", "provinceId": "balochistan", "aliases": ["BCP Quetta"] },
+      { "id": "beaconhouse-college-programme-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["BCP Gujranwala"] },
+      { "id": "beaconhouse-college-programme-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["BCP Sialkot"] },
+      { "id": "beaconhouse-college-programme-hyderabad", "name": "Hyderabad Campus", "cityId": "hyderabad", "provinceId": "sindh", "aliases": ["BCP Hyderabad"] },
+      { "id": "beaconhouse-college-programme-abbottabad", "name": "Abbottabad Campus", "cityId": "abbottabad", "provinceId": "kpk", "aliases": ["BCP Abbottabad"] }
+    ]
+  },
+  {
+    "id": "roots-ivy",
+    "name": "Roots IVY International",
+    "category": "college",
+    "sector": "private",
+    "aliases": ["Roots IVY", "IVY", "Roots IVY College"],
+    "branches": [
+      { "id": "roots-ivy-islamabad-riverview", "name": "Riverview Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["Roots IVY Islamabad"] },
+      { "id": "roots-ivy-rawalpindi-dha", "name": "DHA Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Roots IVY Rawalpindi"] },
+      { "id": "roots-ivy-lahore-dha", "name": "DHA Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Roots IVY Lahore"] },
+      { "id": "roots-ivy-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["Roots IVY Faisalabad"] },
+      { "id": "roots-ivy-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["Roots IVY Multan"] },
+      { "id": "roots-ivy-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Roots IVY Karachi"] },
+      { "id": "roots-ivy-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Roots IVY Peshawar"] },
+      { "id": "roots-ivy-wah-cantt", "name": "Wah Cantt Campus", "cityId": "wah-cantt", "provinceId": "punjab", "aliases": ["Roots IVY Wah"] }
+    ]
+  },
+  {
+    "id": "tmuc",
+    "name": "The Millennium Universal College",
+    "category": "college",
+    "sector": "private",
+    "aliases": ["TMUC", "Millennium Universal College"],
+    "branches": [
+      { "id": "tmuc-islamabad-h11", "name": "H-11/4 Flagship Campus, Islamabad", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["TMUC Islamabad"] },
+      { "id": "tmuc-rawalpindi-bahria", "name": "Bahria Springs Campus, Rawalpindi", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["TMUC Rawalpindi"] },
+      { "id": "tmuc-lahore-dha", "name": "DHA Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["TMUC Lahore"] },
+      { "id": "tmuc-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": ["TMUC Karachi"] },
+      { "id": "tmuc-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["TMUC Faisalabad"] },
+      { "id": "tmuc-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["TMUC Gujranwala"] },
+      { "id": "tmuc-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["TMUC Multan"] },
+      { "id": "tmuc-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["TMUC Peshawar"] }
+    ]
+  },
+  {
+    "id": "kips-college",
+    "name": "KIPS College",
+    "category": "college",
+    "sector": "private",
+    "aliases": ["KIPS", "KIPS Colleges"],
+    "branches": [
+      { "id": "kips-college-lahore-johar-town", "name": "Johar Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["KIPS JT"] },
+      { "id": "kips-college-lahore-gulberg", "name": "Gulberg Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["KIPS Gulberg"] },
+      { "id": "kips-college-lahore-garden-town", "name": "Garden Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["KIPS Garden Town"] },
+      { "id": "kips-college-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["KIPS Rawalpindi"] },
+      { "id": "kips-college-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["KIPS Islamabad"] },
+      { "id": "kips-college-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["KIPS Faisalabad"] },
+      { "id": "kips-college-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["KIPS Multan"] },
+      { "id": "kips-college-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["KIPS Gujranwala"] },
+      { "id": "kips-college-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["KIPS Sialkot"] },
+      { "id": "kips-college-sargodha", "name": "Sargodha Campus", "cityId": "sargodha", "provinceId": "punjab", "aliases": ["KIPS Sargodha"] },
+      { "id": "kips-college-bahawalpur", "name": "Bahawalpur Campus", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["KIPS Bahawalpur"] },
+      { "id": "kips-college-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["KIPS Peshawar"] },
+      { "id": "kips-college-abbottabad", "name": "Abbottabad Campus", "cityId": "abbottabad", "provinceId": "kpk", "aliases": ["KIPS Abbottabad"] },
+      { "id": "kips-college-gujrat", "name": "Gujrat Campus", "cityId": "gujrat", "provinceId": "punjab", "aliases": ["KIPS Gujrat"] },
+      { "id": "kips-college-sahiwal", "name": "Sahiwal Campus", "cityId": "sahiwal", "provinceId": "punjab", "aliases": ["KIPS Sahiwal"] },
+      { "id": "kips-college-wah-cantt", "name": "Wah Cantt Campus", "cityId": "wah-cantt", "provinceId": "punjab", "aliases": ["KIPS Wah"] },
+      { "id": "kips-college-rahim-yar-khan", "name": "Rahim Yar Khan Campus", "cityId": "rahim-yar-khan", "provinceId": "punjab", "aliases": ["KIPS RYK"] }
+    ]
+  },
+  {
+    "id": "punjab-group-of-colleges",
+    "name": "Punjab Group of Colleges",
+    "category": "college",
+    "sector": "private",
+    "aliases": ["PGC", "Punjab College", "Punjab Colleges"],
+    "branches": [
+      { "id": "punjab-group-of-colleges-lahore-main", "name": "Main Campus (Muslim Town), Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["PGC Lahore", "PGC Muslim Town"] },
+      { "id": "punjab-group-of-colleges-lahore-johar-town", "name": "Johar Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["PGC Johar Town"] },
+      { "id": "punjab-group-of-colleges-lahore-dha", "name": "DHA Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["PGC DHA"] },
+      { "id": "punjab-group-of-colleges-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["PGC Rawalpindi"] },
+      { "id": "punjab-group-of-colleges-islamabad", "name": "Islamabad Campus (H-11)", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": ["PGC Islamabad"] },
+      { "id": "punjab-group-of-colleges-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["PGC Faisalabad"] },
+      { "id": "punjab-group-of-colleges-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["PGC Multan"] },
+      { "id": "punjab-group-of-colleges-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["PGC Gujranwala"] },
+      { "id": "punjab-group-of-colleges-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["PGC Sialkot"] },
+      { "id": "punjab-group-of-colleges-sargodha", "name": "Sargodha Campus", "cityId": "sargodha", "provinceId": "punjab", "aliases": ["PGC Sargodha"] },
+      { "id": "punjab-group-of-colleges-bahawalpur", "name": "Bahawalpur Campus", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["PGC Bahawalpur"] },
+      { "id": "punjab-group-of-colleges-sahiwal", "name": "Sahiwal Campus", "cityId": "sahiwal", "provinceId": "punjab", "aliases": ["PGC Sahiwal"] },
+      { "id": "punjab-group-of-colleges-gujrat", "name": "Gujrat Campus", "cityId": "gujrat", "provinceId": "punjab", "aliases": ["PGC Gujrat"] },
+      { "id": "punjab-group-of-colleges-sheikhupura", "name": "Sheikhupura Campus", "cityId": "sheikhupura", "provinceId": "punjab", "aliases": ["PGC Sheikhupura"] },
+      { "id": "punjab-group-of-colleges-okara", "name": "Okara Campus", "cityId": "okara", "provinceId": "punjab", "aliases": ["PGC Okara"] },
+      { "id": "punjab-group-of-colleges-jhelum", "name": "Jhelum Campus", "cityId": "jhelum", "provinceId": "punjab", "aliases": ["PGC Jhelum"] },
+      { "id": "punjab-group-of-colleges-rahim-yar-khan", "name": "Rahim Yar Khan Campus", "cityId": "rahim-yar-khan", "provinceId": "punjab", "aliases": ["PGC RYK"] },
+      { "id": "punjab-group-of-colleges-dera-ghazi-khan", "name": "Dera Ghazi Khan Campus", "cityId": "dera-ghazi-khan", "provinceId": "punjab", "aliases": ["PGC DG Khan"] },
+      { "id": "punjab-group-of-colleges-narowal", "name": "Narowal Campus", "cityId": "narowal", "provinceId": "punjab", "aliases": ["PGC Narowal"] },
+      { "id": "punjab-group-of-colleges-wah-cantt", "name": "Wah Cantt Campus", "cityId": "wah-cantt", "provinceId": "punjab", "aliases": ["PGC Wah"] },
+      { "id": "punjab-group-of-colleges-mianwali", "name": "Mianwali Campus", "cityId": "mianwali", "provinceId": "punjab", "aliases": ["PGC Mianwali"] },
+      { "id": "punjab-group-of-colleges-burewala", "name": "Burewala Campus", "cityId": "burewala", "provinceId": "punjab", "aliases": ["PGC Burewala"] },
+      { "id": "punjab-group-of-colleges-toba-tek-singh", "name": "Toba Tek Singh Campus", "cityId": "toba-tek-singh", "provinceId": "punjab", "aliases": ["PGC TTS"] },
+      { "id": "punjab-group-of-colleges-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["PGC Peshawar"] },
+      { "id": "punjab-group-of-colleges-abbottabad", "name": "Abbottabad Campus", "cityId": "abbottabad", "provinceId": "kpk", "aliases": ["PGC Abbottabad"] },
+      { "id": "punjab-group-of-colleges-mirpur", "name": "Mirpur Campus", "cityId": "mirpur", "provinceId": "ajk", "aliases": ["PGC Mirpur"] },
+      { "id": "punjab-group-of-colleges-muzaffarabad", "name": "Muzaffarabad Campus", "cityId": "muzaffarabad", "provinceId": "ajk", "aliases": ["PGC Muzaffarabad"] }
+    ]
+  },
+  {
+    "id": "heuser-college",
+    "name": "Heuser College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Heuser", "Heuser P.A.C."],
+    "branches": [
+      { "id": "heuser-college-pechs", "name": "PECHS Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Heuser PECHS"] },
+      { "id": "heuser-college-dha", "name": "DHA Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Heuser DHA"] }
+    ]
+  },
+  {
+    "id": "generations-college",
+    "name": "Generations College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Generation's College", "Generations A Level"],
+    "branches": [
+      { "id": "generations-college-south", "name": "South Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Generations College South"] },
+      { "id": "generations-college-north", "name": "North Nazimabad Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Generations College North"] }
+    ]
+  },
+  {
+    "id": "nixor-college",
+    "name": "Nixor College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Nixor"],
+    "branches": [
+      { "id": "nixor-college-clifton", "name": "Clifton Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Nixor Clifton"] },
+      { "id": "nixor-college-bahadurabad", "name": "Bahadurabad Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Nixor Bahadurabad"] }
+    ]
+  },
+  {
+    "id": "cedar-college",
+    "name": "Cedar College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Cedar"],
+    "branches": [
+      { "id": "cedar-college-pechs", "name": "PECHS Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Cedar PECHS"] },
+      { "id": "cedar-college-dha", "name": "DHA Campus, Karachi", "cityId": "karachi", "provinceId": "sindh", "aliases": ["Cedar DHA"] }
+    ]
+  },
+  {
+    "id": "alpha-college",
+    "name": "Alpha College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Alpha"],
+    "branches": []
+  },
+  {
+    "id": "whales-college",
+    "name": "Whales College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Whales"],
+    "branches": []
+  },
+  {
+    "id": "highbrow-college",
+    "name": "Highbrow College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Highbrow"],
+    "branches": []
+  },
+  {
+    "id": "credo-college",
+    "name": "Credo College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Credo"],
+    "branches": []
+  },
+  {
+    "id": "sceptre-college",
+    "name": "Sceptre College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Sceptre"],
+    "branches": []
+  },
+  {
+    "id": "superior-group-of-colleges",
+    "name": "Superior Group of Colleges",
+    "category": "college",
+    "sector": "private",
+    "aliases": ["Superior College", "SGC"],
+    "branches": [
+      { "id": "superior-group-of-colleges-lahore", "name": "Lahore Campuses", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Superior College Lahore"] },
+      { "id": "superior-group-of-colleges-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Superior College Rawalpindi"] },
+      { "id": "superior-group-of-colleges-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["Superior College Faisalabad"] },
+      { "id": "superior-group-of-colleges-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["Superior College Multan"] },
+      { "id": "superior-group-of-colleges-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["Superior College Gujranwala"] },
+      { "id": "superior-group-of-colleges-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["Superior College Sialkot"] },
+      { "id": "superior-group-of-colleges-sargodha", "name": "Sargodha Campus", "cityId": "sargodha", "provinceId": "punjab", "aliases": ["Superior College Sargodha"] },
+      { "id": "superior-group-of-colleges-bahawalpur", "name": "Bahawalpur Campus", "cityId": "bahawalpur", "provinceId": "punjab", "aliases": ["Superior College Bahawalpur"] },
+      { "id": "superior-group-of-colleges-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": ["Superior College Peshawar"] }
+    ]
+  },
+  {
+    "id": "aspire-group-of-colleges",
+    "name": "Aspire Group of Colleges",
+    "category": "college",
+    "sector": "private",
+    "aliases": ["Aspire College", "Aspire"],
+    "branches": [
+      { "id": "aspire-group-of-colleges-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Aspire Lahore"] },
+      { "id": "aspire-group-of-colleges-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": ["Aspire Faisalabad"] },
+      { "id": "aspire-group-of-colleges-multan", "name": "Multan Campus", "cityId": "multan", "provinceId": "punjab", "aliases": ["Aspire Multan"] },
+      { "id": "aspire-group-of-colleges-gujranwala", "name": "Gujranwala Campus", "cityId": "gujranwala", "provinceId": "punjab", "aliases": ["Aspire Gujranwala"] },
+      { "id": "aspire-group-of-colleges-sialkot", "name": "Sialkot Campus", "cityId": "sialkot", "provinceId": "punjab", "aliases": ["Aspire Sialkot"] },
+      { "id": "aspire-group-of-colleges-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": ["Aspire Rawalpindi"] }
+    ]
+  },
+  {
+    "id": "concordia-colleges",
+    "name": "Concordia Colleges",
+    "category": "college",
+    "sector": "private",
+    "aliases": ["Concordia"],
+    "branches": [
+      { "id": "concordia-colleges-lahore", "name": "Lahore Campus", "cityId": "lahore", "provinceId": "punjab", "aliases": [] },
+      { "id": "concordia-colleges-karachi", "name": "Karachi Campus", "cityId": "karachi", "provinceId": "sindh", "aliases": [] },
+      { "id": "concordia-colleges-islamabad", "name": "Islamabad Campus", "cityId": "islamabad", "provinceId": "islamabad-ict", "aliases": [] },
+      { "id": "concordia-colleges-rawalpindi", "name": "Rawalpindi Campus", "cityId": "rawalpindi", "provinceId": "punjab", "aliases": [] },
+      { "id": "concordia-colleges-faisalabad", "name": "Faisalabad Campus", "cityId": "faisalabad", "provinceId": "punjab", "aliases": [] },
+      { "id": "concordia-colleges-peshawar", "name": "Peshawar Campus", "cityId": "peshawar", "provinceId": "kpk", "aliases": [] }
+    ]
+  },
+  {
+    "id": "unique-group-of-institutions",
+    "name": "Unique Group of Institutions",
+    "category": "college",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["Unique College", "UGI"],
+    "branches": [
+      { "id": "unique-group-of-institutions-muslim-town", "name": "Muslim Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Unique Muslim Town"] },
+      { "id": "unique-group-of-institutions-gulberg", "name": "Gulberg Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Unique Gulberg"] },
+      { "id": "unique-group-of-institutions-johar-town", "name": "Johar Town Campus, Lahore", "cityId": "lahore", "provinceId": "punjab", "aliases": ["Unique Johar Town"] }
+    ]
+  },
+  {
+    "id": "universal-college-islamabad",
+    "name": "Universal College Islamabad",
+    "category": "college",
+    "sector": "private",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": ["UCI"],
+    "branches": []
+  },
+  {
+    "id": "govt-college-of-science-lahore",
+    "name": "Government Graduate College of Science, Wahdat Road",
+    "category": "college",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["GCS Lahore", "Wahdat Road College"],
+    "branches": []
+  },
+  {
+    "id": "islamia-college-civil-lines",
+    "name": "Government Islamia Graduate College, Civil Lines",
+    "category": "college",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["Islamia College Civil Lines", "ICCL"],
+    "branches": []
+  },
+  {
+    "id": "mao-college-lahore",
+    "name": "Government MAO Graduate College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["MAO College"],
+    "branches": []
+  },
+  {
+    "id": "queen-mary-college",
+    "name": "Queen Mary Graduate College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["QMC", "Queen Mary College"],
+    "branches": []
+  },
+  {
+    "id": "dj-science-college",
+    "name": "D.J. Sindh Government Science College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["DJ College", "DJ Science College"],
+    "branches": []
+  },
+  {
+    "id": "adamjee-science-college",
+    "name": "Adamjee Government Science College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Adamjee College", "AGSC"],
+    "branches": []
+  },
+  {
+    "id": "dehli-college-karachi",
+    "name": "Government Dehli College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["Dehli College", "Delhi College Karachi"],
+    "branches": []
+  },
+  {
+    "id": "st-josephs-college-karachi",
+    "name": "St. Joseph's College for Women",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["St Josephs College"],
+    "branches": []
+  },
+  {
+    "id": "st-patricks-college-karachi",
+    "name": "St. Patrick's College, Karachi",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["St Patricks College"],
+    "branches": []
+  },
+  {
+    "id": "pechs-college-karachi",
+    "name": "BAMM PECHS Government College for Women",
+    "category": "college",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["PECHS College", "BAMM PECHS"],
+    "branches": []
+  },
+  {
+    "id": "gcc-karachi",
+    "name": "Government College of Commerce & Economics, Karachi",
+    "category": "college",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["GCC Karachi", "Commerce College Karachi"],
+    "branches": []
+  },
+  {
+    "id": "edwardes-college-peshawar",
+    "name": "Edwardes College Peshawar",
+    "category": "college",
+    "sector": "private",
+    "cityId": "peshawar",
+    "provinceId": "kpk",
+    "aliases": ["Edwardes College", "Edwardes"],
+    "branches": []
+  },
+  {
+    "id": "gordon-college-rawalpindi",
+    "name": "Gordon College Rawalpindi",
+    "category": "college",
+    "sector": "public",
+    "cityId": "rawalpindi",
+    "provinceId": "punjab",
+    "aliases": ["Gordon College"],
+    "branches": []
+  },
+  {
+    "id": "murray-college-sialkot",
+    "name": "Government Murray Graduate College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "sialkot",
+    "provinceId": "punjab",
+    "aliases": ["Murray College"],
+    "branches": []
+  },
+  {
+    "id": "se-college-bahawalpur",
+    "name": "Government Sadiq Egerton Graduate College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "bahawalpur",
+    "provinceId": "punjab",
+    "aliases": ["SE College", "Sadiq Egerton College"],
+    "branches": []
+  },
+  {
+    "id": "govt-science-college-quetta",
+    "name": "Government Science College Quetta",
+    "category": "college",
+    "sector": "public",
+    "cityId": "quetta",
+    "provinceId": "balochistan",
+    "aliases": ["Science College Quetta"],
+    "branches": []
+  },
+  {
+    "id": "tameer-i-nau-public-college",
+    "name": "Tameer-i-Nau Public College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "quetta",
+    "provinceId": "balochistan",
+    "aliases": ["Tameer-i-Nau", "TINPC"],
+    "branches": []
+  },
+  {
+    "id": "allama-iqbal-medical-college",
+    "name": "Allama Iqbal Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["AIMC"],
+    "branches": []
+  },
+  {
+    "id": "sims-lahore",
+    "name": "Services Institute of Medical Sciences",
+    "category": "college",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["SIMS"],
+    "branches": []
+  },
+  {
+    "id": "ameer-ud-din-medical-college",
+    "name": "Ameer-ud-Din Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["AMC Lahore", "PGMI Lahore"],
+    "branches": []
+  },
+  {
+    "id": "cmh-lahore-medical-college",
+    "name": "CMH Lahore Medical College and Institute of Dentistry",
+    "category": "college",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["CMH LMC", "CMH Medical College"],
+    "branches": []
+  },
+  {
+    "id": "shalamar-medical-and-dental-college",
+    "name": "Shalamar Medical and Dental College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["SMDC"],
+    "branches": []
+  },
+  {
+    "id": "fmh-college-of-medicine",
+    "name": "FMH College of Medicine & Dentistry",
+    "category": "college",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["FMHCMD", "Fatima Memorial College"],
+    "branches": []
+  },
+  {
+    "id": "lahore-medical-and-dental-college",
+    "name": "Lahore Medical & Dental College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["LMDC"],
+    "branches": []
+  },
+  {
+    "id": "demontmorency-college-of-dentistry",
+    "name": "de'Montmorency College of Dentistry",
+    "category": "college",
+    "sector": "public",
+    "cityId": "lahore",
+    "provinceId": "punjab",
+    "aliases": ["DCD", "de'Montmorency"],
+    "branches": []
+  },
+  {
+    "id": "army-medical-college",
+    "name": "Army Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "rawalpindi",
+    "provinceId": "punjab",
+    "aliases": ["AMC", "AMC Rawalpindi"],
+    "branches": []
+  },
+  {
+    "id": "karachi-medical-and-dental-college",
+    "name": "Karachi Medical & Dental College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["KMDC"],
+    "branches": []
+  },
+  {
+    "id": "liaquat-national-medical-college",
+    "name": "Liaquat National Hospital & Medical College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["LNMC"],
+    "branches": []
+  },
+  {
+    "id": "altamash-institute-of-dental-medicine",
+    "name": "Altamash Institute of Dental Medicine",
+    "category": "college",
+    "sector": "private",
+    "cityId": "karachi",
+    "provinceId": "sindh",
+    "aliases": ["AIDM", "Altamash Dental College"],
+    "branches": []
+  },
+  {
+    "id": "khyber-medical-college",
+    "name": "Khyber Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "peshawar",
+    "provinceId": "kpk",
+    "aliases": ["KMC", "KMC Peshawar"],
+    "branches": []
+  },
+  {
+    "id": "khyber-college-of-dentistry",
+    "name": "Khyber College of Dentistry",
+    "category": "college",
+    "sector": "public",
+    "cityId": "peshawar",
+    "provinceId": "kpk",
+    "aliases": ["KCD"],
+    "branches": []
+  },
+  {
+    "id": "ayub-medical-college",
+    "name": "Ayub Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "abbottabad",
+    "provinceId": "kpk",
+    "aliases": ["AMC Abbottabad"],
+    "branches": []
+  },
+  {
+    "id": "bolan-medical-college",
+    "name": "Bolan Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "quetta",
+    "provinceId": "balochistan",
+    "aliases": ["BMC", "BMC Quetta"],
+    "branches": []
+  },
+  {
+    "id": "quaid-e-azam-medical-college",
+    "name": "Quaid-e-Azam Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "bahawalpur",
+    "provinceId": "punjab",
+    "aliases": ["QAMC"],
+    "branches": []
+  },
+  {
+    "id": "punjab-medical-college",
+    "name": "Punjab Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "faisalabad",
+    "provinceId": "punjab",
+    "aliases": ["PMC Faisalabad", "FMU"],
+    "branches": []
+  },
+  {
+    "id": "sargodha-medical-college",
+    "name": "Sargodha Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "sargodha",
+    "provinceId": "punjab",
+    "aliases": ["SMC Sargodha"],
+    "branches": []
+  },
+  {
+    "id": "gujranwala-medical-college",
+    "name": "Gujranwala Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "gujranwala",
+    "provinceId": "punjab",
+    "aliases": ["GMC Gujranwala"],
+    "branches": []
+  },
+  {
+    "id": "kmsmc-sialkot",
+    "name": "Khawaja Muhammad Safdar Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "sialkot",
+    "provinceId": "punjab",
+    "aliases": ["KMSMC", "Sialkot Medical College"],
+    "branches": []
+  },
+  {
+    "id": "sheikh-zayed-medical-college",
+    "name": "Sheikh Zayed Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "rahim-yar-khan",
+    "provinceId": "punjab",
+    "aliases": ["SZMC", "SZMC RYK"],
+    "branches": []
+  },
+  {
+    "id": "sahiwal-medical-college",
+    "name": "Sahiwal Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "sahiwal",
+    "provinceId": "punjab",
+    "aliases": ["SLMC"],
+    "branches": []
+  },
+  {
+    "id": "dg-khan-medical-college",
+    "name": "D.G. Khan Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "dera-ghazi-khan",
+    "provinceId": "punjab",
+    "aliases": ["DGKMC"],
+    "branches": []
+  },
+  {
+    "id": "nawaz-sharif-medical-college",
+    "name": "Nawaz Sharif Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "gujrat",
+    "provinceId": "punjab",
+    "aliases": ["NSMC"],
+    "branches": []
+  },
+  {
+    "id": "wah-medical-college",
+    "name": "Wah Medical College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "wah-cantt",
+    "provinceId": "punjab",
+    "aliases": ["WMC"],
+    "branches": []
+  },
+  {
+    "id": "federal-medical-college",
+    "name": "Federal Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": ["FMC", "FMDC"],
+    "branches": []
+  },
+  {
+    "id": "shifa-college-of-medicine",
+    "name": "Shifa College of Medicine",
+    "category": "college",
+    "sector": "private",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": ["SCM"],
+    "branches": []
+  },
+  {
+    "id": "foundation-university-medical-college",
+    "name": "Foundation University Medical College",
+    "category": "college",
+    "sector": "private",
+    "cityId": "islamabad",
+    "provinceId": "islamabad-ict",
+    "aliases": ["FUMC"],
+    "branches": []
+  },
+  {
+    "id": "chandka-medical-college",
+    "name": "Chandka Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "larkana",
+    "provinceId": "sindh",
+    "aliases": ["CMC Larkana"],
+    "branches": []
+  },
+  {
+    "id": "ajk-medical-college",
+    "name": "Azad Jammu & Kashmir Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "muzaffarabad",
+    "provinceId": "ajk",
+    "aliases": ["AJKMC"],
+    "branches": []
+  },
+  {
+    "id": "mbbshmc-mirpur",
+    "name": "Mohtarma Benazir Bhutto Shaheed Medical College",
+    "category": "college",
+    "sector": "public",
+    "cityId": "mirpur",
+    "provinceId": "ajk",
+    "aliases": ["MBBSMC", "Mirpur Medical College"],
+    "branches": []
+  }
+]

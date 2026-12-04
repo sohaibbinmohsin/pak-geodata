@@ -28,8 +28,15 @@ execSync(
   { cwd: import.meta.dirname, stdio: 'inherit' }
 );
 
-// 4. Compile CommonJS bundles for subpath areas
-console.log('4. Compiling CommonJS subpath areas...');
+// 4. Compile CommonJS bundle for institutions subpath
+console.log('4. Compiling CommonJS institutions subpath bundle...');
+execSync(
+  'npx esbuild src/institutions.ts --bundle --platform=node --format=cjs --outfile=dist/institutions.cjs',
+  { cwd: import.meta.dirname, stdio: 'inherit' }
+);
+
+// 5. Compile CommonJS bundles for subpath areas
+console.log('5. Compiling CommonJS subpath areas...');
 const areasDir = resolve(import.meta.dirname, 'src/areas');
 const areaFiles = existsSync(areasDir)
   ? readdirSync(areasDir)

@@ -53,10 +53,30 @@ export interface ProvinceJson {
   type: string;
 }
 
+export interface InstitutionBranchJson {
+  id: string;
+  name: string;
+  cityId: string;
+  provinceId: string;
+  aliases?: string[];
+}
+
+export interface InstitutionJson {
+  id: string;
+  name: string;
+  category: string;
+  sector?: string;
+  cityId?: string;
+  provinceId?: string;
+  aliases?: string[];
+  branches?: InstitutionBranchJson[];
+}
+
 export interface CodegenResult {
   provincesCount: number;
   citiesCount: number;
   areasCount: number;
+  institutionsCount: number;
 }
 
 export function escapePhpString(val: string): string {
@@ -149,6 +169,31 @@ export function findJsonFiles(dir: string): string[] {
   return results;
 }
 
+export function generatePhpInstitutions(institutions: InstitutionJson[]): string {
+  let out = '<?php\n\ndeclare(strict_types=1);\n\nnamespace PakGeoData\\Data;\n\nreturn [\n';
+  for (const inst of institutions) {
+    out += `    [\n`;
+    out += `        'id' => ${formatValue(inst.id)},\n`;
+    out += `        'name' => ${formatValue(inst.name)},\n`;
+    out += `        'category' => ${formatValue(inst.category)},\n`;
+    out += `        'sector' => ${formatValue(inst.sector)},\n`;
+    out += `        'cityId' => ${formatValue(inst.cityId)},\n`;
+    out += `        'provinceId' => ${formatValue(inst.provinceId)},\n`;
+    out += `        'aliases' => ${formatValue(inst.aliases || [])},\n`;
+    const branches = (inst.branches || []).map((b) => ({
+      id: b.id,
+      name: b.name,
+      cityId: b.cityId,
+      provinceId: b.provinceId,
+      aliases: b.aliases || []
+    }));
+    out += `        'branches' => ${formatValue(branches)},\n`;
+    out += `    ],\n`;
+  }
+  out += '];\n';
+  return out;
+}
+
 export async function generatePhpData(
   dataDir: string,
   phpSrcDir: string,
@@ -198,9 +243,28 @@ export async function generatePhpData(
   writeFileSync(resolve(dataOutDir, 'Cities.php'), citiesPhp, 'utf-8');
   const citiesCount = allCities.length;
 
+  // 4. Educational Institutions
+  const institutionsDir = resolve(dataDir, 'institutions');
+  const allInstitutions: InstitutionJson[] = [];
+  if (existsSync(institutionsDir)) {
+    const instFiles = readdirSync(institutionsDir)
+      .filter((f) => f.endsWith('.json'))
+      .sort();
+    for (const f of instFiles) {
+      const instsInFile = JSON.parse(
+        readFileSync(resolve(institutionsDir, f), 'utf-8')
+      ) as InstitutionJson[];
+      allInstitutions.push(...instsInFile);
+    }
+  }
+  const institutionsPhp = generatePhpInstitutions(allInstitutions);
+  writeFileSync(resolve(dataOutDir, 'Institutions.php'), institutionsPhp, 'utf-8');
+  const institutionsCount = allInstitutions.length;
+
   return {
     provincesCount,
     citiesCount,
-    areasCount
+    areasCount,
+    institutionsCount
   };
 }
